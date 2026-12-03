@@ -4,10 +4,11 @@ from datetime import datetime, timedelta, timezone
 from urllib.request import Request, urlopen
 from pathlib import Path
 
+
 LIGLER = [
     "eng.1", "eng.2", "eng.3", "eng.4", "eng.5",
     "esp.1", "esp.2",
-    "ger.1", "ger.2",
+    "ger.1", "ger.2", "ger.3",
     "ita.1", "ita.2",
     "fra.1", "fra.2",
     "tur.1", "tur.2",
@@ -17,8 +18,15 @@ LIGLER = [
     "aut.1", "sui.1",
     "gre.1", "den.1",
     "nor.1", "swe.1",
-    "pol.1", "arg.1", "bra.1"
+    "pol.1", "arg.1", "bra.1",
+    "jpn.1", "aus.1", "rsa.1",
+    "arg.2", "bol.1", "chi.1",
+    "ecu.1", "ind.1", "ksa.1",
+    "par.1", "per.1", "uru.1",
+    "mex.1", "usa.1", "ven.1",
+    "col.1"
 ]
+
 
 
 GUN = 7
