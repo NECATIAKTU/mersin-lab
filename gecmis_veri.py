@@ -98,10 +98,23 @@ def calistir():
     kayitlar = {}
     hatalar = []
 
+    
+    arsiv_dosya = Path("mersin_kalici_arsiv.json")
+    arsiv = json.loads(
+        arsiv_dosya.read_text(encoding="utf-8")
+    ) if arsiv_dosya.exists() else {"maclar": []}
+
+    lig_sayilari = {}
+    for mac in arsiv["maclar"]:
+        lig_kodu = mac["lig"]
+        lig_sayilari[lig_kodu] = lig_sayilari.get(lig_kodu, 0) + 1
+
     for lig in LIGLER:
         lig_maclari = {}
+        gun_sayisi = 35 if lig_sayilari.get(lig, 0) < 30 else GUN
 
-        for i in range(1, GUN + 1):
+        for i in range(1, gun_sayisi + 1):
+
             gun = bugun - timedelta(days=i)
 
             try:
