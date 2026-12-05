@@ -1,8 +1,8 @@
 {
   "sistem": "MERSIN LAB V06",
-  "guncelleme": "2026-12-03T11:36:54.584464+00:00",
-  "mac_sayisi": 3139,
-  "lig_sayisi": 27,
+  "guncelleme": "2026-12-05T08:13:55.433165+00:00",
+  "mac_sayisi": 3655,
+  "lig_sayisi": 43,
   "maclar": [
     {
       "id": "401882924",
@@ -23050,6 +23050,105 @@
       "dep_gol": 1
     },
     {
+      "id": "401892149",
+      "lig": "aus.1",
+      "tarih": "2026-10-31T04:00Z",
+      "ev": "Newcastle Jets",
+      "dep": "Wellington Phoenix",
+      "ev_id": "5323",
+      "dep_id": "8352",
+      "ev_gol": 0,
+      "dep_gol": 3
+    },
+    {
+      "id": "401877562",
+      "lig": "jpn.1",
+      "tarih": "2026-10-31T05:00Z",
+      "ev": "Kyoto Sanga",
+      "dep": "Shimizu S-Pulse",
+      "ev_id": "21361",
+      "dep_id": "7104",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401877564",
+      "lig": "jpn.1",
+      "tarih": "2026-10-31T05:00Z",
+      "ev": "Mito Hollyhock",
+      "dep": "Sanfrecce Hiroshima",
+      "ev_id": "131701",
+      "dep_id": "7114",
+      "ev_gol": 0,
+      "dep_gol": 3
+    },
+    {
+      "id": "401877579",
+      "lig": "jpn.1",
+      "tarih": "2026-10-31T05:00Z",
+      "ev": "Fagiano Okayama",
+      "dep": "FC Tokyo",
+      "ev_id": "22522",
+      "dep_id": "3384",
+      "ev_gol": 0,
+      "dep_gol": 4
+    },
+    {
+      "id": "401892148",
+      "lig": "aus.1",
+      "tarih": "2026-10-31T06:00Z",
+      "ev": "Melbourne City FC",
+      "dep": "Sydney FC",
+      "ev_id": "11143",
+      "dep_id": "5327",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401877561",
+      "lig": "jpn.1",
+      "tarih": "2026-10-31T06:00Z",
+      "ev": "Vissel Kobe",
+      "dep": "Nagoya Grampus",
+      "ev_id": "7477",
+      "dep_id": "7108",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "401877583",
+      "lig": "jpn.1",
+      "tarih": "2026-10-31T06:00Z",
+      "ev": "Kashima Antlers",
+      "dep": "Cerezo Osaka",
+      "ev_id": "7115",
+      "dep_id": "7109",
+      "ev_gol": 4,
+      "dep_gol": 1
+    },
+    {
+      "id": "401877563",
+      "lig": "jpn.1",
+      "tarih": "2026-10-31T07:00Z",
+      "ev": "Kashiwa Reysol",
+      "dep": "Urawa Red Diamonds",
+      "ev_id": "7476",
+      "dep_id": "3385",
+      "ev_gol": 4,
+      "dep_gol": 0
+    },
+    {
+      "id": "401892147",
+      "lig": "aus.1",
+      "tarih": "2026-10-31T08:40Z",
+      "ev": "Macarthur FC",
+      "dep": "Western Sydney Wanderers FC",
+      "ev_id": "19340",
+      "dep_id": "13696",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
       "id": "401888373",
       "lig": "tur.1",
       "tarih": "2026-10-31T10:30Z",
@@ -23059,6 +23158,17 @@
       "dep_id": "132334",
       "ev_gol": 1,
       "dep_gol": 3
+    },
+    {
+      "id": "401925421",
+      "lig": "ind.1",
+      "tarih": "2026-10-31T11:30Z",
+      "ev": "Chennaiyin FC",
+      "dep": "Kerala Blasters FC",
+      "ev_id": "18000",
+      "dep_id": "17997",
+      "ev_gol": 0,
+      "dep_gol": 0
     },
     {
       "id": "401885070",
@@ -23259,6 +23369,61 @@
       "dep_gol": 0
     },
     {
+      "id": "401931239",
+      "lig": "uru.1",
+      "tarih": "2026-10-31T13:00Z",
+      "ev": "Racing (Montevideo)",
+      "dep": "Cerro Largo",
+      "ev_id": "9903",
+      "dep_id": "9902",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "401900878",
+      "lig": "ksa.1",
+      "tarih": "2026-10-31T13:30Z",
+      "ev": "Al Taawoun",
+      "dep": "Al Ettifaq",
+      "ev_id": "18459",
+      "dep_id": "8363",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401902017",
+      "lig": "rsa.1",
+      "tarih": "2026-10-31T13:30Z",
+      "ev": "Milford FC",
+      "dep": "Sekhukhune United FC",
+      "ev_id": "21990",
+      "dep_id": "20814",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401902022",
+      "lig": "rsa.1",
+      "tarih": "2026-10-31T13:30Z",
+      "ev": "Orlando Pirates",
+      "dep": "Kaizer Chiefs",
+      "ev_id": "7085",
+      "dep_id": "7081",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401925420",
+      "lig": "ind.1",
+      "tarih": "2026-10-31T14:00Z",
+      "ev": "Mohun Bagan Super Giant",
+      "dep": "Punjab FC",
+      "ev_id": "20774",
+      "dep_id": "18894",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
       "id": "401874798",
       "lig": "ita.1",
       "tarih": "2026-10-31T14:00Z",
@@ -23356,6 +23521,17 @@
       "dep_id": "134",
       "ev_gol": 2,
       "dep_gol": 4
+    },
+    {
+      "id": "401900884",
+      "lig": "ksa.1",
+      "tarih": "2026-10-31T14:55Z",
+      "ev": "Al Fayha",
+      "dep": "Al Faisaly",
+      "ev_id": "21827",
+      "dep_id": "21446",
+      "ev_gol": 4,
+      "dep_gol": 1
     },
     {
       "id": "401878958",
@@ -23930,6 +24106,39 @@
       "dep_gol": 1
     },
     {
+      "id": "401902020",
+      "lig": "rsa.1",
+      "tarih": "2026-10-31T16:00Z",
+      "ev": "AmaZulu",
+      "dep": "Golden Arrows",
+      "ev_id": "7079",
+      "dep_id": "7077",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401902021",
+      "lig": "rsa.1",
+      "tarih": "2026-10-31T16:00Z",
+      "ev": "Polokwane City FC",
+      "dep": "TS Galaxy FC",
+      "ev_id": "7099",
+      "dep_id": "19298",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401902023",
+      "lig": "rsa.1",
+      "tarih": "2026-10-31T16:00Z",
+      "ev": "Stellenbosch",
+      "dep": "Chippa United",
+      "ev_id": "18615",
+      "dep_id": "11913",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
       "id": "401888258",
       "lig": "tur.1",
       "tarih": "2026-10-31T16:00Z",
@@ -23937,6 +24146,17 @@
       "dep": "Goztepe",
       "ev_id": "436",
       "dep_id": "789",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401931238",
+      "lig": "uru.1",
+      "tarih": "2026-10-31T16:00Z",
+      "ev": "Cerro",
+      "dep": "Central Español Fútbol Club",
+      "ev_id": "5490",
+      "dep_id": "131688",
       "ev_gol": 1,
       "dep_gol": 2
     },
@@ -23949,6 +24169,17 @@
       "ev_id": "3257",
       "dep_id": "3952",
       "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401921374",
+      "lig": "ecu.1",
+      "tarih": "2026-10-31T16:30Z",
+      "ev": "Delfín",
+      "dep": "Deportivo Cuenca",
+      "ev_id": "1011",
+      "dep_id": "4812",
+      "ev_gol": 3,
       "dep_gol": 1
     },
     {
@@ -23983,6 +24214,17 @@
       "dep_id": "3279",
       "ev_gol": 3,
       "dep_gol": 4
+    },
+    {
+      "id": "761922",
+      "lig": "usa.1",
+      "tarih": "2026-10-31T17:00Z",
+      "ev": "Charlotte FC",
+      "dep": "Orlando City SC",
+      "ev_id": "21300",
+      "dep_id": "12011",
+      "ev_gol": 4,
+      "dep_gol": 0
     },
     {
       "id": "401878953",
@@ -24073,6 +24315,182 @@
       "dep_gol": 0
     },
     {
+      "id": "401844245",
+      "lig": "arg.2",
+      "tarih": "2026-10-31T18:00Z",
+      "ev": "San Miguel",
+      "dep": "Deportivo Madryn",
+      "ev_id": "10058",
+      "dep_id": "18260",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401844246",
+      "lig": "arg.2",
+      "tarih": "2026-10-31T18:00Z",
+      "ev": "Acassuso",
+      "dep": "Ferro Carril Oeste",
+      "ev_id": "10145",
+      "dep_id": "9743",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401844247",
+      "lig": "arg.2",
+      "tarih": "2026-10-31T18:00Z",
+      "ev": "Tristán Suárez",
+      "dep": "Deportivo Maipú",
+      "ev_id": "10163",
+      "dep_id": "11978",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401844249",
+      "lig": "arg.2",
+      "tarih": "2026-10-31T18:00Z",
+      "ev": "San Martín (San Juan)",
+      "dep": "Gimnasia y Esgrima (Jujuy)",
+      "ev_id": "7845",
+      "dep_id": "5263",
+      "ev_gol": 5,
+      "dep_gol": 1
+    },
+    {
+      "id": "401844251",
+      "lig": "arg.2",
+      "tarih": "2026-10-31T18:00Z",
+      "ev": "Güemes",
+      "dep": "Temperley",
+      "ev_id": "18284",
+      "dep_id": "10162",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401844252",
+      "lig": "arg.2",
+      "tarih": "2026-10-31T18:00Z",
+      "ev": "Godoy Cruz Antonio Tomba",
+      "dep": "Almirante Brown",
+      "ev_id": "6756",
+      "dep_id": "9740",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401844259",
+      "lig": "arg.2",
+      "tarih": "2026-10-31T18:00Z",
+      "ev": "Atlanta",
+      "dep": "Midland",
+      "ev_id": "10146",
+      "dep_id": "10109",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401844261",
+      "lig": "arg.2",
+      "tarih": "2026-10-31T18:00Z",
+      "ev": "Agropecuario",
+      "dep": "Almagro",
+      "ev_id": "13913",
+      "dep_id": "2",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401844262",
+      "lig": "arg.2",
+      "tarih": "2026-10-31T18:00Z",
+      "ev": "San Telmo",
+      "dep": "Central Norte",
+      "ev_id": "10157",
+      "dep_id": "11993",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401900883",
+      "lig": "ksa.1",
+      "tarih": "2026-10-31T18:00Z",
+      "ev": "Al Hilal",
+      "dep": "Al Fateh",
+      "ev_id": "929",
+      "dep_id": "13033",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "761919",
+      "lig": "usa.1",
+      "tarih": "2026-10-31T18:00Z",
+      "ev": "FC Cincinnati",
+      "dep": "Philadelphia Union",
+      "ev_id": "18267",
+      "dep_id": "10739",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "761924",
+      "lig": "usa.1",
+      "tarih": "2026-10-31T18:00Z",
+      "ev": "Columbus Crew",
+      "dep": "D.C. United",
+      "ev_id": "183",
+      "dep_id": "193",
+      "ev_gol": 3,
+      "dep_gol": 0
+    },
+    {
+      "id": "761930",
+      "lig": "usa.1",
+      "tarih": "2026-10-31T18:00Z",
+      "ev": "New York City FC",
+      "dep": "CF Montréal",
+      "ev_id": "17606",
+      "dep_id": "9720",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401902018",
+      "lig": "rsa.1",
+      "tarih": "2026-10-31T18:15Z",
+      "ev": "Mamelodi Sundowns",
+      "dep": "Durban City",
+      "ev_id": "7084",
+      "dep_id": "22348",
+      "ev_gol": 4,
+      "dep_gol": 1
+    },
+    {
+      "id": "401902019",
+      "lig": "rsa.1",
+      "tarih": "2026-10-31T18:15Z",
+      "ev": "Kruger United",
+      "dep": "Richards Bay FC",
+      "ev_id": "22350",
+      "dep_id": "18825",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "401844250",
+      "lig": "arg.2",
+      "tarih": "2026-10-31T18:30Z",
+      "ev": "Los Andes",
+      "dep": "Mitre (Santiago del Estero)",
+      "ev_id": "13",
+      "dep_id": "11990",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
       "id": "401881760",
       "lig": "aut.1",
       "tarih": "2026-10-31T18:30Z",
@@ -24095,6 +24513,28 @@
       "dep_gol": 0
     },
     {
+      "id": "401844254",
+      "lig": "arg.2",
+      "tarih": "2026-10-31T19:00Z",
+      "ev": "Deportivo Morón",
+      "dep": "Ciudad de Bolívar",
+      "ev_id": "10154",
+      "dep_id": "21799",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401930012",
+      "lig": "bol.1",
+      "tarih": "2026-10-31T19:00Z",
+      "ev": "Real Oruro",
+      "dep": "Nacional Potosí",
+      "ev_id": "22523",
+      "dep_id": "10311",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
       "id": "401841294",
       "lig": "bra.1",
       "tarih": "2026-10-31T19:00Z",
@@ -24104,6 +24544,17 @@
       "dep_id": "3457",
       "ev_gol": 2,
       "dep_gol": 0
+    },
+    {
+      "id": "401921370",
+      "lig": "ecu.1",
+      "tarih": "2026-10-31T19:00Z",
+      "ev": "Emelec",
+      "dep": "Leones",
+      "ev_id": "2668",
+      "dep_id": "131702",
+      "ev_gol": 0,
+      "dep_gol": 2
     },
     {
       "id": "401876707",
@@ -24117,6 +24568,28 @@
       "dep_gol": 0
     },
     {
+      "id": "761926",
+      "lig": "usa.1",
+      "tarih": "2026-10-31T19:00Z",
+      "ev": "St. Louis CITY SC",
+      "dep": "San Diego FC",
+      "ev_id": "21812",
+      "dep_id": "22529",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "761928",
+      "lig": "usa.1",
+      "tarih": "2026-10-31T19:00Z",
+      "ev": "Sporting Kansas City",
+      "dep": "FC Dallas",
+      "ev_id": "186",
+      "dep_id": "185",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
       "id": "401885069",
       "lig": "ger.2",
       "tarih": "2026-10-31T19:30Z",
@@ -24125,6 +24598,17 @@
       "ev_id": "4471",
       "dep_id": "6418",
       "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401931258",
+      "lig": "uru.1",
+      "tarih": "2026-10-31T19:30Z",
+      "ev": "Peñarol",
+      "dep": "Montevideo Wanderers",
+      "ev_id": "2683",
+      "dep_id": "5501",
+      "ev_gol": 1,
       "dep_gol": 1
     },
     {
@@ -24183,6 +24667,17 @@
       "dep_gol": 3
     },
     {
+      "id": "401844256",
+      "lig": "arg.2",
+      "tarih": "2026-10-31T20:00Z",
+      "ev": "Chaco For Ever",
+      "dep": "Racing (Córdoba)",
+      "ev_id": "11963",
+      "dep_id": "19145",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
       "id": "401879250",
       "lig": "eng.1",
       "tarih": "2026-10-31T20:00Z",
@@ -24238,6 +24733,28 @@
       "dep_gol": 0
     },
     {
+      "id": "401888652",
+      "lig": "par.1",
+      "tarih": "2026-10-31T20:00Z",
+      "ev": "Deportivo Recoleta",
+      "dep": "Sportivo Ameliano",
+      "ev_id": "22517",
+      "dep_id": "21313",
+      "ev_gol": 3,
+      "dep_gol": 0
+    },
+    {
+      "id": "401886149",
+      "lig": "per.1",
+      "tarih": "2026-10-31T20:30Z",
+      "ev": "Alianza Atlético",
+      "dep": "Juan Pablo II",
+      "ev_id": "5267",
+      "dep_id": "22534",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
       "id": "401885404",
       "lig": "por.1",
       "tarih": "2026-10-31T20:30Z",
@@ -24247,6 +24764,83 @@
       "dep_id": "12216",
       "ev_gol": 4,
       "dep_gol": 0
+    },
+    {
+      "id": "401844255",
+      "lig": "arg.2",
+      "tarih": "2026-10-31T21:00Z",
+      "ev": "Colón (Santa Fe)",
+      "dep": "Defensores de Belgrano",
+      "ev_id": "7",
+      "dep_id": "10151",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401850676",
+      "lig": "chi.1",
+      "tarih": "2026-10-31T21:00Z",
+      "ev": "O'Higgins",
+      "dep": "Ñublense",
+      "ev_id": "6072",
+      "dep_id": "7427",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "761925",
+      "lig": "usa.1",
+      "tarih": "2026-10-31T21:00Z",
+      "ev": "LA Galaxy",
+      "dep": "Austin FC",
+      "ev_id": "187",
+      "dep_id": "20906",
+      "ev_gol": 4,
+      "dep_gol": 1
+    },
+    {
+      "id": "761929",
+      "lig": "usa.1",
+      "tarih": "2026-10-31T21:00Z",
+      "ev": "San Jose Earthquakes",
+      "dep": "Real Salt Lake",
+      "ev_id": "191",
+      "dep_id": "4771",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401930022",
+      "lig": "bol.1",
+      "tarih": "2026-10-31T21:15Z",
+      "ev": "ABB",
+      "dep": "San Antonio Bulo Bulo",
+      "ev_id": "130875",
+      "dep_id": "22137",
+      "ev_gol": 2,
+      "dep_gol": 3
+    },
+    {
+      "id": "401921328",
+      "lig": "ecu.1",
+      "tarih": "2026-10-31T21:30Z",
+      "ev": "Macará",
+      "dep": "Barcelona SC",
+      "ev_id": "18439",
+      "dep_id": "2686",
+      "ev_gol": 3,
+      "dep_gol": 0
+    },
+    {
+      "id": "401930997",
+      "lig": "ven.1",
+      "tarih": "2026-10-31T21:30Z",
+      "ev": "Academia Puerto Cabello",
+      "dep": "Deportivo Táchira",
+      "ev_id": "18995",
+      "dep_id": "4818",
+      "ev_gol": 0,
+      "dep_gol": 1
     },
     {
       "id": "401841646",
@@ -24260,6 +24854,61 @@
       "dep_gol": 2
     },
     {
+      "id": "401888571",
+      "lig": "par.1",
+      "tarih": "2026-10-31T22:30Z",
+      "ev": "Sportivo San Lorenzo",
+      "dep": "Libertad",
+      "ev_id": "17671",
+      "dep_id": "2670",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401888651",
+      "lig": "par.1",
+      "tarih": "2026-10-31T22:30Z",
+      "ev": "Sportivo Luqueño",
+      "dep": "Nacional Asunción",
+      "ev_id": "5583",
+      "dep_id": "5584",
+      "ev_gol": 0,
+      "dep_gol": 3
+    },
+    {
+      "id": "401878071",
+      "lig": "col.1",
+      "tarih": "2026-10-31T23:00Z",
+      "ev": "Llaneros FC",
+      "dep": "Atlético Junior",
+      "ev_id": "7915",
+      "dep_id": "4815",
+      "ev_gol": 3,
+      "dep_gol": 2
+    },
+    {
+      "id": "401876916",
+      "lig": "mex.1",
+      "tarih": "2026-10-31T23:00Z",
+      "ev": "Pachuca",
+      "dep": "Tigres UANL",
+      "ev_id": "234",
+      "dep_id": "232",
+      "ev_gol": 3,
+      "dep_gol": 0
+    },
+    {
+      "id": "401930973",
+      "lig": "ven.1",
+      "tarih": "2026-10-31T23:30Z",
+      "ev": "Caracas FC",
+      "dep": "Monagas SC",
+      "ev_id": "4811",
+      "dep_id": "6041",
+      "ev_gol": 2,
+      "dep_gol": 3
+    },
+    {
       "id": "401841654",
       "lig": "arg.1",
       "tarih": "2026-11-01T00:30Z",
@@ -24269,6 +24918,116 @@
       "dep_id": "2975",
       "ev_gol": 3,
       "dep_gol": 3
+    },
+    {
+      "id": "401876914",
+      "lig": "mex.1",
+      "tarih": "2026-11-01T01:05Z",
+      "ev": "Monterrey",
+      "dep": "Tijuana",
+      "ev_id": "220",
+      "dep_id": "10125",
+      "ev_gol": 3,
+      "dep_gol": 3
+    },
+    {
+      "id": "401876915",
+      "lig": "mex.1",
+      "tarih": "2026-11-01T01:07Z",
+      "ev": "Guadalajara",
+      "dep": "Atlante",
+      "ev_id": "219",
+      "dep_id": "226",
+      "ev_gol": 4,
+      "dep_gol": 2
+    },
+    {
+      "id": "761923",
+      "lig": "usa.1",
+      "tarih": "2026-11-01T01:30Z",
+      "ev": "Colorado Rapids",
+      "dep": "Chicago Fire FC",
+      "ev_id": "184",
+      "dep_id": "182",
+      "ev_gol": 2,
+      "dep_gol": 4
+    },
+    {
+      "id": "401876913",
+      "lig": "mex.1",
+      "tarih": "2026-11-01T03:10Z",
+      "ev": "América",
+      "dep": "Toluca",
+      "ev_id": "227",
+      "dep_id": "223",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401892146",
+      "lig": "aus.1",
+      "tarih": "2026-11-01T04:00Z",
+      "ev": "Melbourne Victory",
+      "dep": "Central Coast Mariners FC",
+      "ev_id": "5328",
+      "dep_id": "5325",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401877580",
+      "lig": "jpn.1",
+      "tarih": "2026-11-01T04:00Z",
+      "ev": "Yokohama F. Marinos",
+      "dep": "Kawasaki Frontale",
+      "ev_id": "7116",
+      "dep_id": "7112",
+      "ev_gol": 4,
+      "dep_gol": 2
+    },
+    {
+      "id": "401877578",
+      "lig": "jpn.1",
+      "tarih": "2026-11-01T05:00Z",
+      "ev": "V-Varen Nagasaki",
+      "dep": "Tokyo Verdy 1969",
+      "ev_id": "19001",
+      "dep_id": "3393",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401877582",
+      "lig": "jpn.1",
+      "tarih": "2026-11-01T05:00Z",
+      "ev": "JEF United Ichihara-Chiba",
+      "dep": "Avispa Fukuoka",
+      "ev_id": "7111",
+      "dep_id": "7107",
+      "ev_gol": 3,
+      "dep_gol": 0
+    },
+    {
+      "id": "401877581",
+      "lig": "jpn.1",
+      "tarih": "2026-11-01T06:00Z",
+      "ev": "Machida Zelvia",
+      "dep": "Gamba Osaka",
+      "ev_id": "22167",
+      "dep_id": "7102",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401892145",
+      "lig": "aus.1",
+      "tarih": "2026-11-01T07:00Z",
+      "ev": "Perth Glory FC",
+      "dep": "Adelaide United FC",
+      "ev_id": "5322",
+      "dep_id": "5321",
+      "ev_gol": 4,
+      "dep_gol": 0
     },
     {
       "id": "401888374",
@@ -24291,6 +25050,17 @@
       "dep_id": "2726",
       "ev_gol": 1,
       "dep_gol": 0
+    },
+    {
+      "id": "401925419",
+      "lig": "ind.1",
+      "tarih": "2026-11-01T11:30Z",
+      "ev": "Mumbai City FC",
+      "dep": "Sporting Club Delhi",
+      "ev_id": "18002",
+      "dep_id": "131703",
+      "ev_gol": 2,
+      "dep_gol": 3
     },
     {
       "id": "401875002",
@@ -24447,6 +25217,17 @@
       "dep_gol": 0
     },
     {
+      "id": "401931257",
+      "lig": "uru.1",
+      "tarih": "2026-11-01T13:00Z",
+      "ev": "Progreso",
+      "dep": "Defensor Sporting",
+      "ev_id": "6866",
+      "dep_id": "1007",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
       "id": "401881759",
       "lig": "aut.1",
       "tarih": "2026-11-01T13:30Z",
@@ -24535,6 +25316,17 @@
       "dep_gol": 1
     },
     {
+      "id": "401925418",
+      "lig": "ind.1",
+      "tarih": "2026-11-01T14:00Z",
+      "ev": "Inter Kashi",
+      "dep": "FC GOA",
+      "ev_id": "22069",
+      "dep_id": "18003",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
       "id": "401874782",
       "lig": "ita.1",
       "tarih": "2026-11-01T14:00Z",
@@ -24612,6 +25404,17 @@
       "dep_gol": 2
     },
     {
+      "id": "401850677",
+      "lig": "chi.1",
+      "tarih": "2026-11-01T15:00Z",
+      "ev": "Huachipato",
+      "dep": "La Serena",
+      "ev_id": "4134",
+      "dep_id": "4137",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
       "id": "401874519",
       "lig": "den.1",
       "tarih": "2026-11-01T15:00Z",
@@ -24654,6 +25457,17 @@
       "dep_id": "3788",
       "ev_gol": 0,
       "dep_gol": 2
+    },
+    {
+      "id": "401850683",
+      "lig": "chi.1",
+      "tarih": "2026-11-01T15:30Z",
+      "ev": "Universidad Católica",
+      "dep": "Universidad de Chile",
+      "ev_id": "885",
+      "dep_id": "4139",
+      "ev_gol": 1,
+      "dep_gol": 0
     },
     {
       "id": "401885410",
@@ -24722,6 +25536,17 @@
       "dep_gol": 2
     },
     {
+      "id": "401921345",
+      "lig": "ecu.1",
+      "tarih": "2026-11-01T16:00Z",
+      "ev": "Universidad Católica (Quito)",
+      "dep": "Aucas",
+      "ev_id": "9283",
+      "dep_id": "6017",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
       "id": "401896735",
       "lig": "gre.1",
       "tarih": "2026-11-01T16:00Z",
@@ -24766,6 +25591,17 @@
       "dep_gol": 2
     },
     {
+      "id": "401886124",
+      "lig": "per.1",
+      "tarih": "2026-11-01T16:00Z",
+      "ev": "Deportivo Moquegua",
+      "dep": "Los Chankas",
+      "ev_id": "131654",
+      "dep_id": "22168",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
       "id": "401888262",
       "lig": "tur.1",
       "tarih": "2026-11-01T16:00Z",
@@ -24774,6 +25610,17 @@
       "ev_id": "6870",
       "dep_id": "1895",
       "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401931237",
+      "lig": "uru.1",
+      "tarih": "2026-11-01T16:00Z",
+      "ev": "Boston River",
+      "dep": "Montevideo City Torque",
+      "ev_id": "9999",
+      "dep_id": "19002",
+      "ev_gol": 1,
       "dep_gol": 2
     },
     {
@@ -24920,6 +25767,17 @@
       "dep_gol": 0
     },
     {
+      "id": "401850682",
+      "lig": "chi.1",
+      "tarih": "2026-11-01T18:00Z",
+      "ev": "Cobresal",
+      "dep": "Everton CD",
+      "ev_id": "4133",
+      "dep_id": "4129",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
       "id": "401885406",
       "lig": "por.1",
       "tarih": "2026-11-01T18:00Z",
@@ -24964,6 +25822,28 @@
       "dep_gol": 0
     },
     {
+      "id": "401886146",
+      "lig": "per.1",
+      "tarih": "2026-11-01T18:15Z",
+      "ev": "Cusco FC",
+      "dep": "Sport Boys",
+      "ev_id": "11995",
+      "dep_id": "5570",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401921324",
+      "lig": "ecu.1",
+      "tarih": "2026-11-01T18:30Z",
+      "ev": "Independiente del Valle",
+      "dep": "Liga de Quito",
+      "ev_id": "17086",
+      "dep_id": "4816",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
       "id": "401899562",
       "lig": "ita.2",
       "tarih": "2026-11-01T18:30Z",
@@ -24973,6 +25853,28 @@
       "dep_id": "120",
       "ev_gol": 3,
       "dep_gol": 1
+    },
+    {
+      "id": "401930021",
+      "lig": "bol.1",
+      "tarih": "2026-11-01T19:00Z",
+      "ev": "The Strongest",
+      "dep": "GV San José",
+      "ev_id": "2687",
+      "dep_id": "22174",
+      "ev_gol": 4,
+      "dep_gol": 2
+    },
+    {
+      "id": "401931256",
+      "lig": "uru.1",
+      "tarih": "2026-11-01T19:30Z",
+      "ev": "Danubio",
+      "dep": "Nacional",
+      "ev_id": "4817",
+      "dep_id": "2684",
+      "ev_gol": 1,
+      "dep_gol": 2
     },
     {
       "id": "401876417",
@@ -25008,6 +25910,28 @@
       "dep_gol": 1
     },
     {
+      "id": "401888574",
+      "lig": "par.1",
+      "tarih": "2026-11-01T20:00Z",
+      "ev": "Cerro Porteño",
+      "dep": "Club Olimpia",
+      "ev_id": "2671",
+      "dep_id": "2675",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
+      "id": "401886126",
+      "lig": "per.1",
+      "tarih": "2026-11-01T20:30Z",
+      "ev": "Atlético Grau",
+      "dep": "Universitario",
+      "ev_id": "20293",
+      "dep_id": "2685",
+      "ev_gol": 1,
+      "dep_gol": 3
+    },
+    {
       "id": "401885409",
       "lig": "por.1",
       "tarih": "2026-11-01T20:30Z",
@@ -25017,6 +25941,50 @@
       "dep_id": "12698",
       "ev_gol": 3,
       "dep_gol": 0
+    },
+    {
+      "id": "761927",
+      "lig": "usa.1",
+      "tarih": "2026-11-01T20:30Z",
+      "ev": "Vancouver Whitecaps",
+      "dep": "Seattle Sounders FC",
+      "ev_id": "9727",
+      "dep_id": "9726",
+      "ev_gol": 5,
+      "dep_gol": 1
+    },
+    {
+      "id": "401921371",
+      "lig": "ecu.1",
+      "tarih": "2026-11-01T21:00Z",
+      "ev": "Guayaquil City FC",
+      "dep": "Libertad (Ecuador)",
+      "ev_id": "11124",
+      "dep_id": "21843",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401877913",
+      "lig": "col.1",
+      "tarih": "2026-11-01T21:05Z",
+      "ev": "Deportivo Cali",
+      "dep": "Boyacá Chicó FC",
+      "ev_id": "2672",
+      "dep_id": "5480",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401930020",
+      "lig": "bol.1",
+      "tarih": "2026-11-01T21:15Z",
+      "ev": "Guabirá",
+      "dep": "Bolívar",
+      "ev_id": "9497",
+      "dep_id": "2681",
+      "ev_gol": 1,
+      "dep_gol": 2
     },
     {
       "id": "401841645",
@@ -25041,6 +26009,116 @@
       "dep_gol": 1
     },
     {
+      "id": "401844248",
+      "lig": "arg.2",
+      "tarih": "2026-11-01T21:30Z",
+      "ev": "San Martín (Tucumán)",
+      "dep": "Colegiales",
+      "ev_id": "17814",
+      "dep_id": "10149",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "761920",
+      "lig": "usa.1",
+      "tarih": "2026-11-01T21:30Z",
+      "ev": "Nashville SC",
+      "dep": "Red Bull New York",
+      "ev_id": "18986",
+      "dep_id": "190",
+      "ev_gol": 3,
+      "dep_gol": 2
+    },
+    {
+      "id": "761931",
+      "lig": "usa.1",
+      "tarih": "2026-11-01T21:30Z",
+      "ev": "Atlanta United FC",
+      "dep": "Toronto FC",
+      "ev_id": "18418",
+      "dep_id": "7318",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "401844253",
+      "lig": "arg.2",
+      "tarih": "2026-11-01T22:00Z",
+      "ev": "Gimnasia y Tiro (Salta)",
+      "dep": "Quilmes",
+      "ev_id": "10743",
+      "dep_id": "2741",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401876912",
+      "lig": "mex.1",
+      "tarih": "2026-11-01T23:00Z",
+      "ev": "Santos",
+      "dep": "Necaxa",
+      "ev_id": "225",
+      "dep_id": "229",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401931255",
+      "lig": "uru.1",
+      "tarih": "2026-11-01T23:00Z",
+      "ev": "Liverpool",
+      "dep": "Juventud",
+      "ev_id": "5492",
+      "dep_id": "8416",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401878061",
+      "lig": "col.1",
+      "tarih": "2026-11-01T23:10Z",
+      "ev": "Independiente Medellín",
+      "dep": "Alianza FC",
+      "ev_id": "2690",
+      "dep_id": "9761",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401930011",
+      "lig": "bol.1",
+      "tarih": "2026-11-01T23:30Z",
+      "ev": "Universitario de Vinto",
+      "dep": "Always Ready",
+      "ev_id": "21379",
+      "dep_id": "19425",
+      "ev_gol": 1,
+      "dep_gol": 3
+    },
+    {
+      "id": "401930968",
+      "lig": "ven.1",
+      "tarih": "2026-11-01T23:30Z",
+      "ev": "Deportivo La Guaira",
+      "dep": "Portuguesa",
+      "ev_id": "17090",
+      "dep_id": "6762",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401930992",
+      "lig": "ven.1",
+      "tarih": "2026-11-01T23:30Z",
+      "ev": "Carabobo",
+      "dep": "Metropolitanos",
+      "ev_id": "6037",
+      "dep_id": "13481",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
       "id": "401841651",
       "lig": "arg.1",
       "tarih": "2026-11-01T23:45Z",
@@ -25049,6 +26127,50 @@
       "ev_id": "12",
       "dep_id": "11972",
       "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "761932",
+      "lig": "usa.1",
+      "tarih": "2026-11-02T00:00Z",
+      "ev": "New England Revolution",
+      "dep": "Inter Miami CF",
+      "ev_id": "189",
+      "dep_id": "20232",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401876911",
+      "lig": "mex.1",
+      "tarih": "2026-11-02T01:10Z",
+      "ev": "Cruz Azul",
+      "dep": "León",
+      "ev_id": "218",
+      "dep_id": "228",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "761921",
+      "lig": "usa.1",
+      "tarih": "2026-11-02T01:30Z",
+      "ev": "LAFC",
+      "dep": "Minnesota United FC",
+      "ev_id": "18966",
+      "dep_id": "17362",
+      "ev_gol": 1,
+      "dep_gol": 3
+    },
+    {
+      "id": "761933",
+      "lig": "usa.1",
+      "tarih": "2026-11-02T02:45Z",
+      "ev": "Portland Timbers",
+      "dep": "Houston Dynamo FC",
+      "ev_id": "9723",
+      "dep_id": "6077",
+      "ev_gol": 3,
       "dep_gol": 1
     },
     {
@@ -25074,6 +26196,17 @@
       "dep_gol": 3
     },
     {
+      "id": "401844260",
+      "lig": "arg.2",
+      "tarih": "2026-11-02T16:00Z",
+      "ev": "All Boys",
+      "dep": "Estudiantes (Buenos Aires)",
+      "ev_id": "9786",
+      "dep_id": "17352",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
       "id": "401896739",
       "lig": "gre.1",
       "tarih": "2026-11-02T16:00Z",
@@ -25082,6 +26215,17 @@
       "ev_id": "6790",
       "dep_id": "20043",
       "ev_gol": 3,
+      "dep_gol": 0
+    },
+    {
+      "id": "401886127",
+      "lig": "per.1",
+      "tarih": "2026-11-02T16:00Z",
+      "ev": "Sport Huancayo",
+      "dep": "Melgar",
+      "ev_id": "10318",
+      "dep_id": "7312",
+      "ev_gol": 2,
       "dep_gol": 0
     },
     {
@@ -25129,6 +26273,28 @@
       "dep_gol": 4
     },
     {
+      "id": "401844257",
+      "lig": "arg.2",
+      "tarih": "2026-11-02T18:00Z",
+      "ev": "Chacarita Juniors",
+      "dep": "Nueva Chicago",
+      "ev_id": "6",
+      "dep_id": "236",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401844258",
+      "lig": "arg.2",
+      "tarih": "2026-11-02T18:00Z",
+      "ev": "Atletico Rafaela",
+      "dep": "Patronato",
+      "ev_id": "9747",
+      "dep_id": "10374",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
       "id": "401874494",
       "lig": "den.1",
       "tarih": "2026-11-02T18:00Z",
@@ -25160,6 +26326,17 @@
       "dep_id": "994",
       "ev_gol": 2,
       "dep_gol": 1
+    },
+    {
+      "id": "401886147",
+      "lig": "per.1",
+      "tarih": "2026-11-02T18:15Z",
+      "ev": "UTC",
+      "dep": "Deportivo Garcilaso",
+      "ev_id": "10122",
+      "dep_id": "21819",
+      "ev_gol": 2,
+      "dep_gol": 3
     },
     {
       "id": "401875865",
@@ -25305,6 +26482,61 @@
       "dep_gol": 0
     },
     {
+      "id": "401921373",
+      "lig": "ecu.1",
+      "tarih": "2026-11-02T20:30Z",
+      "ev": "Orense",
+      "dep": "Técnico Universitario",
+      "ev_id": "20695",
+      "dep_id": "9292",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401886125",
+      "lig": "per.1",
+      "tarih": "2026-11-02T20:30Z",
+      "ev": "Sporting Cristal",
+      "dep": "FC Cajamarca",
+      "ev_id": "2673",
+      "dep_id": "131655",
+      "ev_gol": 5,
+      "dep_gol": 0
+    },
+    {
+      "id": "401850678",
+      "lig": "chi.1",
+      "tarih": "2026-11-02T21:00Z",
+      "ev": "Deportes Limache",
+      "dep": "Audax Italiano",
+      "ev_id": "19195",
+      "dep_id": "4138",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401877772",
+      "lig": "col.1",
+      "tarih": "2026-11-02T21:05Z",
+      "ev": "Águilas Doradas",
+      "dep": "Fortaleza CEIF",
+      "ev_id": "9762",
+      "dep_id": "4928",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401930019",
+      "lig": "bol.1",
+      "tarih": "2026-11-02T21:15Z",
+      "ev": "Real Tomayapo",
+      "dep": "Blooming",
+      "ev_id": "20890",
+      "dep_id": "6047",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
       "id": "401841649",
       "lig": "arg.1",
       "tarih": "2026-11-02T22:00Z",
@@ -25338,6 +26570,28 @@
       "dep_gol": 1
     },
     {
+      "id": "401931236",
+      "lig": "uru.1",
+      "tarih": "2026-11-02T23:00Z",
+      "ev": "Albion FC",
+      "dep": "Deportivo Maldonado",
+      "ev_id": "21403",
+      "dep_id": "10000",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401850679",
+      "lig": "chi.1",
+      "tarih": "2026-11-02T23:30Z",
+      "ev": "Deportes Concepcion",
+      "dep": "Palestino",
+      "ev_id": "8110",
+      "dep_id": "4422",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
       "id": "401841644",
       "lig": "arg.1",
       "tarih": "2026-11-03T00:15Z",
@@ -25357,6 +26611,17 @@
       "ev_id": "9744",
       "dep_id": "235",
       "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "401877914",
+      "lig": "col.1",
+      "tarih": "2026-11-03T01:15Z",
+      "ev": "Atlético Bucaramanga",
+      "dep": "Atlético Nacional",
+      "ev_id": "6137",
+      "dep_id": "5264",
+      "ev_gol": 1,
       "dep_gol": 1
     },
     {
@@ -25503,6 +26768,61 @@
       "dep_gol": 0
     },
     {
+      "id": "401888650",
+      "lig": "par.1",
+      "tarih": "2026-11-03T20:00Z",
+      "ev": "2 de Mayo",
+      "dep": "Sportivo Trinidense",
+      "ev_id": "6097",
+      "dep_id": "7466",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401886128",
+      "lig": "per.1",
+      "tarih": "2026-11-03T20:00Z",
+      "ev": "Comerciantes Unidos",
+      "dep": "ADT",
+      "ev_id": "18153",
+      "dep_id": "21314",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401877912",
+      "lig": "col.1",
+      "tarih": "2026-11-03T20:30Z",
+      "ev": "Deportivo Pereira",
+      "dep": "Deportes Tolima",
+      "ev_id": "5486",
+      "dep_id": "5489",
+      "ev_gol": 1,
+      "dep_gol": 3
+    },
+    {
+      "id": "401921372",
+      "lig": "ecu.1",
+      "tarih": "2026-11-03T20:30Z",
+      "ev": "Mushuc Runa",
+      "dep": "Manta F.C.",
+      "ev_id": "17176",
+      "dep_id": "10307",
+      "ev_gol": 2,
+      "dep_gol": 3
+    },
+    {
+      "id": "401930972",
+      "lig": "ven.1",
+      "tarih": "2026-11-03T21:30Z",
+      "ev": "Monagas SC",
+      "dep": "Caracas FC",
+      "ev_id": "6041",
+      "dep_id": "4811",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
       "id": "401841304",
       "lig": "bra.1",
       "tarih": "2026-11-03T22:30Z",
@@ -25514,6 +26834,39 @@
       "dep_gol": 2
     },
     {
+      "id": "401888569",
+      "lig": "par.1",
+      "tarih": "2026-11-03T22:30Z",
+      "ev": "Nacional Asunción",
+      "dep": "Sportivo San Lorenzo",
+      "ev_id": "5584",
+      "dep_id": "17671",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
+      "id": "401877896",
+      "lig": "col.1",
+      "tarih": "2026-11-03T23:20Z",
+      "ev": "Deportivo Pasto",
+      "dep": "Jaguares de Córdoba",
+      "ev_id": "5485",
+      "dep_id": "10309",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401930971",
+      "lig": "ven.1",
+      "tarih": "2026-11-03T23:30Z",
+      "ev": "Deportivo Táchira",
+      "dep": "Academia Puerto Cabello",
+      "ev_id": "4818",
+      "dep_id": "18995",
+      "ev_gol": 3,
+      "dep_gol": 2
+    },
+    {
       "id": "401841301",
       "lig": "bra.1",
       "tarih": "2026-11-04T00:30Z",
@@ -25521,6 +26874,17 @@
       "dep": "Coritiba",
       "ev_id": "1936",
       "dep_id": "3456",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401886148",
+      "lig": "per.1",
+      "tarih": "2026-11-04T01:00Z",
+      "ev": "Alianza Lima",
+      "dep": "Cienciano del Cusco",
+      "ev_id": "2680",
+      "dep_id": "3372",
       "ev_gol": 1,
       "dep_gol": 0
     },
@@ -25580,6 +26944,39 @@
       "dep_gol": 2
     },
     {
+      "id": "401930967",
+      "lig": "ven.1",
+      "tarih": "2026-11-04T21:30Z",
+      "ev": "Portuguesa",
+      "dep": "Deportivo La Guaira",
+      "ev_id": "6762",
+      "dep_id": "17090",
+      "ev_gol": 0,
+      "dep_gol": 3
+    },
+    {
+      "id": "401888567",
+      "lig": "par.1",
+      "tarih": "2026-11-04T22:00Z",
+      "ev": "Sportivo Ameliano",
+      "dep": "Guaraní",
+      "ev_id": "21313",
+      "dep_id": "7385",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401888570",
+      "lig": "par.1",
+      "tarih": "2026-11-04T22:00Z",
+      "ev": "Libertad",
+      "dep": "Cerro Porteño",
+      "ev_id": "2670",
+      "dep_id": "2671",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
       "id": "401841306",
       "lig": "bra.1",
       "tarih": "2026-11-04T22:30Z",
@@ -25599,6 +26996,39 @@
       "ev_id": "819",
       "dep_id": "6273",
       "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "401877959",
+      "lig": "col.1",
+      "tarih": "2026-11-04T23:30Z",
+      "ev": "Cúcuta Deportivo",
+      "dep": "Independiente Santa Fe",
+      "ev_id": "6101",
+      "dep_id": "5488",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401930966",
+      "lig": "ven.1",
+      "tarih": "2026-11-04T23:30Z",
+      "ev": "Metropolitanos",
+      "dep": "Carabobo",
+      "ev_id": "13481",
+      "dep_id": "6037",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
+      "id": "401888649",
+      "lig": "par.1",
+      "tarih": "2026-11-05T00:15Z",
+      "ev": "Club Olimpia",
+      "dep": "Deportivo Recoleta",
+      "ev_id": "2675",
+      "dep_id": "22517",
+      "ev_gol": 4,
       "dep_gol": 1
     },
     {
@@ -25624,6 +27054,50 @@
       "dep_gol": 0
     },
     {
+      "id": "401877910",
+      "lig": "col.1",
+      "tarih": "2026-11-05T01:30Z",
+      "ev": "Millonarios",
+      "dep": "América de Cali",
+      "ev_id": "5484",
+      "dep_id": "8109",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401886151",
+      "lig": "per.1",
+      "tarih": "2026-11-05T01:30Z",
+      "ev": "Universitario",
+      "dep": "Sport Boys",
+      "ev_id": "2685",
+      "dep_id": "5570",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401925417",
+      "lig": "ind.1",
+      "tarih": "2026-11-05T11:30Z",
+      "ev": "Churchill Brothers",
+      "dep": "NorthEast United FC",
+      "ev_id": "8896",
+      "dep_id": "18004",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
+      "id": "401925416",
+      "lig": "ind.1",
+      "tarih": "2026-11-05T14:00Z",
+      "ev": "Mohun Bagan Super Giant",
+      "dep": "Odisha FC",
+      "ev_id": "20774",
+      "dep_id": "17998",
+      "ev_gol": 3,
+      "dep_gol": 2
+    },
+    {
       "id": "401841659",
       "lig": "arg.1",
       "tarih": "2026-11-05T18:00Z",
@@ -25633,6 +27107,17 @@
       "dep_id": "16",
       "ev_gol": 0,
       "dep_gol": 2
+    },
+    {
+      "id": "401888568",
+      "lig": "par.1",
+      "tarih": "2026-11-05T22:00Z",
+      "ev": "Rubio Ñú",
+      "dep": "Sportivo Luqueño",
+      "ev_id": "10080",
+      "dep_id": "5583",
+      "ev_gol": 0,
+      "dep_gol": 5
     },
     {
       "id": "401841667",
@@ -25665,6 +27150,28 @@
       "ev_id": "2022",
       "dep_id": "9967",
       "ev_gol": 3,
+      "dep_gol": 2
+    },
+    {
+      "id": "401892144",
+      "lig": "aus.1",
+      "tarih": "2026-11-06T08:40Z",
+      "ev": "Sydney FC",
+      "dep": "Central Coast Mariners FC",
+      "ev_id": "5327",
+      "dep_id": "5325",
+      "ev_gol": 4,
+      "dep_gol": 1
+    },
+    {
+      "id": "401925415",
+      "lig": "ind.1",
+      "tarih": "2026-11-06T14:00Z",
+      "ev": "FC GOA",
+      "dep": "Bengaluru FC",
+      "ev_id": "18003",
+      "dep_id": "18851",
+      "ev_gol": 1,
       "dep_gol": 2
     },
     {
@@ -25998,6 +27505,17 @@
       "dep_gol": 0
     },
     {
+      "id": "401886145",
+      "lig": "per.1",
+      "tarih": "2026-11-06T20:00Z",
+      "ev": "Atlético Grau",
+      "dep": "Cusco FC",
+      "ev_id": "20293",
+      "dep_id": "11995",
+      "ev_gol": 3,
+      "dep_gol": 0
+    },
+    {
       "id": "401885399",
       "lig": "por.1",
       "tarih": "2026-11-06T20:45Z",
@@ -26042,6 +27560,17 @@
       "dep_gol": 1
     },
     {
+      "id": "401930010",
+      "lig": "bol.1",
+      "tarih": "2026-11-06T23:00Z",
+      "ev": "Independiente Petrolero",
+      "dep": "Real Tomayapo",
+      "ev_id": "20889",
+      "dep_id": "20890",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
       "id": "401841302",
       "lig": "bra.1",
       "tarih": "2026-11-06T23:00Z",
@@ -26051,6 +27580,17 @@
       "dep_id": "3445",
       "ev_gol": 0,
       "dep_gol": 3
+    },
+    {
+      "id": "401878064",
+      "lig": "col.1",
+      "tarih": "2026-11-06T23:00Z",
+      "ev": "Boyacá Chicó FC",
+      "dep": "Internacional de Bogotá",
+      "ev_id": "5480",
+      "dep_id": "7445",
+      "ev_gol": 2,
+      "dep_gol": 1
     },
     {
       "id": "401841671",
@@ -26075,6 +27615,138 @@
       "dep_gol": 0
     },
     {
+      "id": "401877916",
+      "lig": "col.1",
+      "tarih": "2026-11-07T01:00Z",
+      "ev": "Fortaleza CEIF",
+      "dep": "Independiente Medellín",
+      "ev_id": "4928",
+      "dep_id": "2690",
+      "ev_gol": 0,
+      "dep_gol": 3
+    },
+    {
+      "id": "401876909",
+      "lig": "mex.1",
+      "tarih": "2026-11-07T01:00Z",
+      "ev": "Necaxa",
+      "dep": "Tijuana",
+      "ev_id": "229",
+      "dep_id": "10125",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401876910",
+      "lig": "mex.1",
+      "tarih": "2026-11-07T01:00Z",
+      "ev": "Atlético de San Luis",
+      "dep": "FC Juárez",
+      "ev_id": "15720",
+      "dep_id": "17851",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401876908",
+      "lig": "mex.1",
+      "tarih": "2026-11-07T03:00Z",
+      "ev": "Atlante",
+      "dep": "Santos",
+      "ev_id": "226",
+      "dep_id": "225",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
+      "id": "401892143",
+      "lig": "aus.1",
+      "tarih": "2026-11-07T04:00Z",
+      "ev": "Auckland FC",
+      "dep": "Wellington Phoenix",
+      "ev_id": "22344",
+      "dep_id": "8352",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401877557",
+      "lig": "jpn.1",
+      "tarih": "2026-11-07T04:00Z",
+      "ev": "Shimizu S-Pulse",
+      "dep": "Tokyo Verdy 1969",
+      "ev_id": "7104",
+      "dep_id": "3393",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401877536",
+      "lig": "jpn.1",
+      "tarih": "2026-11-07T05:00Z",
+      "ev": "Nagoya Grampus",
+      "dep": "Kyoto Sanga",
+      "ev_id": "7108",
+      "dep_id": "21361",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
+      "id": "401877558",
+      "lig": "jpn.1",
+      "tarih": "2026-11-07T05:00Z",
+      "ev": "Yokohama F. Marinos",
+      "dep": "Fagiano Okayama",
+      "ev_id": "7116",
+      "dep_id": "22522",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401877535",
+      "lig": "jpn.1",
+      "tarih": "2026-11-07T06:00Z",
+      "ev": "Avispa Fukuoka",
+      "dep": "V-Varen Nagasaki",
+      "ev_id": "7107",
+      "dep_id": "19001",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401877556",
+      "lig": "jpn.1",
+      "tarih": "2026-11-07T06:00Z",
+      "ev": "FC Tokyo",
+      "dep": "Kashima Antlers",
+      "ev_id": "3384",
+      "dep_id": "7115",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401877560",
+      "lig": "jpn.1",
+      "tarih": "2026-11-07T07:00Z",
+      "ev": "Kashiwa Reysol",
+      "dep": "Kawasaki Frontale",
+      "ev_id": "7476",
+      "dep_id": "7112",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401892142",
+      "lig": "aus.1",
+      "tarih": "2026-11-07T08:40Z",
+      "ev": "Melbourne City FC",
+      "dep": "Western Sydney Wanderers FC",
+      "ev_id": "11143",
+      "dep_id": "13696",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
       "id": "401888255",
       "lig": "tur.1",
       "tarih": "2026-11-07T10:30Z",
@@ -26084,6 +27756,28 @@
       "dep_id": "995",
       "ev_gol": 0,
       "dep_gol": 2
+    },
+    {
+      "id": "401892141",
+      "lig": "aus.1",
+      "tarih": "2026-11-07T10:45Z",
+      "ev": "Perth Glory FC",
+      "dep": "Newcastle Jets",
+      "ev_id": "5322",
+      "dep_id": "5323",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401925414",
+      "lig": "ind.1",
+      "tarih": "2026-11-07T11:30Z",
+      "ev": "Inter Kashi",
+      "dep": "Sporting Club Delhi",
+      "ev_id": "22069",
+      "dep_id": "131703",
+      "ev_gol": 0,
+      "dep_gol": 3
     },
     {
       "id": "401885057",
@@ -26205,6 +27899,17 @@
       "dep_id": "7648",
       "ev_gol": 1,
       "dep_gol": 0
+    },
+    {
+      "id": "401925413",
+      "lig": "ind.1",
+      "tarih": "2026-11-07T14:00Z",
+      "ev": "Chennaiyin FC",
+      "dep": "East Bengal FC",
+      "ev_id": "18000",
+      "dep_id": "8897",
+      "ev_gol": 5,
+      "dep_gol": 3
     },
     {
       "id": "401874791",
@@ -26779,6 +28484,17 @@
       "dep_gol": 1
     },
     {
+      "id": "401850688",
+      "lig": "chi.1",
+      "tarih": "2026-11-07T18:00Z",
+      "ev": "La Serena",
+      "dep": "Palestino",
+      "ev_id": "4137",
+      "dep_id": "4422",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
       "id": "401876411",
       "lig": "fra.1",
       "tarih": "2026-11-07T18:00Z",
@@ -26787,6 +28503,17 @@
       "ev_id": "172",
       "dep_id": "6851",
       "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401886141",
+      "lig": "per.1",
+      "tarih": "2026-11-07T18:00Z",
+      "ev": "ADT",
+      "dep": "Sporting Cristal",
+      "ev_id": "21314",
+      "dep_id": "2673",
+      "ev_gol": 1,
       "dep_gol": 1
     },
     {
@@ -26820,6 +28547,28 @@
       "ev_id": "4059",
       "dep_id": "4055",
       "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401930009",
+      "lig": "bol.1",
+      "tarih": "2026-11-07T19:00Z",
+      "ev": "GV San José",
+      "dep": "Real Oruro",
+      "ev_id": "22174",
+      "dep_id": "22523",
+      "ev_gol": 1,
+      "dep_gol": 3
+    },
+    {
+      "id": "401921365",
+      "lig": "ecu.1",
+      "tarih": "2026-11-07T19:00Z",
+      "ev": "Libertad (Ecuador)",
+      "dep": "Emelec",
+      "ev_id": "21843",
+      "dep_id": "2668",
+      "ev_gol": 0,
       "dep_gol": 1
     },
     {
@@ -26911,6 +28660,17 @@
       "dep_gol": 1
     },
     {
+      "id": "401888565",
+      "lig": "par.1",
+      "tarih": "2026-11-07T20:00Z",
+      "ev": "Guaraní",
+      "dep": "Club Olimpia",
+      "ev_id": "7385",
+      "dep_id": "2675",
+      "ev_gol": 1,
+      "dep_gol": 3
+    },
+    {
       "id": "401878340",
       "lig": "sco.1",
       "tarih": "2026-11-07T20:00Z",
@@ -26966,6 +28726,28 @@
       "dep_gol": 2
     },
     {
+      "id": "401850689",
+      "lig": "chi.1",
+      "tarih": "2026-11-07T20:30Z",
+      "ev": "Everton CD",
+      "dep": "Deportes Concepcion",
+      "ev_id": "4129",
+      "dep_id": "8110",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
+      "id": "401886143",
+      "lig": "per.1",
+      "tarih": "2026-11-07T20:30Z",
+      "ev": "FC Cajamarca",
+      "dep": "Alianza Atlético",
+      "ev_id": "131655",
+      "dep_id": "5267",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
       "id": "401885395",
       "lig": "por.1",
       "tarih": "2026-11-07T20:30Z",
@@ -26977,6 +28759,281 @@
       "dep_gol": 0
     },
     {
+      "id": "761934",
+      "lig": "usa.1",
+      "tarih": "2026-11-07T21:00Z",
+      "ev": "CF Montréal",
+      "dep": "Vancouver Whitecaps",
+      "ev_id": "9720",
+      "dep_id": "9727",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
+      "id": "761935",
+      "lig": "usa.1",
+      "tarih": "2026-11-07T21:00Z",
+      "ev": "Chicago Fire FC",
+      "dep": "Columbus Crew",
+      "ev_id": "182",
+      "dep_id": "183",
+      "ev_gol": 3,
+      "dep_gol": 4
+    },
+    {
+      "id": "761936",
+      "lig": "usa.1",
+      "tarih": "2026-11-07T21:00Z",
+      "ev": "D.C. United",
+      "dep": "New York City FC",
+      "ev_id": "193",
+      "dep_id": "17606",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "761937",
+      "lig": "usa.1",
+      "tarih": "2026-11-07T21:00Z",
+      "ev": "FC Cincinnati",
+      "dep": "Nashville SC",
+      "ev_id": "18267",
+      "dep_id": "18986",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
+      "id": "761938",
+      "lig": "usa.1",
+      "tarih": "2026-11-07T21:00Z",
+      "ev": "Inter Miami CF",
+      "dep": "Charlotte FC",
+      "ev_id": "20232",
+      "dep_id": "21300",
+      "ev_gol": 3,
+      "dep_gol": 3
+    },
+    {
+      "id": "761939",
+      "lig": "usa.1",
+      "tarih": "2026-11-07T21:00Z",
+      "ev": "Red Bull New York",
+      "dep": "Atlanta United FC",
+      "ev_id": "190",
+      "dep_id": "18418",
+      "ev_gol": 3,
+      "dep_gol": 0
+    },
+    {
+      "id": "761940",
+      "lig": "usa.1",
+      "tarih": "2026-11-07T21:00Z",
+      "ev": "Orlando City SC",
+      "dep": "New England Revolution",
+      "ev_id": "12011",
+      "dep_id": "189",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "761941",
+      "lig": "usa.1",
+      "tarih": "2026-11-07T21:00Z",
+      "ev": "Philadelphia Union",
+      "dep": "Toronto FC",
+      "ev_id": "10739",
+      "dep_id": "7318",
+      "ev_gol": 4,
+      "dep_gol": 1
+    },
+    {
+      "id": "401877771",
+      "lig": "col.1",
+      "tarih": "2026-11-07T21:05Z",
+      "ev": "Once Caldas",
+      "dep": "Águilas Doradas",
+      "ev_id": "2919",
+      "dep_id": "9762",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401930008",
+      "lig": "bol.1",
+      "tarih": "2026-11-07T21:15Z",
+      "ev": "Always Ready",
+      "dep": "ABB",
+      "ev_id": "19425",
+      "dep_id": "130875",
+      "ev_gol": 3,
+      "dep_gol": 2
+    },
+    {
+      "id": "401921366",
+      "lig": "ecu.1",
+      "tarih": "2026-11-07T21:30Z",
+      "ev": "Leones",
+      "dep": "Guayaquil City FC",
+      "ev_id": "131702",
+      "dep_id": "11124",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401888563",
+      "lig": "par.1",
+      "tarih": "2026-11-07T22:30Z",
+      "ev": "Libertad",
+      "dep": "Nacional Asunción",
+      "ev_id": "2670",
+      "dep_id": "5584",
+      "ev_gol": 3,
+      "dep_gol": 0
+    },
+    {
+      "id": "401876907",
+      "lig": "mex.1",
+      "tarih": "2026-11-07T23:00Z",
+      "ev": "Atlas",
+      "dep": "Pachuca",
+      "ev_id": "216",
+      "dep_id": "234",
+      "ev_gol": 1,
+      "dep_gol": 4
+    },
+    {
+      "id": "401886144",
+      "lig": "per.1",
+      "tarih": "2026-11-07T23:00Z",
+      "ev": "Melgar",
+      "dep": "Juan Pablo II",
+      "ev_id": "7312",
+      "dep_id": "22534",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401930970",
+      "lig": "ven.1",
+      "tarih": "2026-11-07T23:00Z",
+      "ev": "Monagas SC",
+      "dep": "Deportivo Táchira",
+      "ev_id": "6041",
+      "dep_id": "4818",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
+      "id": "401930996",
+      "lig": "ven.1",
+      "tarih": "2026-11-07T23:00Z",
+      "ev": "Caracas FC",
+      "dep": "Academia Puerto Cabello",
+      "ev_id": "4811",
+      "dep_id": "18995",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401878041",
+      "lig": "col.1",
+      "tarih": "2026-11-07T23:10Z",
+      "ev": "Atlético Nacional",
+      "dep": "Deportivo Pereira",
+      "ev_id": "5264",
+      "dep_id": "5486",
+      "ev_gol": 4,
+      "dep_gol": 3
+    },
+    {
+      "id": "401930018",
+      "lig": "bol.1",
+      "tarih": "2026-11-07T23:30Z",
+      "ev": "Guabirá",
+      "dep": "San Antonio Bulo Bulo",
+      "ev_id": "9497",
+      "dep_id": "22137",
+      "ev_gol": 5,
+      "dep_gol": 1
+    },
+    {
+      "id": "761942",
+      "lig": "usa.1",
+      "tarih": "2026-11-08T00:00Z",
+      "ev": "Austin FC",
+      "dep": "Portland Timbers",
+      "ev_id": "20906",
+      "dep_id": "9723",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
+      "id": "761943",
+      "lig": "usa.1",
+      "tarih": "2026-11-08T00:00Z",
+      "ev": "FC Dallas",
+      "dep": "Colorado Rapids",
+      "ev_id": "185",
+      "dep_id": "184",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "761944",
+      "lig": "usa.1",
+      "tarih": "2026-11-08T00:00Z",
+      "ev": "Houston Dynamo FC",
+      "dep": "St. Louis CITY SC",
+      "ev_id": "6077",
+      "dep_id": "21812",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "761945",
+      "lig": "usa.1",
+      "tarih": "2026-11-08T00:00Z",
+      "ev": "Minnesota United FC",
+      "dep": "San Jose Earthquakes",
+      "ev_id": "17362",
+      "dep_id": "191",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "761946",
+      "lig": "usa.1",
+      "tarih": "2026-11-08T00:00Z",
+      "ev": "Real Salt Lake",
+      "dep": "LA Galaxy",
+      "ev_id": "4771",
+      "dep_id": "187",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "761947",
+      "lig": "usa.1",
+      "tarih": "2026-11-08T00:00Z",
+      "ev": "San Diego FC",
+      "dep": "Sporting Kansas City",
+      "ev_id": "22529",
+      "dep_id": "186",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "761948",
+      "lig": "usa.1",
+      "tarih": "2026-11-08T00:00Z",
+      "ev": "Seattle Sounders FC",
+      "dep": "LAFC",
+      "ev_id": "9726",
+      "dep_id": "18966",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
       "id": "401841664",
       "lig": "arg.1",
       "tarih": "2026-11-08T01:00Z",
@@ -26986,6 +29043,116 @@
       "dep_id": "14",
       "ev_gol": 2,
       "dep_gol": 2
+    },
+    {
+      "id": "401876905",
+      "lig": "mex.1",
+      "tarih": "2026-11-08T01:00Z",
+      "ev": "Toluca",
+      "dep": "Monterrey",
+      "ev_id": "223",
+      "dep_id": "220",
+      "ev_gol": 4,
+      "dep_gol": 0
+    },
+    {
+      "id": "401876906",
+      "lig": "mex.1",
+      "tarih": "2026-11-08T01:00Z",
+      "ev": "Tigres UANL",
+      "dep": "Cruz Azul",
+      "ev_id": "232",
+      "dep_id": "218",
+      "ev_gol": 2,
+      "dep_gol": 3
+    },
+    {
+      "id": "401886142",
+      "lig": "per.1",
+      "tarih": "2026-11-08T01:30Z",
+      "ev": "Cienciano del Cusco",
+      "dep": "Sport Huancayo",
+      "ev_id": "3372",
+      "dep_id": "10318",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401876904",
+      "lig": "mex.1",
+      "tarih": "2026-11-08T03:10Z",
+      "ev": "Pumas UNAM",
+      "dep": "América",
+      "ev_id": "233",
+      "dep_id": "227",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401892140",
+      "lig": "aus.1",
+      "tarih": "2026-11-08T04:00Z",
+      "ev": "Macarthur FC",
+      "dep": "Brisbane Roar FC",
+      "ev_id": "19340",
+      "dep_id": "5326",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401877554",
+      "lig": "jpn.1",
+      "tarih": "2026-11-08T05:00Z",
+      "ev": "Vissel Kobe",
+      "dep": "Urawa Red Diamonds",
+      "ev_id": "7477",
+      "dep_id": "3385",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401877559",
+      "lig": "jpn.1",
+      "tarih": "2026-11-08T05:00Z",
+      "ev": "Machida Zelvia",
+      "dep": "Sanfrecce Hiroshima",
+      "ev_id": "22167",
+      "dep_id": "7114",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401892139",
+      "lig": "aus.1",
+      "tarih": "2026-11-08T06:00Z",
+      "ev": "Adelaide United FC",
+      "dep": "Melbourne Victory",
+      "ev_id": "5321",
+      "dep_id": "5328",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401877555",
+      "lig": "jpn.1",
+      "tarih": "2026-11-08T06:00Z",
+      "ev": "Gamba Osaka",
+      "dep": "Cerezo Osaka",
+      "ev_id": "7102",
+      "dep_id": "7109",
+      "ev_gol": 2,
+      "dep_gol": 3
+    },
+    {
+      "id": "401877577",
+      "lig": "jpn.1",
+      "tarih": "2026-11-08T08:00Z",
+      "ev": "JEF United Ichihara-Chiba",
+      "dep": "Mito Hollyhock",
+      "ev_id": "7111",
+      "dep_id": "131701",
+      "ev_gol": 1,
+      "dep_gol": 0
     },
     {
       "id": "401888253",
@@ -27351,6 +29518,28 @@
       "dep_gol": 1
     },
     {
+      "id": "401850687",
+      "lig": "chi.1",
+      "tarih": "2026-11-08T15:30Z",
+      "ev": "Universidad Católica",
+      "dep": "Deportes Limache",
+      "ev_id": "885",
+      "dep_id": "19195",
+      "ev_gol": 3,
+      "dep_gol": 0
+    },
+    {
+      "id": "401850690",
+      "lig": "chi.1",
+      "tarih": "2026-11-08T15:30Z",
+      "ev": "Audax Italiano",
+      "dep": "Coquimbo Unido",
+      "ev_id": "4138",
+      "dep_id": "8186",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
       "id": "401896811",
       "lig": "gre.1",
       "tarih": "2026-11-08T15:30Z",
@@ -27527,6 +29716,17 @@
       "dep_gol": 0
     },
     {
+      "id": "401921322",
+      "lig": "ecu.1",
+      "tarih": "2026-11-08T16:15Z",
+      "ev": "Macará",
+      "dep": "Universidad Católica (Quito)",
+      "ev_id": "18439",
+      "dep_id": "9283",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
       "id": "401876408",
       "lig": "fra.1",
       "tarih": "2026-11-08T16:15Z",
@@ -27580,6 +29780,17 @@
       "dep_id": "2734",
       "ev_gol": 0,
       "dep_gol": 1
+    },
+    {
+      "id": "401921369",
+      "lig": "ecu.1",
+      "tarih": "2026-11-08T16:30Z",
+      "ev": "Deportivo Cuenca",
+      "dep": "Orense",
+      "ev_id": "4812",
+      "dep_id": "20695",
+      "ev_gol": 2,
+      "dep_gol": 0
     },
     {
       "id": "401879240",
@@ -27681,6 +29892,39 @@
       "dep_gol": 2
     },
     {
+      "id": "401850686",
+      "lig": "chi.1",
+      "tarih": "2026-11-08T18:00Z",
+      "ev": "Universidad de Chile",
+      "dep": "Cobresal",
+      "ev_id": "4139",
+      "dep_id": "4133",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401850691",
+      "lig": "chi.1",
+      "tarih": "2026-11-08T18:00Z",
+      "ev": "Ñublense",
+      "dep": "Colo Colo",
+      "ev_id": "7427",
+      "dep_id": "2688",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401886122",
+      "lig": "per.1",
+      "tarih": "2026-11-08T18:00Z",
+      "ev": "Los Chankas",
+      "dep": "Alianza Lima",
+      "ev_id": "22168",
+      "dep_id": "2680",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
       "id": "401885394",
       "lig": "por.1",
       "tarih": "2026-11-08T18:00Z",
@@ -27747,6 +29991,39 @@
       "dep_gol": 4
     },
     {
+      "id": "401921323",
+      "lig": "ecu.1",
+      "tarih": "2026-11-08T18:45Z",
+      "ev": "Aucas",
+      "dep": "Independiente del Valle",
+      "ev_id": "6017",
+      "dep_id": "17086",
+      "ev_gol": 2,
+      "dep_gol": 4
+    },
+    {
+      "id": "401930007",
+      "lig": "bol.1",
+      "tarih": "2026-11-08T19:00Z",
+      "ev": "Nacional Potosí",
+      "dep": "Real Potosí",
+      "ev_id": "10311",
+      "dep_id": "6051",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401877958",
+      "lig": "col.1",
+      "tarih": "2026-11-08T19:00Z",
+      "ev": "Independiente Santa Fe",
+      "dep": "Deportivo Pasto",
+      "ev_id": "5488",
+      "dep_id": "5485",
+      "ev_gol": 5,
+      "dep_gol": 0
+    },
+    {
       "id": "401896730",
       "lig": "gre.1",
       "tarih": "2026-11-08T19:00Z",
@@ -27802,6 +30079,39 @@
       "dep_gol": 2
     },
     {
+      "id": "401888566",
+      "lig": "par.1",
+      "tarih": "2026-11-08T20:00Z",
+      "ev": "Cerro Porteño",
+      "dep": "Deportivo Recoleta",
+      "ev_id": "2671",
+      "dep_id": "22517",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401850684",
+      "lig": "chi.1",
+      "tarih": "2026-11-08T20:30Z",
+      "ev": "Unión La Calera",
+      "dep": "Huachipato",
+      "ev_id": "10144",
+      "dep_id": "4134",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401886123",
+      "lig": "per.1",
+      "tarih": "2026-11-08T20:30Z",
+      "ev": "Sport Boys",
+      "dep": "UTC",
+      "ev_id": "5570",
+      "dep_id": "10122",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
       "id": "401885397",
       "lig": "por.1",
       "tarih": "2026-11-08T20:30Z",
@@ -27824,6 +30134,61 @@
       "dep_gol": 3
     },
     {
+      "id": "401930965",
+      "lig": "ven.1",
+      "tarih": "2026-11-08T21:00Z",
+      "ev": "Portuguesa",
+      "dep": "Metropolitanos",
+      "ev_id": "6762",
+      "dep_id": "13481",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401878067",
+      "lig": "col.1",
+      "tarih": "2026-11-08T21:05Z",
+      "ev": "Jaguares de Córdoba",
+      "dep": "Atlético Bucaramanga",
+      "ev_id": "10309",
+      "dep_id": "6137",
+      "ev_gol": 0,
+      "dep_gol": 4
+    },
+    {
+      "id": "401930006",
+      "lig": "bol.1",
+      "tarih": "2026-11-08T21:15Z",
+      "ev": "Bolívar",
+      "dep": "The Strongest",
+      "ev_id": "2681",
+      "dep_id": "2687",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401921321",
+      "lig": "ecu.1",
+      "tarih": "2026-11-08T21:30Z",
+      "ev": "Barcelona SC",
+      "dep": "Liga de Quito",
+      "ev_id": "2686",
+      "dep_id": "4816",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401930991",
+      "lig": "ven.1",
+      "tarih": "2026-11-08T21:30Z",
+      "ev": "Deportivo La Guaira",
+      "dep": "Carabobo",
+      "ev_id": "17090",
+      "dep_id": "6037",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
       "id": "401841668",
       "lig": "arg.1",
       "tarih": "2026-11-08T22:30Z",
@@ -27832,6 +30197,127 @@
       "ev_id": "11989",
       "dep_id": "12",
       "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401888564",
+      "lig": "par.1",
+      "tarih": "2026-11-08T22:30Z",
+      "ev": "Sportivo Trinidense",
+      "dep": "Sportivo Ameliano",
+      "ev_id": "7466",
+      "dep_id": "21313",
+      "ev_gol": 3,
+      "dep_gol": 0
+    },
+    {
+      "id": "401850685",
+      "lig": "chi.1",
+      "tarih": "2026-11-08T23:00Z",
+      "ev": "Universidad de Concepción",
+      "dep": "O'Higgins",
+      "ev_id": "5362",
+      "dep_id": "6072",
+      "ev_gol": 3,
+      "dep_gol": 2
+    },
+    {
+      "id": "401886139",
+      "lig": "per.1",
+      "tarih": "2026-11-08T23:00Z",
+      "ev": "Deportivo Garcilaso",
+      "dep": "Comerciantes Unidos",
+      "ev_id": "21819",
+      "dep_id": "18153",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401878070",
+      "lig": "col.1",
+      "tarih": "2026-11-08T23:10Z",
+      "ev": "Deportes Tolima",
+      "dep": "Millonarios",
+      "ev_id": "5489",
+      "dep_id": "5484",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401930005",
+      "lig": "bol.1",
+      "tarih": "2026-11-08T23:30Z",
+      "ev": "Blooming",
+      "dep": "Oriente Petrolero",
+      "ev_id": "6047",
+      "dep_id": "2682",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401876903",
+      "lig": "mex.1",
+      "tarih": "2026-11-09T00:00Z",
+      "ev": "Querétaro",
+      "dep": "Puebla",
+      "ev_id": "222",
+      "dep_id": "231",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
+      "id": "401878031",
+      "lig": "col.1",
+      "tarih": "2026-11-09T01:15Z",
+      "ev": "Alianza FC",
+      "dep": "Llaneros FC",
+      "ev_id": "9761",
+      "dep_id": "7915",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401886140",
+      "lig": "per.1",
+      "tarih": "2026-11-09T01:30Z",
+      "ev": "Universitario",
+      "dep": "Deportivo Moquegua",
+      "ev_id": "2685",
+      "dep_id": "131654",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401877908",
+      "lig": "col.1",
+      "tarih": "2026-11-09T01:45Z",
+      "ev": "América de Cali",
+      "dep": "Deportivo Cali",
+      "ev_id": "8109",
+      "dep_id": "2672",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401876902",
+      "lig": "mex.1",
+      "tarih": "2026-11-09T02:10Z",
+      "ev": "León",
+      "dep": "Guadalajara",
+      "ev_id": "228",
+      "dep_id": "219",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401921368",
+      "lig": "ecu.1",
+      "tarih": "2026-11-09T18:00Z",
+      "ev": "Mushuc Runa",
+      "dep": "Delfín",
+      "ev_id": "17176",
+      "dep_id": "1011",
+      "ev_gol": 2,
       "dep_gol": 1
     },
     {
@@ -27868,6 +30354,105 @@
       "dep_gol": 0
     },
     {
+      "id": "401888647",
+      "lig": "par.1",
+      "tarih": "2026-11-09T20:00Z",
+      "ev": "Sportivo San Lorenzo",
+      "dep": "Rubio Ñú",
+      "ev_id": "17671",
+      "dep_id": "10080",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401921367",
+      "lig": "ecu.1",
+      "tarih": "2026-11-09T20:30Z",
+      "ev": "Técnico Universitario",
+      "dep": "Manta F.C.",
+      "ev_id": "9292",
+      "dep_id": "10307",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401888648",
+      "lig": "par.1",
+      "tarih": "2026-11-09T22:30Z",
+      "ev": "Sportivo Luqueño",
+      "dep": "2 de Mayo",
+      "ev_id": "5583",
+      "dep_id": "6097",
+      "ev_gol": 3,
+      "dep_gol": 0
+    },
+    {
+      "id": "401877901",
+      "lig": "col.1",
+      "tarih": "2026-11-10T00:00Z",
+      "ev": "Atlético Junior",
+      "dep": "Cúcuta Deportivo",
+      "ev_id": "4815",
+      "dep_id": "6101",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401930004",
+      "lig": "bol.1",
+      "tarih": "2026-11-10T00:30Z",
+      "ev": "Aurora",
+      "dep": "Universitario de Vinto",
+      "ev_id": "6046",
+      "dep_id": "21379",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401930994",
+      "lig": "ven.1",
+      "tarih": "2026-11-12T22:00Z",
+      "ev": "Academia Puerto Cabello",
+      "dep": "Monagas SC",
+      "ev_id": "18995",
+      "dep_id": "6041",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401878034",
+      "lig": "col.1",
+      "tarih": "2026-11-12T23:00Z",
+      "ev": "Deportivo Pasto",
+      "dep": "Atlético Junior",
+      "ev_id": "5485",
+      "dep_id": "4815",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401933238",
+      "lig": "uru.1",
+      "tarih": "2026-11-12T23:00Z",
+      "ev": "Cerro Largo",
+      "dep": "Progreso",
+      "ev_id": "9902",
+      "dep_id": "6866",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401877890",
+      "lig": "col.1",
+      "tarih": "2026-11-13T00:00Z",
+      "ev": "Llaneros FC",
+      "dep": "Boyacá Chicó FC",
+      "ev_id": "7915",
+      "dep_id": "5480",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
       "id": "401883136",
       "lig": "esp.2",
       "tarih": "2026-11-13T19:30Z",
@@ -27877,6 +30462,28 @@
       "dep_id": "12597",
       "ev_gol": 3,
       "dep_gol": 1
+    },
+    {
+      "id": "401933237",
+      "lig": "uru.1",
+      "tarih": "2026-11-13T19:30Z",
+      "ev": "Montevideo City Torque",
+      "dep": "Racing (Montevideo)",
+      "ev_id": "19002",
+      "dep_id": "9903",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401877838",
+      "lig": "col.1",
+      "tarih": "2026-11-14T01:30Z",
+      "ev": "Internacional de Bogotá",
+      "dep": "Independiente Santa Fe",
+      "ev_id": "7445",
+      "dep_id": "5488",
+      "ev_gol": 0,
+      "dep_gol": 2
     },
     {
       "id": "401881273",
@@ -27899,6 +30506,17 @@
       "dep_id": "4438",
       "ev_gol": 0,
       "dep_gol": 1
+    },
+    {
+      "id": "401933236",
+      "lig": "uru.1",
+      "tarih": "2026-11-14T13:00Z",
+      "ev": "Central Español Fútbol Club",
+      "dep": "Boston River",
+      "ev_id": "131688",
+      "dep_id": "9999",
+      "ev_gol": 1,
+      "dep_gol": 0
     },
     {
       "id": "401880744",
@@ -28264,6 +30882,28 @@
       "dep_gol": 3
     },
     {
+      "id": "401932781",
+      "lig": "arg.2",
+      "tarih": "2026-11-14T18:00Z",
+      "ev": "Atlanta",
+      "dep": "Estudiantes (Buenos Aires)",
+      "ev_id": "10146",
+      "dep_id": "17352",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401932763",
+      "lig": "arg.2",
+      "tarih": "2026-11-14T19:00Z",
+      "ev": "Temperley",
+      "dep": "Ciudad de Bolívar",
+      "ev_id": "10162",
+      "dep_id": "21799",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
       "id": "401875848",
       "lig": "ned.2",
       "tarih": "2026-11-14T19:00Z",
@@ -28330,6 +30970,17 @@
       "dep_gol": 1
     },
     {
+      "id": "401933257",
+      "lig": "uru.1",
+      "tarih": "2026-11-14T19:30Z",
+      "ev": "Deportivo Maldonado",
+      "dep": "Cerro",
+      "ev_id": "10000",
+      "dep_id": "5490",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
       "id": "401883115",
       "lig": "esp.2",
       "tarih": "2026-11-14T20:00Z",
@@ -28341,6 +30992,94 @@
       "dep_gol": 2
     },
     {
+      "id": "401877770",
+      "lig": "col.1",
+      "tarih": "2026-11-14T20:30Z",
+      "ev": "Águilas Doradas",
+      "dep": "Independiente Medellín",
+      "ev_id": "9762",
+      "dep_id": "2690",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401877893",
+      "lig": "col.1",
+      "tarih": "2026-11-14T20:30Z",
+      "ev": "Deportivo Cali",
+      "dep": "Deportes Tolima",
+      "ev_id": "2672",
+      "dep_id": "5489",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401877917",
+      "lig": "col.1",
+      "tarih": "2026-11-14T20:30Z",
+      "ev": "Atlético Bucaramanga",
+      "dep": "Fortaleza CEIF",
+      "ev_id": "6137",
+      "dep_id": "4928",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401877919",
+      "lig": "col.1",
+      "tarih": "2026-11-14T20:30Z",
+      "ev": "Deportivo Pereira",
+      "dep": "América de Cali",
+      "ev_id": "5486",
+      "dep_id": "8109",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
+      "id": "401878024",
+      "lig": "col.1",
+      "tarih": "2026-11-14T20:30Z",
+      "ev": "Millonarios",
+      "dep": "Alianza FC",
+      "ev_id": "5484",
+      "dep_id": "9761",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401878029",
+      "lig": "col.1",
+      "tarih": "2026-11-14T20:30Z",
+      "ev": "Atlético Nacional",
+      "dep": "Once Caldas",
+      "ev_id": "5264",
+      "dep_id": "2919",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401878043",
+      "lig": "col.1",
+      "tarih": "2026-11-14T20:30Z",
+      "ev": "Cúcuta Deportivo",
+      "dep": "Jaguares de Córdoba",
+      "ev_id": "6101",
+      "dep_id": "10309",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401932761",
+      "lig": "arg.2",
+      "tarih": "2026-11-14T21:00Z",
+      "ev": "Colón (Santa Fe)",
+      "dep": "Midland",
+      "ev_id": "7",
+      "dep_id": "10109",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
       "id": "401841311",
       "lig": "bra.1",
       "tarih": "2026-11-14T21:30Z",
@@ -28350,6 +31089,39 @@
       "dep_id": "7632",
       "ev_gol": 0,
       "dep_gol": 0
+    },
+    {
+      "id": "401932762",
+      "lig": "arg.2",
+      "tarih": "2026-11-14T23:00Z",
+      "ev": "Gimnasia y Esgrima (Jujuy)",
+      "dep": "Almirante Brown",
+      "ev_id": "5263",
+      "dep_id": "9740",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401876988",
+      "lig": "mex.1",
+      "tarih": "2026-11-14T23:00Z",
+      "ev": "Querétaro",
+      "dep": "Monterrey",
+      "ev_id": "222",
+      "dep_id": "220",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401933256",
+      "lig": "uru.1",
+      "tarih": "2026-11-14T23:00Z",
+      "ev": "Nacional",
+      "dep": "Albion FC",
+      "ev_id": "2684",
+      "dep_id": "21403",
+      "ev_gol": 1,
+      "dep_gol": 1
     },
     {
       "id": "401841175",
@@ -28418,6 +31190,94 @@
       "dep_gol": 0
     },
     {
+      "id": "401932764",
+      "lig": "arg.2",
+      "tarih": "2026-11-15T18:00Z",
+      "ev": "Deportivo Morón",
+      "dep": "Colegiales",
+      "ev_id": "10154",
+      "dep_id": "10149",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401886113",
+      "lig": "per.1",
+      "tarih": "2026-11-15T18:00Z",
+      "ev": "Comerciantes Unidos",
+      "dep": "Sport Boys",
+      "ev_id": "18153",
+      "dep_id": "5570",
+      "ev_gol": 3,
+      "dep_gol": 3
+    },
+    {
+      "id": "401933255",
+      "lig": "uru.1",
+      "tarih": "2026-11-15T19:30Z",
+      "ev": "Danubio",
+      "dep": "Liverpool",
+      "ev_id": "4817",
+      "dep_id": "5492",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401932779",
+      "lig": "arg.2",
+      "tarih": "2026-11-15T20:00Z",
+      "ev": "Godoy Cruz Antonio Tomba",
+      "dep": "Tristán Suárez",
+      "ev_id": "6756",
+      "dep_id": "10163",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "401886137",
+      "lig": "per.1",
+      "tarih": "2026-11-15T20:15Z",
+      "ev": "Juan Pablo II",
+      "dep": "Deportivo Garcilaso",
+      "ev_id": "22534",
+      "dep_id": "21819",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401933376",
+      "lig": "uru.1",
+      "tarih": "2026-11-15T23:00Z",
+      "ev": "Defensor Sporting",
+      "dep": "Peñarol",
+      "ev_id": "1007",
+      "dep_id": "2683",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401932782",
+      "lig": "arg.2",
+      "tarih": "2026-11-15T23:30Z",
+      "ev": "Ferro Carril Oeste",
+      "dep": "Gimnasia y Tiro (Salta)",
+      "ev_id": "9743",
+      "dep_id": "10743",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401886134",
+      "lig": "per.1",
+      "tarih": "2026-11-16T18:00Z",
+      "ev": "UTC",
+      "dep": "Los Chankas",
+      "ev_id": "10122",
+      "dep_id": "22168",
+      "ev_gol": 5,
+      "dep_gol": 3
+    },
+    {
       "id": "401883305",
       "lig": "esp.2",
       "tarih": "2026-11-16T19:30Z",
@@ -28427,6 +31287,50 @@
       "dep_id": "131858",
       "ev_gol": 1,
       "dep_gol": 0
+    },
+    {
+      "id": "401886119",
+      "lig": "per.1",
+      "tarih": "2026-11-16T20:15Z",
+      "ev": "Deportivo Moquegua",
+      "dep": "Atlético Grau",
+      "ev_id": "131654",
+      "dep_id": "20293",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401886121",
+      "lig": "per.1",
+      "tarih": "2026-11-16T20:15Z",
+      "ev": "Cusco FC",
+      "dep": "ADT",
+      "ev_id": "11995",
+      "dep_id": "21314",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401933375",
+      "lig": "uru.1",
+      "tarih": "2026-11-16T23:00Z",
+      "ev": "Montevideo Wanderers",
+      "dep": "Juventud",
+      "ev_id": "5501",
+      "dep_id": "8416",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401886138",
+      "lig": "per.1",
+      "tarih": "2026-11-18T20:00Z",
+      "ev": "Alianza Atlético",
+      "dep": "Melgar",
+      "ev_id": "5267",
+      "dep_id": "7312",
+      "ev_gol": 1,
+      "dep_gol": 1
     },
     {
       "id": "401841315",
@@ -28495,6 +31399,39 @@
       "dep_gol": 0
     },
     {
+      "id": "401934686",
+      "lig": "uru.1",
+      "tarih": "2026-11-19T19:30Z",
+      "ev": "Peñarol",
+      "dep": "Cerro Largo",
+      "ev_id": "2683",
+      "dep_id": "9902",
+      "ev_gol": 3,
+      "dep_gol": 0
+    },
+    {
+      "id": "401934703",
+      "lig": "uru.1",
+      "tarih": "2026-11-19T19:30Z",
+      "ev": "Progreso",
+      "dep": "Montevideo City Torque",
+      "ev_id": "6866",
+      "dep_id": "19002",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401934704",
+      "lig": "uru.1",
+      "tarih": "2026-11-19T19:30Z",
+      "ev": "Boston River",
+      "dep": "Deportivo Maldonado",
+      "ev_id": "9999",
+      "dep_id": "10000",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
       "id": "401841308",
       "lig": "bra.1",
       "tarih": "2026-11-19T22:30Z",
@@ -28528,6 +31465,94 @@
       "dep_gol": 1
     },
     {
+      "id": "401933535",
+      "lig": "usa.1",
+      "tarih": "2026-11-20T00:30Z",
+      "ev": "Orlando City SC",
+      "dep": "FC Cincinnati",
+      "ev_id": "12011",
+      "dep_id": "18267",
+      "ev_gol": 1,
+      "dep_gol": 3
+    },
+    {
+      "id": "401892138",
+      "lig": "aus.1",
+      "tarih": "2026-11-20T08:40Z",
+      "ev": "Western Sydney Wanderers FC",
+      "dep": "Adelaide United FC",
+      "ev_id": "13696",
+      "dep_id": "5321",
+      "ev_gol": 4,
+      "dep_gol": 2
+    },
+    {
+      "id": "401877534",
+      "lig": "jpn.1",
+      "tarih": "2026-11-20T10:00Z",
+      "ev": "Kashima Antlers",
+      "dep": "Shimizu S-Pulse",
+      "ev_id": "7115",
+      "dep_id": "7104",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401877548",
+      "lig": "jpn.1",
+      "tarih": "2026-11-20T10:00Z",
+      "ev": "Vissel Kobe",
+      "dep": "Mito Hollyhock",
+      "ev_id": "7477",
+      "dep_id": "131701",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401877553",
+      "lig": "jpn.1",
+      "tarih": "2026-11-20T10:00Z",
+      "ev": "Kashiwa Reysol",
+      "dep": "JEF United Ichihara-Chiba",
+      "ev_id": "7476",
+      "dep_id": "7111",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401925412",
+      "lig": "ind.1",
+      "tarih": "2026-11-20T11:30Z",
+      "ev": "East Bengal FC",
+      "dep": "Sporting Club Delhi",
+      "ev_id": "8897",
+      "dep_id": "131703",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401925411",
+      "lig": "ind.1",
+      "tarih": "2026-11-20T14:00Z",
+      "ev": "Bengaluru FC",
+      "dep": "Mumbai City FC",
+      "ev_id": "18851",
+      "dep_id": "18002",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401921320",
+      "lig": "ecu.1",
+      "tarih": "2026-11-20T17:00Z",
+      "ev": "Independiente del Valle",
+      "dep": "Macará",
+      "ev_id": "17086",
+      "dep_id": "18439",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
       "id": "401885049",
       "lig": "ger.2",
       "tarih": "2026-11-20T17:30Z",
@@ -28546,6 +31571,17 @@
       "dep": "1. FC Heidenheim 1846",
       "ev_id": "3812",
       "dep_id": "6418",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "401900905",
+      "lig": "ksa.1",
+      "tarih": "2026-11-20T17:30Z",
+      "ev": "Al Ahli",
+      "dep": "Al Nassr",
+      "ev_id": "8346",
+      "dep_id": "817",
       "ev_gol": 3,
       "dep_gol": 1
     },
@@ -28770,6 +31806,39 @@
       "dep_gol": 0
     },
     {
+      "id": "401934685",
+      "lig": "uru.1",
+      "tarih": "2026-11-20T19:30Z",
+      "ev": "Liverpool",
+      "dep": "Montevideo Wanderers",
+      "ev_id": "5492",
+      "dep_id": "5501",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
+      "id": "401934701",
+      "lig": "uru.1",
+      "tarih": "2026-11-20T19:30Z",
+      "ev": "Racing (Montevideo)",
+      "dep": "Central Español Fútbol Club",
+      "ev_id": "9903",
+      "dep_id": "131688",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401934702",
+      "lig": "uru.1",
+      "tarih": "2026-11-20T19:30Z",
+      "ev": "Cerro",
+      "dep": "Nacional",
+      "ev_id": "5490",
+      "dep_id": "2684",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
       "id": "401878937",
       "lig": "bel.1",
       "tarih": "2026-11-20T19:45Z",
@@ -28825,6 +31894,226 @@
       "dep_gol": 1
     },
     {
+      "id": "401888560",
+      "lig": "par.1",
+      "tarih": "2026-11-20T20:30Z",
+      "ev": "Sportivo Ameliano",
+      "dep": "Sportivo Luqueño",
+      "ev_id": "21313",
+      "dep_id": "5583",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401850692",
+      "lig": "chi.1",
+      "tarih": "2026-11-20T21:00Z",
+      "ev": "Cobresal",
+      "dep": "Audax Italiano",
+      "ev_id": "4133",
+      "dep_id": "4138",
+      "ev_gol": 3,
+      "dep_gol": 2
+    },
+    {
+      "id": "401934708",
+      "lig": "col.1",
+      "tarih": "2026-11-20T21:30Z",
+      "ev": "Independiente Medellín",
+      "dep": "Independiente Santa Fe",
+      "ev_id": "2690",
+      "dep_id": "5488",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401888559",
+      "lig": "par.1",
+      "tarih": "2026-11-20T23:00Z",
+      "ev": "Deportivo Recoleta",
+      "dep": "Guaraní",
+      "ev_id": "22517",
+      "dep_id": "7385",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401850695",
+      "lig": "chi.1",
+      "tarih": "2026-11-20T23:30Z",
+      "ev": "Palestino",
+      "dep": "Unión La Calera",
+      "ev_id": "4422",
+      "dep_id": "10144",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401934690",
+      "lig": "col.1",
+      "tarih": "2026-11-20T23:35Z",
+      "ev": "Atlético Bucaramanga",
+      "dep": "América de Cali",
+      "ev_id": "6137",
+      "dep_id": "8109",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401877054",
+      "lig": "mex.1",
+      "tarih": "2026-11-21T01:00Z",
+      "ev": "Puebla",
+      "dep": "Atlético de San Luis",
+      "ev_id": "231",
+      "dep_id": "15720",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401934707",
+      "lig": "col.1",
+      "tarih": "2026-11-21T01:40Z",
+      "ev": "Deportivo Cali",
+      "dep": "Millonarios",
+      "ev_id": "2672",
+      "dep_id": "5484",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401877053",
+      "lig": "mex.1",
+      "tarih": "2026-11-21T03:00Z",
+      "ev": "FC Juárez",
+      "dep": "Atlas",
+      "ev_id": "17851",
+      "dep_id": "216",
+      "ev_gol": 3,
+      "dep_gol": 3
+    },
+    {
+      "id": "401877052",
+      "lig": "mex.1",
+      "tarih": "2026-11-21T03:10Z",
+      "ev": "Tijuana",
+      "dep": "Atlante",
+      "ev_id": "10125",
+      "dep_id": "226",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401892137",
+      "lig": "aus.1",
+      "tarih": "2026-11-21T04:00Z",
+      "ev": "Auckland FC",
+      "dep": "Melbourne Victory",
+      "ev_id": "22344",
+      "dep_id": "5328",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401877531",
+      "lig": "jpn.1",
+      "tarih": "2026-11-21T05:00Z",
+      "ev": "Sanfrecce Hiroshima",
+      "dep": "Yokohama F. Marinos",
+      "ev_id": "7114",
+      "dep_id": "7116",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401877533",
+      "lig": "jpn.1",
+      "tarih": "2026-11-21T05:00Z",
+      "ev": "Tokyo Verdy 1969",
+      "dep": "Nagoya Grampus",
+      "ev_id": "3393",
+      "dep_id": "7108",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401877550",
+      "lig": "jpn.1",
+      "tarih": "2026-11-21T05:00Z",
+      "ev": "Kyoto Sanga",
+      "dep": "Urawa Red Diamonds",
+      "ev_id": "21361",
+      "dep_id": "3385",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401877552",
+      "lig": "jpn.1",
+      "tarih": "2026-11-21T05:00Z",
+      "ev": "Machida Zelvia",
+      "dep": "V-Varen Nagasaki",
+      "ev_id": "22167",
+      "dep_id": "19001",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401892136",
+      "lig": "aus.1",
+      "tarih": "2026-11-21T06:00Z",
+      "ev": "Central Coast Mariners FC",
+      "dep": "Perth Glory FC",
+      "ev_id": "5325",
+      "dep_id": "5322",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401877549",
+      "lig": "jpn.1",
+      "tarih": "2026-11-21T06:00Z",
+      "ev": "Cerezo Osaka",
+      "dep": "FC Tokyo",
+      "ev_id": "7109",
+      "dep_id": "3384",
+      "ev_gol": 0,
+      "dep_gol": 3
+    },
+    {
+      "id": "401877551",
+      "lig": "jpn.1",
+      "tarih": "2026-11-21T06:00Z",
+      "ev": "Kawasaki Frontale",
+      "dep": "Avispa Fukuoka",
+      "ev_id": "7112",
+      "dep_id": "7107",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401877532",
+      "lig": "jpn.1",
+      "tarih": "2026-11-21T07:00Z",
+      "ev": "Gamba Osaka",
+      "dep": "Fagiano Okayama",
+      "ev_id": "7102",
+      "dep_id": "22522",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401892135",
+      "lig": "aus.1",
+      "tarih": "2026-11-21T08:40Z",
+      "ev": "Brisbane Roar FC",
+      "dep": "Sydney FC",
+      "ev_id": "5326",
+      "dep_id": "5327",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
       "id": "401888247",
       "lig": "tur.1",
       "tarih": "2026-11-21T10:30Z",
@@ -28834,6 +32123,17 @@
       "dep_id": "20070",
       "ev_gol": 1,
       "dep_gol": 0
+    },
+    {
+      "id": "401925410",
+      "lig": "ind.1",
+      "tarih": "2026-11-21T11:30Z",
+      "ev": "Chennaiyin FC",
+      "dep": "Punjab FC",
+      "ev_id": "18000",
+      "dep_id": "18894",
+      "ev_gol": 1,
+      "dep_gol": 1
     },
     {
       "id": "401885051",
@@ -29045,6 +32345,17 @@
       "dep_gol": 2
     },
     {
+      "id": "401925409",
+      "lig": "ind.1",
+      "tarih": "2026-11-21T14:00Z",
+      "ev": "NorthEast United FC",
+      "dep": "FC GOA",
+      "ev_id": "18004",
+      "dep_id": "18003",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
       "id": "401874981",
       "lig": "ita.1",
       "tarih": "2026-11-21T14:00Z",
@@ -29208,6 +32519,17 @@
       "dep_id": "936",
       "ev_gol": 2,
       "dep_gol": 2
+    },
+    {
+      "id": "401850699",
+      "lig": "chi.1",
+      "tarih": "2026-11-21T15:00Z",
+      "ev": "Coquimbo Unido",
+      "dep": "Everton CD",
+      "ev_id": "8186",
+      "dep_id": "4129",
+      "ev_gol": 2,
+      "dep_gol": 1
     },
     {
       "id": "401878754",
@@ -30013,6 +33335,28 @@
       "dep_gol": 1
     },
     {
+      "id": "401930041",
+      "lig": "bol.1",
+      "tarih": "2026-11-21T19:00Z",
+      "ev": "Real Tomayapo",
+      "dep": "Nacional Potosí",
+      "ev_id": "20890",
+      "dep_id": "10311",
+      "ev_gol": 1,
+      "dep_gol": 5
+    },
+    {
+      "id": "401921364",
+      "lig": "ecu.1",
+      "tarih": "2026-11-21T19:00Z",
+      "ev": "Técnico Universitario",
+      "dep": "Deportivo Cuenca",
+      "ev_id": "9292",
+      "dep_id": "4812",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
       "id": "401876684",
       "lig": "fra.2",
       "tarih": "2026-11-21T19:00Z",
@@ -30022,6 +33366,17 @@
       "dep_id": "178",
       "ev_gol": 0,
       "dep_gol": 1
+    },
+    {
+      "id": "401933733",
+      "lig": "usa.1",
+      "tarih": "2026-11-21T19:00Z",
+      "ev": "New England Revolution",
+      "dep": "Philadelphia Union",
+      "ev_id": "189",
+      "dep_id": "10739",
+      "ev_gol": 2,
+      "dep_gol": 0
     },
     {
       "id": "401841322",
@@ -30134,6 +33489,17 @@
       "dep_gol": 2
     },
     {
+      "id": "401933215",
+      "lig": "arg.2",
+      "tarih": "2026-11-21T20:00Z",
+      "ev": "Ciudad de Bolívar",
+      "dep": "Atlanta",
+      "ev_id": "21799",
+      "dep_id": "10146",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
       "id": "401882798",
       "lig": "esp.1",
       "tarih": "2026-11-21T20:00Z",
@@ -30189,6 +33555,17 @@
       "dep_gol": 2
     },
     {
+      "id": "401933197",
+      "lig": "arg.2",
+      "tarih": "2026-11-21T20:30Z",
+      "ev": "Colón (Santa Fe)",
+      "dep": "Deportivo Morón",
+      "ev_id": "7",
+      "dep_id": "10154",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
       "id": "401841327",
       "lig": "bra.1",
       "tarih": "2026-11-21T20:30Z",
@@ -30200,6 +33577,138 @@
       "dep_gol": 1
     },
     {
+      "id": "401886135",
+      "lig": "per.1",
+      "tarih": "2026-11-21T20:30Z",
+      "ev": "Alianza Lima",
+      "dep": "FC Cajamarca",
+      "ev_id": "2680",
+      "dep_id": "131655",
+      "ev_gol": 5,
+      "dep_gol": 0
+    },
+    {
+      "id": "401850696",
+      "lig": "chi.1",
+      "tarih": "2026-11-21T21:00Z",
+      "ev": "O'Higgins",
+      "dep": "Universidad de Chile",
+      "ev_id": "6072",
+      "dep_id": "4139",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401933732",
+      "lig": "usa.1",
+      "tarih": "2026-11-21T21:00Z",
+      "ev": "FC Dallas",
+      "dep": "Portland Timbers",
+      "ev_id": "185",
+      "dep_id": "9723",
+      "ev_gol": 3,
+      "dep_gol": 0
+    },
+    {
+      "id": "401930040",
+      "lig": "bol.1",
+      "tarih": "2026-11-21T21:15Z",
+      "ev": "ABB",
+      "dep": "Aurora",
+      "ev_id": "130875",
+      "dep_id": "6046",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401921326",
+      "lig": "ecu.1",
+      "tarih": "2026-11-21T21:30Z",
+      "ev": "Universidad Católica (Quito)",
+      "dep": "Barcelona SC",
+      "ev_id": "9283",
+      "dep_id": "2686",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401930989",
+      "lig": "ven.1",
+      "tarih": "2026-11-21T21:30Z",
+      "ev": "Carabobo",
+      "dep": "Portuguesa",
+      "ev_id": "6037",
+      "dep_id": "6762",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401930995",
+      "lig": "ven.1",
+      "tarih": "2026-11-21T21:30Z",
+      "ev": "Deportivo Táchira",
+      "dep": "Caracas FC",
+      "ev_id": "4818",
+      "dep_id": "4811",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401877050",
+      "lig": "mex.1",
+      "tarih": "2026-11-21T22:50Z",
+      "ev": "Pachuca",
+      "dep": "Toluca",
+      "ev_id": "234",
+      "dep_id": "223",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401877051",
+      "lig": "mex.1",
+      "tarih": "2026-11-21T23:00Z",
+      "ev": "Santos",
+      "dep": "León",
+      "ev_id": "225",
+      "dep_id": "228",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401933739",
+      "lig": "usa.1",
+      "tarih": "2026-11-21T23:00Z",
+      "ev": "Inter Miami CF",
+      "dep": "Columbus Crew",
+      "ev_id": "20232",
+      "dep_id": "183",
+      "ev_gol": 0,
+      "dep_gol": 3
+    },
+    {
+      "id": "401930030",
+      "lig": "bol.1",
+      "tarih": "2026-11-21T23:30Z",
+      "ev": "Oriente Petrolero",
+      "dep": "Independiente Petrolero",
+      "ev_id": "2682",
+      "dep_id": "20889",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401850694",
+      "lig": "chi.1",
+      "tarih": "2026-11-21T23:30Z",
+      "ev": "Universidad de Concepción",
+      "dep": "Ñublense",
+      "ev_id": "5362",
+      "dep_id": "7427",
+      "ev_gol": 2,
+      "dep_gol": 3
+    },
+    {
       "id": "401841325",
       "lig": "bra.1",
       "tarih": "2026-11-22T00:00Z",
@@ -30209,6 +33718,61 @@
       "dep_id": "2022",
       "ev_gol": 1,
       "dep_gol": 2
+    },
+    {
+      "id": "401933196",
+      "lig": "arg.2",
+      "tarih": "2026-11-22T00:30Z",
+      "ev": "Gimnasia y Esgrima (Jujuy)",
+      "dep": "Deportivo Madryn",
+      "ev_id": "5263",
+      "dep_id": "18260",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401877049",
+      "lig": "mex.1",
+      "tarih": "2026-11-22T01:00Z",
+      "ev": "Pumas UNAM",
+      "dep": "Monterrey",
+      "ev_id": "233",
+      "dep_id": "220",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
+      "id": "401934689",
+      "lig": "col.1",
+      "tarih": "2026-11-22T01:15Z",
+      "ev": "Once Caldas",
+      "dep": "Atlético Nacional",
+      "ev_id": "2919",
+      "dep_id": "5264",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401892134",
+      "lig": "aus.1",
+      "tarih": "2026-11-22T02:00Z",
+      "ev": "Wellington Phoenix",
+      "dep": "Macarthur FC",
+      "ev_id": "8352",
+      "dep_id": "19340",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401877048",
+      "lig": "mex.1",
+      "tarih": "2026-11-22T03:00Z",
+      "ev": "Tigres UANL",
+      "dep": "América",
+      "ev_id": "232",
+      "dep_id": "227",
+      "ev_gol": 1,
+      "dep_gol": 0
     },
     {
       "id": "401888243",
@@ -30464,6 +34028,17 @@
       "dep_gol": 1
     },
     {
+      "id": "401925408",
+      "lig": "ind.1",
+      "tarih": "2026-11-22T14:00Z",
+      "ev": "Churchill Brothers",
+      "dep": "Mohun Bagan Super Giant",
+      "ev_id": "8896",
+      "dep_id": "20774",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
       "id": "401874960",
       "lig": "ita.1",
       "tarih": "2026-11-22T14:00Z",
@@ -30517,6 +34092,17 @@
       "dep_id": "5807",
       "ev_gol": 0,
       "dep_gol": 1
+    },
+    {
+      "id": "401850697",
+      "lig": "chi.1",
+      "tarih": "2026-11-22T15:00Z",
+      "ev": "Huachipato",
+      "dep": "Deportes Concepcion",
+      "ev_id": "4134",
+      "dep_id": "8110",
+      "ev_gol": 0,
+      "dep_gol": 0
     },
     {
       "id": "401874541",
@@ -30660,6 +34246,17 @@
       "dep_id": "3952",
       "ev_gol": 1,
       "dep_gol": 1
+    },
+    {
+      "id": "401921363",
+      "lig": "ecu.1",
+      "tarih": "2026-11-22T16:30Z",
+      "ev": "Manta F.C.",
+      "dep": "Delfín",
+      "ev_id": "10307",
+      "dep_id": "1011",
+      "ev_gol": 2,
+      "dep_gol": 2
     },
     {
       "id": "401878755",
@@ -30816,6 +34413,17 @@
       "dep_gol": 1
     },
     {
+      "id": "401930029",
+      "lig": "bol.1",
+      "tarih": "2026-11-22T19:00Z",
+      "ev": "Real Potosí",
+      "dep": "Bolívar",
+      "ev_id": "6051",
+      "dep_id": "2681",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
       "id": "401841318",
       "lig": "bra.1",
       "tarih": "2026-11-22T19:00Z",
@@ -30825,6 +34433,17 @@
       "dep_id": "4936",
       "ev_gol": 4,
       "dep_gol": 2
+    },
+    {
+      "id": "401921333",
+      "lig": "ecu.1",
+      "tarih": "2026-11-22T19:00Z",
+      "ev": "Orense",
+      "dep": "Mushuc Runa",
+      "ev_id": "20695",
+      "dep_id": "17176",
+      "ev_gol": 2,
+      "dep_gol": 3
     },
     {
       "id": "401876400",
@@ -30871,6 +34490,94 @@
       "dep_gol": 0
     },
     {
+      "id": "401886120",
+      "lig": "per.1",
+      "tarih": "2026-11-22T20:00Z",
+      "ev": "Sporting Cristal",
+      "dep": "Cienciano del Cusco",
+      "ev_id": "2673",
+      "dep_id": "3372",
+      "ev_gol": 4,
+      "dep_gol": 1
+    },
+    {
+      "id": "401886136",
+      "lig": "per.1",
+      "tarih": "2026-11-22T20:00Z",
+      "ev": "Sport Huancayo",
+      "dep": "Universitario",
+      "ev_id": "10318",
+      "dep_id": "2685",
+      "ev_gol": 4,
+      "dep_gol": 1
+    },
+    {
+      "id": "401850693",
+      "lig": "chi.1",
+      "tarih": "2026-11-22T21:00Z",
+      "ev": "Colo Colo",
+      "dep": "Universidad Católica",
+      "ev_id": "2688",
+      "dep_id": "885",
+      "ev_gol": 3,
+      "dep_gol": 0
+    },
+    {
+      "id": "401888645",
+      "lig": "par.1",
+      "tarih": "2026-11-22T21:00Z",
+      "ev": "Club Olimpia",
+      "dep": "Sportivo Trinidense",
+      "ev_id": "2675",
+      "dep_id": "7466",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401888646",
+      "lig": "par.1",
+      "tarih": "2026-11-22T21:00Z",
+      "ev": "Rubio Ñú",
+      "dep": "Libertad",
+      "ev_id": "10080",
+      "dep_id": "2670",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401933731",
+      "lig": "usa.1",
+      "tarih": "2026-11-22T21:00Z",
+      "ev": "Nashville SC",
+      "dep": "FC Cincinnati",
+      "ev_id": "18986",
+      "dep_id": "18267",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401930990",
+      "lig": "ven.1",
+      "tarih": "2026-11-22T21:00Z",
+      "ev": "Metropolitanos",
+      "dep": "Deportivo La Guaira",
+      "ev_id": "13481",
+      "dep_id": "17090",
+      "ev_gol": 1,
+      "dep_gol": 5
+    },
+    {
+      "id": "401930039",
+      "lig": "bol.1",
+      "tarih": "2026-11-22T21:15Z",
+      "ev": "The Strongest",
+      "dep": "Blooming",
+      "ev_id": "2687",
+      "dep_id": "6047",
+      "ev_gol": 4,
+      "dep_gol": 0
+    },
+    {
       "id": "401841324",
       "lig": "bra.1",
       "tarih": "2026-11-22T21:30Z",
@@ -30880,6 +34587,17 @@
       "dep_id": "9169",
       "ev_gol": 1,
       "dep_gol": 0
+    },
+    {
+      "id": "401921327",
+      "lig": "ecu.1",
+      "tarih": "2026-11-22T21:30Z",
+      "ev": "Liga de Quito",
+      "dep": "Aucas",
+      "ev_id": "4816",
+      "dep_id": "6017",
+      "ev_gol": 0,
+      "dep_gol": 1
     },
     {
       "id": "401933761",
@@ -30904,6 +34622,61 @@
       "dep_gol": 0
     },
     {
+      "id": "401877047",
+      "lig": "mex.1",
+      "tarih": "2026-11-22T23:07Z",
+      "ev": "Guadalajara",
+      "dep": "Cruz Azul",
+      "ev_id": "219",
+      "dep_id": "218",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401930028",
+      "lig": "bol.1",
+      "tarih": "2026-11-22T23:30Z",
+      "ev": "San Antonio Bulo Bulo",
+      "dep": "Always Ready",
+      "ev_id": "22137",
+      "dep_id": "19425",
+      "ev_gol": 0,
+      "dep_gol": 3
+    },
+    {
+      "id": "401850698",
+      "lig": "chi.1",
+      "tarih": "2026-11-22T23:30Z",
+      "ev": "Deportes Limache",
+      "dep": "La Serena",
+      "ev_id": "19195",
+      "dep_id": "4137",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401933730",
+      "lig": "usa.1",
+      "tarih": "2026-11-22T23:30Z",
+      "ev": "Chicago Fire FC",
+      "dep": "Charlotte FC",
+      "ev_id": "182",
+      "dep_id": "21300",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401933216",
+      "lig": "arg.2",
+      "tarih": "2026-11-23T00:00Z",
+      "ev": "Gimnasia y Tiro (Salta)",
+      "dep": "Tristán Suárez",
+      "ev_id": "10743",
+      "dep_id": "10163",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
       "id": "401933762",
       "lig": "arg.1",
       "tarih": "2026-11-23T01:00Z",
@@ -30913,6 +34686,28 @@
       "dep_id": "10",
       "ev_gol": 2,
       "dep_gol": 1
+    },
+    {
+      "id": "401877046",
+      "lig": "mex.1",
+      "tarih": "2026-11-23T01:10Z",
+      "ev": "Querétaro",
+      "dep": "Necaxa",
+      "ev_id": "222",
+      "dep_id": "229",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401933729",
+      "lig": "usa.1",
+      "tarih": "2026-11-23T01:30Z",
+      "ev": "Vancouver Whitecaps",
+      "dep": "Real Salt Lake",
+      "ev_id": "9727",
+      "dep_id": "4771",
+      "ev_gol": 2,
+      "dep_gol": 0
     },
     {
       "id": "401896728",
@@ -30970,6 +34765,17 @@
       "dep_gol": 1
     },
     {
+      "id": "401930027",
+      "lig": "bol.1",
+      "tarih": "2026-11-23T19:00Z",
+      "ev": "Real Oruro",
+      "dep": "Guabirá",
+      "ev_id": "22523",
+      "dep_id": "9497",
+      "ev_gol": 0,
+      "dep_gol": 3
+    },
+    {
       "id": "401875835",
       "lig": "ned.2",
       "tarih": "2026-11-23T19:00Z",
@@ -31012,6 +34818,17 @@
       "dep_id": "6832",
       "ev_gol": 2,
       "dep_gol": 3
+    },
+    {
+      "id": "401934684",
+      "lig": "uru.1",
+      "tarih": "2026-11-23T19:30Z",
+      "ev": "Juventud",
+      "dep": "Defensor Sporting",
+      "ev_id": "8416",
+      "dep_id": "1007",
+      "ev_gol": 0,
+      "dep_gol": 1
     },
     {
       "id": "401876683",
@@ -31069,6 +34886,28 @@
       "dep_gol": 1
     },
     {
+      "id": "401888561",
+      "lig": "par.1",
+      "tarih": "2026-11-23T21:00Z",
+      "ev": "2 de Mayo",
+      "dep": "Sportivo San Lorenzo",
+      "ev_id": "6097",
+      "dep_id": "17671",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401930038",
+      "lig": "bol.1",
+      "tarih": "2026-11-23T21:15Z",
+      "ev": "Universitario de Vinto",
+      "dep": "GV San José",
+      "ev_id": "21379",
+      "dep_id": "22174",
+      "ev_gol": 3,
+      "dep_gol": 0
+    },
+    {
       "id": "401841323",
       "lig": "bra.1",
       "tarih": "2026-11-23T22:30Z",
@@ -31078,6 +34917,17 @@
       "dep_id": "3457",
       "ev_gol": 2,
       "dep_gol": 5
+    },
+    {
+      "id": "401934683",
+      "lig": "uru.1",
+      "tarih": "2026-11-23T22:30Z",
+      "ev": "Albion FC",
+      "dep": "Danubio",
+      "ev_id": "21403",
+      "dep_id": "4817",
+      "ev_gol": 1,
+      "dep_gol": 1
     },
     {
       "id": "401841326",
@@ -31091,6 +34941,17 @@
       "dep_gol": 1
     },
     {
+      "id": "401888562",
+      "lig": "par.1",
+      "tarih": "2026-11-23T23:15Z",
+      "ev": "Nacional Asunción",
+      "dep": "Cerro Porteño",
+      "ev_id": "5584",
+      "dep_id": "2671",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
       "id": "401841320",
       "lig": "bra.1",
       "tarih": "2026-11-24T00:00Z",
@@ -31100,6 +34961,50 @@
       "dep_id": "6273",
       "ev_gol": 0,
       "dep_gol": 2
+    },
+    {
+      "id": "401933728",
+      "lig": "usa.1",
+      "tarih": "2026-11-24T01:15Z",
+      "ev": "St. Louis CITY SC",
+      "dep": "LAFC",
+      "ev_id": "21812",
+      "dep_id": "18966",
+      "ev_gol": 3,
+      "dep_gol": 2
+    },
+    {
+      "id": "401925407",
+      "lig": "ind.1",
+      "tarih": "2026-11-24T14:00Z",
+      "ev": "NorthEast United FC",
+      "dep": "Sporting Club Delhi",
+      "ev_id": "18004",
+      "dep_id": "131703",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401902004",
+      "lig": "rsa.1",
+      "tarih": "2026-11-24T17:30Z",
+      "ev": "Orlando Pirates",
+      "dep": "Golden Arrows",
+      "ev_id": "7085",
+      "dep_id": "7077",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401902008",
+      "lig": "rsa.1",
+      "tarih": "2026-11-24T17:30Z",
+      "ev": "Durban City",
+      "dep": "Polokwane City FC",
+      "ev_id": "22348",
+      "dep_id": "7099",
+      "ev_gol": 3,
+      "dep_gol": 1
     },
     {
       "id": "401899536",
@@ -31454,6 +35359,116 @@
       "dep_gol": 0
     },
     {
+      "id": "401934688",
+      "lig": "col.1",
+      "tarih": "2026-11-24T23:20Z",
+      "ev": "Millonarios",
+      "dep": "Atlético Bucaramanga",
+      "ev_id": "5484",
+      "dep_id": "6137",
+      "ev_gol": 4,
+      "dep_gol": 1
+    },
+    {
+      "id": "401934706",
+      "lig": "col.1",
+      "tarih": "2026-11-25T01:30Z",
+      "ev": "América de Cali",
+      "dep": "Deportivo Cali",
+      "ev_id": "8109",
+      "dep_id": "2672",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401933738",
+      "lig": "usa.1",
+      "tarih": "2026-11-25T03:00Z",
+      "ev": "San Jose Earthquakes",
+      "dep": "Houston Dynamo FC",
+      "ev_id": "191",
+      "dep_id": "6077",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401877527",
+      "lig": "jpn.1",
+      "tarih": "2026-11-25T10:00Z",
+      "ev": "Avispa Fukuoka",
+      "dep": "Yokohama F. Marinos",
+      "ev_id": "7107",
+      "dep_id": "7116",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401877528",
+      "lig": "jpn.1",
+      "tarih": "2026-11-25T10:00Z",
+      "ev": "Fagiano Okayama",
+      "dep": "Shimizu S-Pulse",
+      "ev_id": "22522",
+      "dep_id": "7104",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401877529",
+      "lig": "jpn.1",
+      "tarih": "2026-11-25T10:00Z",
+      "ev": "JEF United Ichihara-Chiba",
+      "dep": "Nagoya Grampus",
+      "ev_id": "7111",
+      "dep_id": "7108",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401877530",
+      "lig": "jpn.1",
+      "tarih": "2026-11-25T10:00Z",
+      "ev": "Mito Hollyhock",
+      "dep": "Tokyo Verdy 1969",
+      "ev_id": "131701",
+      "dep_id": "3393",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401877545",
+      "lig": "jpn.1",
+      "tarih": "2026-11-25T10:00Z",
+      "ev": "V-Varen Nagasaki",
+      "dep": "Kawasaki Frontale",
+      "ev_id": "19001",
+      "dep_id": "7112",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401877546",
+      "lig": "jpn.1",
+      "tarih": "2026-11-25T10:00Z",
+      "ev": "FC Tokyo",
+      "dep": "Sanfrecce Hiroshima",
+      "ev_id": "3384",
+      "dep_id": "7114",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401877547",
+      "lig": "jpn.1",
+      "tarih": "2026-11-25T10:30Z",
+      "ev": "Urawa Red Diamonds",
+      "dep": "Cerezo Osaka",
+      "ev_id": "3385",
+      "dep_id": "7109",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
       "id": "401899537",
       "lig": "ita.2",
       "tarih": "2026-11-25T18:00Z",
@@ -31586,6 +35601,17 @@
       "dep_gol": 1
     },
     {
+      "id": "401934687",
+      "lig": "col.1",
+      "tarih": "2026-11-25T23:20Z",
+      "ev": "Independiente Santa Fe",
+      "dep": "Once Caldas",
+      "ev_id": "5488",
+      "dep_id": "2919",
+      "ev_gol": 3,
+      "dep_gol": 0
+    },
+    {
       "id": "401933757",
       "lig": "arg.1",
       "tarih": "2026-11-26T00:00Z",
@@ -31595,6 +35621,83 @@
       "dep_id": "9744",
       "ev_gol": 2,
       "dep_gol": 0
+    },
+    {
+      "id": "401921355",
+      "lig": "ecu.1",
+      "tarih": "2026-11-26T00:00Z",
+      "ev": "Barcelona SC",
+      "dep": "Independiente del Valle",
+      "ev_id": "2686",
+      "dep_id": "17086",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401931986",
+      "lig": "mex.1",
+      "tarih": "2026-11-26T01:00Z",
+      "ev": "Toluca",
+      "dep": "Atlas",
+      "ev_id": "223",
+      "dep_id": "216",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401934705",
+      "lig": "col.1",
+      "tarih": "2026-11-26T01:30Z",
+      "ev": "Atlético Nacional",
+      "dep": "Independiente Medellín",
+      "ev_id": "5264",
+      "dep_id": "2690",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "401931998",
+      "lig": "mex.1",
+      "tarih": "2026-11-26T03:10Z",
+      "ev": "Monterrey",
+      "dep": "América",
+      "ev_id": "220",
+      "dep_id": "227",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401900874",
+      "lig": "ksa.1",
+      "tarih": "2026-11-26T14:25Z",
+      "ev": "Al Fateh",
+      "dep": "Al Riyadh",
+      "ev_id": "13033",
+      "dep_id": "21965",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401900443",
+      "lig": "ksa.1",
+      "tarih": "2026-11-26T15:05Z",
+      "ev": "Abha",
+      "dep": "Al Shabab",
+      "ev_id": "21833",
+      "dep_id": "793",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401900871",
+      "lig": "ksa.1",
+      "tarih": "2026-11-26T17:30Z",
+      "ev": "Al Faisaly",
+      "dep": "Al Diriyah",
+      "ev_id": "21446",
+      "dep_id": "131746",
+      "ev_gol": 2,
+      "dep_gol": 2
     },
     {
       "id": "401880728",
@@ -31617,6 +35720,72 @@
       "dep_id": "4936",
       "ev_gol": 3,
       "dep_gol": 1
+    },
+    {
+      "id": "401931982",
+      "lig": "mex.1",
+      "tarih": "2026-11-27T01:00Z",
+      "ev": "Pachuca",
+      "dep": "Guadalajara",
+      "ev_id": "234",
+      "dep_id": "219",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401931995",
+      "lig": "mex.1",
+      "tarih": "2026-11-27T03:10Z",
+      "ev": "León",
+      "dep": "Cruz Azul",
+      "ev_id": "228",
+      "dep_id": "218",
+      "ev_gol": 0,
+      "dep_gol": 4
+    },
+    {
+      "id": "401892133",
+      "lig": "aus.1",
+      "tarih": "2026-11-27T08:40Z",
+      "ev": "Macarthur FC",
+      "dep": "Melbourne City FC",
+      "ev_id": "19340",
+      "dep_id": "11143",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401900872",
+      "lig": "ksa.1",
+      "tarih": "2026-11-27T12:15Z",
+      "ev": "Al Kholood",
+      "dep": "Al Khaleej",
+      "ev_id": "22028",
+      "dep_id": "21829",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401925406",
+      "lig": "ind.1",
+      "tarih": "2026-11-27T14:00Z",
+      "ev": "Inter Kashi",
+      "dep": "Churchill Brothers",
+      "ev_id": "22069",
+      "dep_id": "8896",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401900870",
+      "lig": "ksa.1",
+      "tarih": "2026-11-27T14:20Z",
+      "ev": "Al Qadsiah",
+      "dep": "Al Fayha",
+      "ev_id": "22022",
+      "dep_id": "21827",
+      "ev_gol": 2,
+      "dep_gol": 0
     },
     {
       "id": "401888240",
@@ -31663,6 +35832,28 @@
       "dep_gol": 1
     },
     {
+      "id": "401900873",
+      "lig": "ksa.1",
+      "tarih": "2026-11-27T17:30Z",
+      "ev": "Al Ittihad",
+      "dep": "Neom SC",
+      "ev_id": "2276",
+      "dep_id": "130899",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401902007",
+      "lig": "rsa.1",
+      "tarih": "2026-11-27T17:30Z",
+      "ev": "Stellenbosch",
+      "dep": "TS Galaxy FC",
+      "ev_id": "18615",
+      "dep_id": "19298",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
       "id": "401874563",
       "lig": "den.1",
       "tarih": "2026-11-27T18:00Z",
@@ -31682,6 +35873,17 @@
       "ev_id": "21846",
       "dep_id": "4405",
       "ev_gol": 2,
+      "dep_gol": 3
+    },
+    {
+      "id": "401921332",
+      "lig": "ecu.1",
+      "tarih": "2026-11-27T19:00Z",
+      "ev": "Delfín",
+      "dep": "Orense",
+      "ev_id": "1011",
+      "dep_id": "20695",
+      "ev_gol": 0,
       "dep_gol": 3
     },
     {
@@ -31839,6 +36041,50 @@
       "dep_gol": 2
     },
     {
+      "id": "401888643",
+      "lig": "par.1",
+      "tarih": "2026-11-27T20:30Z",
+      "ev": "Nacional Asunción",
+      "dep": "Rubio Ñú",
+      "ev_id": "5584",
+      "dep_id": "10080",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "401921361",
+      "lig": "ecu.1",
+      "tarih": "2026-11-27T21:30Z",
+      "ev": "Deportivo Cuenca",
+      "dep": "Manta F.C.",
+      "ev_id": "4812",
+      "dep_id": "10307",
+      "ev_gol": 3,
+      "dep_gol": 0
+    },
+    {
+      "id": "401933218",
+      "lig": "arg.2",
+      "tarih": "2026-11-27T22:00Z",
+      "ev": "Atlanta",
+      "dep": "Ciudad de Bolívar",
+      "ev_id": "10146",
+      "dep_id": "21799",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401930037",
+      "lig": "bol.1",
+      "tarih": "2026-11-27T23:00Z",
+      "ev": "Independiente Petrolero",
+      "dep": "Real Oruro",
+      "ev_id": "20889",
+      "dep_id": "22523",
+      "ev_gol": 4,
+      "dep_gol": 1
+    },
+    {
       "id": "401841337",
       "lig": "bra.1",
       "tarih": "2026-11-27T23:00Z",
@@ -31848,6 +36094,160 @@
       "dep_id": "2022",
       "ev_gol": 0,
       "dep_gol": 1
+    },
+    {
+      "id": "401888557",
+      "lig": "par.1",
+      "tarih": "2026-11-27T23:00Z",
+      "ev": "Sportivo Luqueño",
+      "dep": "Club Olimpia",
+      "ev_id": "5583",
+      "dep_id": "2675",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401936055",
+      "lig": "col.1",
+      "tarih": "2026-11-27T23:35Z",
+      "ev": "Deportivo Cali",
+      "dep": "Atlético Bucaramanga",
+      "ev_id": "2672",
+      "dep_id": "6137",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401933198",
+      "lig": "arg.2",
+      "tarih": "2026-11-28T00:00Z",
+      "ev": "Tristán Suárez",
+      "dep": "Gimnasia y Tiro (Salta)",
+      "ev_id": "10163",
+      "dep_id": "10743",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401933219",
+      "lig": "arg.2",
+      "tarih": "2026-11-28T00:00Z",
+      "ev": "Deportivo Morón",
+      "dep": "Colón (Santa Fe)",
+      "ev_id": "10154",
+      "dep_id": "7",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401933727",
+      "lig": "usa.1",
+      "tarih": "2026-11-28T01:00Z",
+      "ev": "Columbus Crew",
+      "dep": "Inter Miami CF",
+      "ev_id": "183",
+      "dep_id": "20232",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401936054",
+      "lig": "col.1",
+      "tarih": "2026-11-28T01:40Z",
+      "ev": "Millonarios",
+      "dep": "América de Cali",
+      "ev_id": "5484",
+      "dep_id": "8109",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401930026",
+      "lig": "bol.1",
+      "tarih": "2026-11-28T02:00Z",
+      "ev": "ABB",
+      "dep": "Real Tomayapo",
+      "ev_id": "130875",
+      "dep_id": "20890",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401933725",
+      "lig": "usa.1",
+      "tarih": "2026-11-28T03:00Z",
+      "ev": "Real Salt Lake",
+      "dep": "Vancouver Whitecaps",
+      "ev_id": "4771",
+      "dep_id": "9727",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401877537",
+      "lig": "jpn.1",
+      "tarih": "2026-11-28T05:00Z",
+      "ev": "Kyoto Sanga",
+      "dep": "Cerezo Osaka",
+      "ev_id": "21361",
+      "dep_id": "7109",
+      "ev_gol": 4,
+      "dep_gol": 1
+    },
+    {
+      "id": "401877539",
+      "lig": "jpn.1",
+      "tarih": "2026-11-28T05:00Z",
+      "ev": "Shimizu S-Pulse",
+      "dep": "Urawa Red Diamonds",
+      "ev_id": "7104",
+      "dep_id": "3385",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401877516",
+      "lig": "jpn.1",
+      "tarih": "2026-11-28T06:00Z",
+      "ev": "Vissel Kobe",
+      "dep": "JEF United Ichihara-Chiba",
+      "ev_id": "7477",
+      "dep_id": "7111",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "401877542",
+      "lig": "jpn.1",
+      "tarih": "2026-11-28T06:00Z",
+      "ev": "Kashima Antlers",
+      "dep": "Fagiano Okayama",
+      "ev_id": "7115",
+      "dep_id": "22522",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401877525",
+      "lig": "jpn.1",
+      "tarih": "2026-11-28T07:00Z",
+      "ev": "Kashiwa Reysol",
+      "dep": "Sanfrecce Hiroshima",
+      "ev_id": "7476",
+      "dep_id": "7114",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "401892132",
+      "lig": "aus.1",
+      "tarih": "2026-11-28T08:40Z",
+      "ev": "Central Coast Mariners FC",
+      "dep": "Auckland FC",
+      "ev_id": "5325",
+      "dep_id": "22344",
+      "ev_gol": 2,
+      "dep_gol": 3
     },
     {
       "id": "401885043",
@@ -31881,6 +36281,17 @@
       "dep_id": "4471",
       "ev_gol": 4,
       "dep_gol": 0
+    },
+    {
+      "id": "401900442",
+      "lig": "ksa.1",
+      "tarih": "2026-11-28T12:15Z",
+      "ev": "Al Hazem",
+      "dep": "Al Nassr",
+      "ev_id": "21964",
+      "dep_id": "817",
+      "ev_gol": 0,
+      "dep_gol": 1
     },
     {
       "id": "401880131",
@@ -32015,6 +36426,28 @@
       "dep_gol": 1
     },
     {
+      "id": "401902005",
+      "lig": "rsa.1",
+      "tarih": "2026-11-28T13:30Z",
+      "ev": "Chippa United",
+      "dep": "Kaizer Chiefs",
+      "ev_id": "11913",
+      "dep_id": "7081",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401935553",
+      "lig": "ind.1",
+      "tarih": "2026-11-28T14:00Z",
+      "ev": "Chennaiyin FC",
+      "dep": "Mumbai City FC",
+      "ev_id": "18000",
+      "dep_id": "18002",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
       "id": "401875081",
       "lig": "ita.1",
       "tarih": "2026-11-28T14:00Z",
@@ -32057,6 +36490,17 @@
       "dep_id": "11137",
       "ev_gol": 2,
       "dep_gol": 0
+    },
+    {
+      "id": "401900875",
+      "lig": "ksa.1",
+      "tarih": "2026-11-28T14:20Z",
+      "ev": "Al Ettifaq",
+      "dep": "Al Hilal",
+      "ev_id": "8363",
+      "dep_id": "929",
+      "ev_gol": 1,
+      "dep_gol": 3
     },
     {
       "id": "401884719",
@@ -32653,6 +37097,17 @@
       "dep_gol": 1
     },
     {
+      "id": "401902003",
+      "lig": "rsa.1",
+      "tarih": "2026-11-28T16:00Z",
+      "ev": "Kruger United",
+      "dep": "Mamelodi Sundowns",
+      "ev_id": "22350",
+      "dep_id": "7084",
+      "ev_gol": 1,
+      "dep_gol": 5
+    },
+    {
       "id": "401888368",
       "lig": "tur.1",
       "tarih": "2026-11-28T16:00Z",
@@ -32682,6 +37137,17 @@
       "dep": "Cesena",
       "ev_id": "120",
       "dep_id": "3337",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401921319",
+      "lig": "ecu.1",
+      "tarih": "2026-11-28T16:30Z",
+      "ev": "Universidad Católica (Quito)",
+      "dep": "Independiente del Valle",
+      "ev_id": "9283",
+      "dep_id": "17086",
       "ev_gol": 1,
       "dep_gol": 1
     },
@@ -32774,6 +37240,28 @@
       "dep_gol": 2
     },
     {
+      "id": "401900876",
+      "lig": "ksa.1",
+      "tarih": "2026-11-28T17:30Z",
+      "ev": "Al Ahli",
+      "dep": "Al Taawoun",
+      "ev_id": "8346",
+      "dep_id": "18459",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "401933737",
+      "lig": "usa.1",
+      "tarih": "2026-11-28T17:30Z",
+      "ev": "Charlotte FC",
+      "dep": "Chicago Fire FC",
+      "ev_id": "21300",
+      "dep_id": "182",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
       "id": "401875531",
       "lig": "ned.1",
       "tarih": "2026-11-28T17:45Z",
@@ -32840,6 +37328,28 @@
       "dep_gol": 0
     },
     {
+      "id": "401930025",
+      "lig": "bol.1",
+      "tarih": "2026-11-28T19:00Z",
+      "ev": "GV San José",
+      "dep": "Real Potosí",
+      "ev_id": "22174",
+      "dep_id": "6051",
+      "ev_gol": 2,
+      "dep_gol": 3
+    },
+    {
+      "id": "401921317",
+      "lig": "ecu.1",
+      "tarih": "2026-11-28T19:00Z",
+      "ev": "Macará",
+      "dep": "Liga de Quito",
+      "ev_id": "18439",
+      "dep_id": "4816",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
       "id": "401885039",
       "lig": "ger.2",
       "tarih": "2026-11-28T19:30Z",
@@ -32849,6 +37359,17 @@
       "dep_id": "2428",
       "ev_gol": 0,
       "dep_gol": 1
+    },
+    {
+      "id": "401933724",
+      "lig": "usa.1",
+      "tarih": "2026-11-28T19:30Z",
+      "ev": "Houston Dynamo FC",
+      "dep": "San Jose Earthquakes",
+      "ev_id": "6077",
+      "dep_id": "191",
+      "ev_gol": 3,
+      "dep_gol": 2
     },
     {
       "id": "401878931",
@@ -32972,6 +37493,105 @@
       "dep_gol": 1
     },
     {
+      "id": "401850705",
+      "lig": "chi.1",
+      "tarih": "2026-11-28T21:00Z",
+      "ev": "Coquimbo Unido",
+      "dep": "Deportes Limache",
+      "ev_id": "8186",
+      "dep_id": "19195",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "401930036",
+      "lig": "bol.1",
+      "tarih": "2026-11-28T21:15Z",
+      "ev": "Guabirá",
+      "dep": "Universitario de Vinto",
+      "ev_id": "9497",
+      "dep_id": "21379",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
+      "id": "401921318",
+      "lig": "ecu.1",
+      "tarih": "2026-11-28T21:30Z",
+      "ev": "Barcelona SC",
+      "dep": "Aucas",
+      "ev_id": "2686",
+      "dep_id": "6017",
+      "ev_gol": 1,
+      "dep_gol": 3
+    },
+    {
+      "id": "401933723",
+      "lig": "usa.1",
+      "tarih": "2026-11-28T21:30Z",
+      "ev": "Philadelphia Union",
+      "dep": "New England Revolution",
+      "ev_id": "10739",
+      "dep_id": "189",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401933217",
+      "lig": "arg.2",
+      "tarih": "2026-11-28T23:00Z",
+      "ev": "Deportivo Madryn",
+      "dep": "Gimnasia y Esgrima (Jujuy)",
+      "ev_id": "18260",
+      "dep_id": "5263",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401888558",
+      "lig": "par.1",
+      "tarih": "2026-11-28T23:00Z",
+      "ev": "Sportivo Trinidense",
+      "dep": "Deportivo Recoleta",
+      "ev_id": "7466",
+      "dep_id": "22517",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401930035",
+      "lig": "bol.1",
+      "tarih": "2026-11-28T23:30Z",
+      "ev": "Nacional Potosí",
+      "dep": "Oriente Petrolero",
+      "ev_id": "10311",
+      "dep_id": "2682",
+      "ev_gol": 5,
+      "dep_gol": 0
+    },
+    {
+      "id": "401850706",
+      "lig": "chi.1",
+      "tarih": "2026-11-28T23:30Z",
+      "ev": "Colo Colo",
+      "dep": "La Serena",
+      "ev_id": "2688",
+      "dep_id": "4137",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401933722",
+      "lig": "usa.1",
+      "tarih": "2026-11-28T23:30Z",
+      "ev": "FC Cincinnati",
+      "dep": "Nashville SC",
+      "ev_id": "18267",
+      "dep_id": "18986",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
       "id": "401841336",
       "lig": "bra.1",
       "tarih": "2026-11-29T00:00Z",
@@ -32983,6 +37603,17 @@
       "dep_gol": 2
     },
     {
+      "id": "401936045",
+      "lig": "col.1",
+      "tarih": "2026-11-29T00:30Z",
+      "ev": "Independiente Santa Fe",
+      "dep": "Atlético Nacional",
+      "ev_id": "5488",
+      "dep_id": "5264",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
       "id": "401936413",
       "lig": "arg.1",
       "tarih": "2026-11-29T01:00Z",
@@ -32991,6 +37622,94 @@
       "ev_id": "2975",
       "dep_id": "16",
       "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401931997",
+      "lig": "mex.1",
+      "tarih": "2026-11-29T01:00Z",
+      "ev": "Atlas",
+      "dep": "Toluca",
+      "ev_id": "216",
+      "dep_id": "223",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401933726",
+      "lig": "usa.1",
+      "tarih": "2026-11-29T01:30Z",
+      "ev": "LAFC",
+      "dep": "St. Louis CITY SC",
+      "ev_id": "18966",
+      "dep_id": "21812",
+      "ev_gol": 4,
+      "dep_gol": 1
+    },
+    {
+      "id": "401931996",
+      "lig": "mex.1",
+      "tarih": "2026-11-29T03:10Z",
+      "ev": "América",
+      "dep": "Monterrey",
+      "ev_id": "227",
+      "dep_id": "220",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
+      "id": "401877523",
+      "lig": "jpn.1",
+      "tarih": "2026-11-29T05:00Z",
+      "ev": "Yokohama F. Marinos",
+      "dep": "FC Tokyo",
+      "ev_id": "7116",
+      "dep_id": "3384",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401877541",
+      "lig": "jpn.1",
+      "tarih": "2026-11-29T05:00Z",
+      "ev": "Mito Hollyhock",
+      "dep": "V-Varen Nagasaki",
+      "ev_id": "131701",
+      "dep_id": "19001",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401877538",
+      "lig": "jpn.1",
+      "tarih": "2026-11-29T06:00Z",
+      "ev": "Nagoya Grampus",
+      "dep": "Avispa Fukuoka",
+      "ev_id": "7108",
+      "dep_id": "7107",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401877540",
+      "lig": "jpn.1",
+      "tarih": "2026-11-29T06:00Z",
+      "ev": "Kawasaki Frontale",
+      "dep": "Gamba Osaka",
+      "ev_id": "7112",
+      "dep_id": "7102",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401877524",
+      "lig": "jpn.1",
+      "tarih": "2026-11-29T07:00Z",
+      "ev": "Machida Zelvia",
+      "dep": "Tokyo Verdy 1969",
+      "ev_id": "22167",
+      "dep_id": "3393",
+      "ev_gol": 4,
       "dep_gol": 1
     },
     {
@@ -33014,6 +37733,17 @@
       "dep_id": "153",
       "ev_gol": 3,
       "dep_gol": 4
+    },
+    {
+      "id": "401925405",
+      "lig": "ind.1",
+      "tarih": "2026-11-29T11:30Z",
+      "ev": "FC GOA",
+      "dep": "Kerala Blasters FC",
+      "ev_id": "18003",
+      "dep_id": "17997",
+      "ev_gol": 2,
+      "dep_gol": 3
     },
     {
       "id": "401875031",
@@ -33203,6 +37933,17 @@
       "dep_gol": 3
     },
     {
+      "id": "401902002",
+      "lig": "rsa.1",
+      "tarih": "2026-11-29T13:30Z",
+      "ev": "Marumo Gallants",
+      "dep": "Richards Bay FC",
+      "ev_id": "13317",
+      "dep_id": "18825",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
       "id": "401876393",
       "lig": "fra.1",
       "tarih": "2026-11-29T14:00Z",
@@ -33212,6 +37953,17 @@
       "dep_id": "176",
       "ev_gol": 0,
       "dep_gol": 2
+    },
+    {
+      "id": "401925404",
+      "lig": "ind.1",
+      "tarih": "2026-11-29T14:00Z",
+      "ev": "East Bengal FC",
+      "dep": "Mohun Bagan Super Giant",
+      "ev_id": "8897",
+      "dep_id": "20774",
+      "ev_gol": 0,
+      "dep_gol": 1
     },
     {
       "id": "401874992",
@@ -33533,6 +38285,17 @@
       "dep_gol": 2
     },
     {
+      "id": "401902001",
+      "lig": "rsa.1",
+      "tarih": "2026-11-29T16:00Z",
+      "ev": "Sekhukhune United FC",
+      "dep": "Siwelele",
+      "ev_id": "20814",
+      "dep_id": "131361",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
       "id": "401888238",
       "lig": "tur.1",
       "tarih": "2026-11-29T16:00Z",
@@ -33709,6 +38472,17 @@
       "dep_gol": 0
     },
     {
+      "id": "401930014",
+      "lig": "bol.1",
+      "tarih": "2026-11-29T19:00Z",
+      "ev": "Aurora",
+      "dep": "The Strongest",
+      "ev_id": "6046",
+      "dep_id": "2687",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
       "id": "401841332",
       "lig": "bra.1",
       "tarih": "2026-11-29T19:00Z",
@@ -33797,6 +38571,28 @@
       "dep_gol": 0
     },
     {
+      "id": "401936435",
+      "lig": "per.1",
+      "tarih": "2026-11-29T20:00Z",
+      "ev": "Sport Huancayo",
+      "dep": "Universitario",
+      "ev_id": "10318",
+      "dep_id": "2685",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401888644",
+      "lig": "par.1",
+      "tarih": "2026-11-29T20:30Z",
+      "ev": "Cerro Porteño",
+      "dep": "Guaraní",
+      "ev_id": "2671",
+      "dep_id": "7385",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
       "id": "401885387",
       "lig": "por.1",
       "tarih": "2026-11-29T20:30Z",
@@ -33806,6 +38602,39 @@
       "dep_id": "2250",
       "ev_gol": 2,
       "dep_gol": 0
+    },
+    {
+      "id": "401850702",
+      "lig": "chi.1",
+      "tarih": "2026-11-29T21:00Z",
+      "ev": "Universidad Católica",
+      "dep": "Huachipato",
+      "ev_id": "885",
+      "dep_id": "4134",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401850704",
+      "lig": "chi.1",
+      "tarih": "2026-11-29T21:00Z",
+      "ev": "Deportes Concepcion",
+      "dep": "Universidad de Chile",
+      "ev_id": "8110",
+      "dep_id": "4139",
+      "ev_gol": 1,
+      "dep_gol": 5
+    },
+    {
+      "id": "401930024",
+      "lig": "bol.1",
+      "tarih": "2026-11-29T21:15Z",
+      "ev": "Bolívar",
+      "dep": "Always Ready",
+      "ev_id": "2681",
+      "dep_id": "19425",
+      "ev_gol": 2,
+      "dep_gol": 2
     },
     {
       "id": "401841330",
@@ -33850,6 +38679,138 @@
       "dep_id": "3454",
       "ev_gol": 0,
       "dep_gol": 2
+    },
+    {
+      "id": "401934195",
+      "lig": "ven.1",
+      "tarih": "2026-11-29T22:30Z",
+      "ev": "Deportivo Táchira",
+      "dep": "Carabobo",
+      "ev_id": "4818",
+      "dep_id": "6037",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401888555",
+      "lig": "par.1",
+      "tarih": "2026-11-29T23:00Z",
+      "ev": "Libertad",
+      "dep": "2 de Mayo",
+      "ev_id": "2670",
+      "dep_id": "6097",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "401888556",
+      "lig": "par.1",
+      "tarih": "2026-11-29T23:00Z",
+      "ev": "Sportivo San Lorenzo",
+      "dep": "Sportivo Ameliano",
+      "ev_id": "17671",
+      "dep_id": "21313",
+      "ev_gol": 4,
+      "dep_gol": 1
+    },
+    {
+      "id": "401930023",
+      "lig": "bol.1",
+      "tarih": "2026-11-29T23:30Z",
+      "ev": "Blooming",
+      "dep": "San Antonio Bulo Bulo",
+      "ev_id": "6047",
+      "dep_id": "22137",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401850700",
+      "lig": "chi.1",
+      "tarih": "2026-11-29T23:30Z",
+      "ev": "Audax Italiano",
+      "dep": "Palestino",
+      "ev_id": "4138",
+      "dep_id": "4422",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401850701",
+      "lig": "chi.1",
+      "tarih": "2026-11-29T23:30Z",
+      "ev": "Unión La Calera",
+      "dep": "Universidad de Concepción",
+      "ev_id": "10144",
+      "dep_id": "5362",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401850703",
+      "lig": "chi.1",
+      "tarih": "2026-11-29T23:30Z",
+      "ev": "Everton CD",
+      "dep": "O'Higgins",
+      "ev_id": "4129",
+      "dep_id": "6072",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401850707",
+      "lig": "chi.1",
+      "tarih": "2026-11-29T23:30Z",
+      "ev": "Ñublense",
+      "dep": "Cobresal",
+      "ev_id": "7427",
+      "dep_id": "4133",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401936044",
+      "lig": "col.1",
+      "tarih": "2026-11-29T23:30Z",
+      "ev": "Independiente Medellín",
+      "dep": "Once Caldas",
+      "ev_id": "2690",
+      "dep_id": "2919",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401931983",
+      "lig": "mex.1",
+      "tarih": "2026-11-30T01:07Z",
+      "ev": "Guadalajara",
+      "dep": "Pachuca",
+      "ev_id": "219",
+      "dep_id": "234",
+      "ev_gol": 4,
+      "dep_gol": 1
+    },
+    {
+      "id": "401932000",
+      "lig": "mex.1",
+      "tarih": "2026-11-30T03:00Z",
+      "ev": "Cruz Azul",
+      "dep": "León",
+      "ev_id": "218",
+      "dep_id": "228",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401925402",
+      "lig": "ind.1",
+      "tarih": "2026-11-30T14:00Z",
+      "ev": "NorthEast United FC",
+      "dep": "Punjab FC",
+      "ev_id": "18004",
+      "dep_id": "18894",
+      "ev_gol": 3,
+      "dep_gol": 0
     },
     {
       "id": "401888239",
@@ -33971,6 +38932,28 @@
       "dep_id": "2994",
       "ev_gol": 1,
       "dep_gol": 1
+    },
+    {
+      "id": "401921362",
+      "lig": "ecu.1",
+      "tarih": "2026-11-30T20:30Z",
+      "ev": "Mushuc Runa",
+      "dep": "Técnico Universitario",
+      "ev_id": "17176",
+      "dep_id": "9292",
+      "ev_gol": 1,
+      "dep_gol": 3
+    },
+    {
+      "id": "401930045",
+      "lig": "bol.1",
+      "tarih": "2026-12-01T19:00Z",
+      "ev": "Real Oruro",
+      "dep": "ABB",
+      "ev_id": "22523",
+      "dep_id": "130875",
+      "ev_gol": 1,
+      "dep_gol": 5
     },
     {
       "id": "401880712",
@@ -34248,6 +39231,50 @@
       "dep_gol": 2
     },
     {
+      "id": "401930034",
+      "lig": "bol.1",
+      "tarih": "2026-12-01T21:15Z",
+      "ev": "Real Tomayapo",
+      "dep": "Guabirá",
+      "ev_id": "20890",
+      "dep_id": "9497",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401936053",
+      "lig": "col.1",
+      "tarih": "2026-12-01T23:20Z",
+      "ev": "Atlético Bucaramanga",
+      "dep": "Deportivo Cali",
+      "ev_id": "6137",
+      "dep_id": "2672",
+      "ev_gol": 4,
+      "dep_gol": 1
+    },
+    {
+      "id": "401930044",
+      "lig": "bol.1",
+      "tarih": "2026-12-02T00:30Z",
+      "ev": "Real Potosí",
+      "dep": "Universitario de Vinto",
+      "ev_id": "6051",
+      "dep_id": "21379",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401936046",
+      "lig": "col.1",
+      "tarih": "2026-12-02T01:30Z",
+      "ev": "América de Cali",
+      "dep": "Millonarios",
+      "ev_id": "8109",
+      "dep_id": "5484",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
       "id": "401882698",
       "lig": "esp.1",
       "tarih": "2026-12-02T18:00Z",
@@ -34257,6 +39284,17 @@
       "dep_id": "86",
       "ev_gol": 0,
       "dep_gol": 4
+    },
+    {
+      "id": "401930033",
+      "lig": "bol.1",
+      "tarih": "2026-12-02T19:00Z",
+      "ev": "Always Ready",
+      "dep": "Blooming",
+      "ev_id": "19425",
+      "dep_id": "6047",
+      "ev_gol": 6,
+      "dep_gol": 0
     },
     {
       "id": "401879218",
@@ -34424,6 +39462,83 @@
       "dep_gol": 1
     },
     {
+      "id": "401888551",
+      "lig": "par.1",
+      "tarih": "2026-12-02T22:00Z",
+      "ev": "Deportivo Recoleta",
+      "dep": "Sportivo Luqueño",
+      "ev_id": "22517",
+      "dep_id": "5583",
+      "ev_gol": 1,
+      "dep_gol": 3
+    },
+    {
+      "id": "401930032",
+      "lig": "bol.1",
+      "tarih": "2026-12-02T22:30Z",
+      "ev": "The Strongest",
+      "dep": "Nacional Potosí",
+      "ev_id": "2687",
+      "dep_id": "10311",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401937337",
+      "lig": "arg.2",
+      "tarih": "2026-12-02T23:00Z",
+      "ev": "Colón (Santa Fe)",
+      "dep": "Tristán Suárez",
+      "ev_id": "7",
+      "dep_id": "10163",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401937355",
+      "lig": "arg.2",
+      "tarih": "2026-12-02T23:00Z",
+      "ev": "Deportivo Madryn",
+      "dep": "Atlanta",
+      "ev_id": "18260",
+      "dep_id": "10146",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401936043",
+      "lig": "col.1",
+      "tarih": "2026-12-02T23:20Z",
+      "ev": "Once Caldas",
+      "dep": "Independiente Medellín",
+      "ev_id": "2919",
+      "dep_id": "2690",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401933719",
+      "lig": "usa.1",
+      "tarih": "2026-12-03T00:00Z",
+      "ev": "New England Revolution",
+      "dep": "Philadelphia Union",
+      "ev_id": "189",
+      "dep_id": "10739",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401930043",
+      "lig": "bol.1",
+      "tarih": "2026-12-03T00:30Z",
+      "ev": "Oriente Petrolero",
+      "dep": "Bolívar",
+      "ev_id": "2682",
+      "dep_id": "2681",
+      "ev_gol": 1,
+      "dep_gol": 3
+    },
+    {
       "id": "401841338",
       "lig": "bra.1",
       "tarih": "2026-12-03T00:30Z",
@@ -34532,6 +39647,567 @@
       "dep_id": "9169",
       "ev_gol": 1,
       "dep_gol": 0
+    },
+    {
+      "id": "401936042",
+      "lig": "col.1",
+      "tarih": "2026-12-03T01:30Z",
+      "ev": "Atlético Nacional",
+      "dep": "Independiente Santa Fe",
+      "ev_id": "5264",
+      "dep_id": "5488",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401933735",
+      "lig": "usa.1",
+      "tarih": "2026-12-03T01:30Z",
+      "ev": "St. Louis CITY SC",
+      "dep": "LAFC",
+      "ev_id": "21812",
+      "dep_id": "18966",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401931984",
+      "lig": "mex.1",
+      "tarih": "2026-12-03T02:00Z",
+      "ev": "Toluca",
+      "dep": "Cruz Azul",
+      "ev_id": "223",
+      "dep_id": "218",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401933715",
+      "lig": "usa.1",
+      "tarih": "2026-12-03T03:00Z",
+      "ev": "San Jose Earthquakes",
+      "dep": "Houston Dynamo FC",
+      "ev_id": "191",
+      "dep_id": "6077",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "401900440",
+      "lig": "ksa.1",
+      "tarih": "2026-12-03T14:40Z",
+      "ev": "Al Shabab",
+      "dep": "Al Ettifaq",
+      "ev_id": "793",
+      "dep_id": "8363",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401900864",
+      "lig": "ksa.1",
+      "tarih": "2026-12-03T14:45Z",
+      "ev": "Al Taawoun",
+      "dep": "Abha",
+      "ev_id": "18459",
+      "dep_id": "21833",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401900867",
+      "lig": "ksa.1",
+      "tarih": "2026-12-03T17:30Z",
+      "ev": "Al Hilal",
+      "dep": "Al Diriyah",
+      "ev_id": "929",
+      "dep_id": "131746",
+      "ev_gol": 3,
+      "dep_gol": 0
+    },
+    {
+      "id": "401930031",
+      "lig": "bol.1",
+      "tarih": "2026-12-03T19:00Z",
+      "ev": "San Antonio Bulo Bulo",
+      "dep": "GV San José",
+      "ev_id": "22137",
+      "dep_id": "22174",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401878749",
+      "lig": "eng.1",
+      "tarih": "2026-12-03T20:00Z",
+      "ev": "Tottenham Hotspur",
+      "dep": "Fulham",
+      "ev_id": "367",
+      "dep_id": "370",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401888642",
+      "lig": "par.1",
+      "tarih": "2026-12-03T22:00Z",
+      "ev": "Rubio Ñú",
+      "dep": "Cerro Porteño",
+      "ev_id": "10080",
+      "dep_id": "2671",
+      "ev_gol": 2,
+      "dep_gol": 3
+    },
+    {
+      "id": "401936535",
+      "lig": "uru.1",
+      "tarih": "2026-12-03T23:00Z",
+      "ev": "Liverpool",
+      "dep": "Peñarol",
+      "ev_id": "5492",
+      "dep_id": "2683",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401930042",
+      "lig": "bol.1",
+      "tarih": "2026-12-04T00:00Z",
+      "ev": "Aurora",
+      "dep": "Independiente Petrolero",
+      "ev_id": "6046",
+      "dep_id": "20889",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401931999",
+      "lig": "mex.1",
+      "tarih": "2026-12-04T03:00Z",
+      "ev": "Monterrey",
+      "dep": "Guadalajara",
+      "ev_id": "220",
+      "dep_id": "219",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401877522",
+      "lig": "jpn.1",
+      "tarih": "2026-12-04T09:30Z",
+      "ev": "FC Tokyo",
+      "dep": "Kawasaki Frontale",
+      "ev_id": "3384",
+      "dep_id": "7112",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401925401",
+      "lig": "ind.1",
+      "tarih": "2026-12-04T11:30Z",
+      "ev": "Odisha FC",
+      "dep": "Bengaluru FC",
+      "ev_id": "17998",
+      "dep_id": "18851",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401900863",
+      "lig": "ksa.1",
+      "tarih": "2026-12-04T12:40Z",
+      "ev": "Neom SC",
+      "dep": "Al Kholood",
+      "ev_id": "130899",
+      "dep_id": "22028",
+      "ev_gol": 1,
+      "dep_gol": 3
+    },
+    {
+      "id": "401900866",
+      "lig": "ksa.1",
+      "tarih": "2026-12-04T12:55Z",
+      "ev": "Al Khaleej",
+      "dep": "Al Ittihad",
+      "ev_id": "21829",
+      "dep_id": "2276",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401925400",
+      "lig": "ind.1",
+      "tarih": "2026-12-04T14:00Z",
+      "ev": "East Bengal FC",
+      "dep": "Punjab FC",
+      "ev_id": "8897",
+      "dep_id": "18894",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401900869",
+      "lig": "ksa.1",
+      "tarih": "2026-12-04T15:15Z",
+      "ev": "Al Ahli",
+      "dep": "Al Faisaly",
+      "ev_id": "8346",
+      "dep_id": "21446",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401888231",
+      "lig": "tur.1",
+      "tarih": "2026-12-04T17:00Z",
+      "ev": "Galatasaray",
+      "dep": "Caykur Rizespor",
+      "ev_id": "432",
+      "dep_id": "7656",
+      "ev_gol": 3,
+      "dep_gol": 2
+    },
+    {
+      "id": "401885030",
+      "lig": "ger.2",
+      "tarih": "2026-12-04T17:30Z",
+      "ev": "Energie Cottbus",
+      "dep": "VfL Osnabruck",
+      "ev_id": "123",
+      "dep_id": "7013",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401885031",
+      "lig": "ger.2",
+      "tarih": "2026-12-04T17:30Z",
+      "ev": "Arminia Bielefeld",
+      "dep": "Dynamo Dresden",
+      "ev_id": "2506",
+      "dep_id": "7017",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401900441",
+      "lig": "ksa.1",
+      "tarih": "2026-12-04T17:30Z",
+      "ev": "Al Nassr",
+      "dep": "Al Qadsiah",
+      "ev_id": "817",
+      "dep_id": "22022",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401902000",
+      "lig": "rsa.1",
+      "tarih": "2026-12-04T17:30Z",
+      "ev": "Marumo Gallants",
+      "dep": "Chippa United",
+      "ev_id": "13317",
+      "dep_id": "11913",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401843502",
+      "lig": "nor.1",
+      "tarih": "2026-12-04T18:00Z",
+      "ev": "Molde",
+      "dep": "Viking FK",
+      "ev_id": "2715",
+      "dep_id": "510",
+      "ev_gol": 3,
+      "dep_gol": 5
+    },
+    {
+      "id": "401881732",
+      "lig": "aut.1",
+      "tarih": "2026-12-04T18:30Z",
+      "ev": "SC Rheindorf Altach",
+      "dep": "RB Salzburg",
+      "ev_id": "4405",
+      "dep_id": "2790",
+      "ev_gol": 1,
+      "dep_gol": 6
+    },
+    {
+      "id": "401876676",
+      "lig": "fra.2",
+      "tarih": "2026-12-04T19:00Z",
+      "ev": "Montpellier",
+      "dep": "Nantes",
+      "ev_id": "274",
+      "dep_id": "165",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401876677",
+      "lig": "fra.2",
+      "tarih": "2026-12-04T19:00Z",
+      "ev": "Grenoble",
+      "dep": "Guingamp",
+      "ev_id": "6994",
+      "dep_id": "171",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401876679",
+      "lig": "fra.2",
+      "tarih": "2026-12-04T19:00Z",
+      "ev": "Dijon FCO",
+      "dep": "Sochaux",
+      "ev_id": "3170",
+      "dep_id": "272",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401876680",
+      "lig": "fra.2",
+      "tarih": "2026-12-04T19:00Z",
+      "ev": "Clermont Foot",
+      "dep": "Metz",
+      "ev_id": "3171",
+      "dep_id": "177",
+      "ev_gol": 0,
+      "dep_gol": 3
+    },
+    {
+      "id": "401876681",
+      "lig": "fra.2",
+      "tarih": "2026-12-04T19:00Z",
+      "ev": "Boulogne",
+      "dep": "Pau",
+      "ev_id": "7869",
+      "dep_id": "10678",
+      "ev_gol": 4,
+      "dep_gol": 3
+    },
+    {
+      "id": "401876682",
+      "lig": "fra.2",
+      "tarih": "2026-12-04T19:00Z",
+      "ev": "Annecy",
+      "dep": "Stade Laval",
+      "ev_id": "18066",
+      "dep_id": "3266",
+      "ev_gol": 3,
+      "dep_gol": 3
+    },
+    {
+      "id": "401875522",
+      "lig": "ned.1",
+      "tarih": "2026-12-04T19:00Z",
+      "ev": "Telstar",
+      "dep": "FC Groningen",
+      "ev_id": "3735",
+      "dep_id": "145",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401875824",
+      "lig": "ned.2",
+      "tarih": "2026-12-04T19:00Z",
+      "ev": "MVV Maastricht",
+      "dep": "FC Dordrecht",
+      "ev_id": "3730",
+      "dep_id": "4426",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
+      "id": "401875826",
+      "lig": "ned.2",
+      "tarih": "2026-12-04T19:00Z",
+      "ev": "Helmond Sport",
+      "dep": "Jong FC Utrecht",
+      "ev_id": "3775",
+      "dep_id": "18278",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "401876064",
+      "lig": "ned.2",
+      "tarih": "2026-12-04T19:00Z",
+      "ev": "RKC Waalwijk",
+      "dep": "Jong AZ",
+      "ev_id": "155",
+      "dep_id": "18748",
+      "ev_gol": 4,
+      "dep_gol": 0
+    },
+    {
+      "id": "401876065",
+      "lig": "ned.2",
+      "tarih": "2026-12-04T19:00Z",
+      "ev": "TOP Oss",
+      "dep": "Almere City",
+      "ev_id": "3728",
+      "dep_id": "5291",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401876066",
+      "lig": "ned.2",
+      "tarih": "2026-12-04T19:00Z",
+      "ev": "Vitesse",
+      "dep": "VVV-Venlo",
+      "ev_id": "154",
+      "dep_id": "3731",
+      "ev_gol": 2,
+      "dep_gol": 3
+    },
+    {
+      "id": "401884718",
+      "lig": "ger.1",
+      "tarih": "2026-12-04T19:30Z",
+      "ev": "Bayern Munich",
+      "dep": "SC Paderborn 07",
+      "ev_id": "132",
+      "dep_id": "3307",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401899511",
+      "lig": "ita.2",
+      "tarih": "2026-12-04T19:30Z",
+      "ev": "Pisa",
+      "dep": "Sampdoria",
+      "ev_id": "3956",
+      "dep_id": "2734",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401878515",
+      "lig": "sco.2",
+      "tarih": "2026-12-04T19:30Z",
+      "ev": "Livingston",
+      "dep": "Raith Rovers",
+      "ev_id": "259",
+      "dep_id": "249",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "401889168",
+      "lig": "eng.5",
+      "tarih": "2026-12-04T19:45Z",
+      "ev": "Wealdstone",
+      "dep": "Woking",
+      "ev_id": "3887",
+      "dep_id": "290",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401876378",
+      "lig": "fra.1",
+      "tarih": "2026-12-04T19:45Z",
+      "ev": "Toulouse",
+      "dep": "Paris Saint-Germain",
+      "ev_id": "179",
+      "dep_id": "160",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
+      "id": "401874984",
+      "lig": "ita.1",
+      "tarih": "2026-12-04T19:45Z",
+      "ev": "Bologna",
+      "dep": "AS Roma",
+      "ev_id": "107",
+      "dep_id": "104",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401880116",
+      "lig": "eng.2",
+      "tarih": "2026-12-04T20:00Z",
+      "ev": "Sheffield United",
+      "dep": "West Ham United",
+      "ev_id": "398",
+      "dep_id": "371",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401882786",
+      "lig": "esp.1",
+      "tarih": "2026-12-04T20:00Z",
+      "ev": "Alavés",
+      "dep": "Espanyol",
+      "ev_id": "96",
+      "dep_id": "88",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401885376",
+      "lig": "por.1",
+      "tarih": "2026-12-04T20:15Z",
+      "ev": "Sporting CP",
+      "dep": "Maritimo",
+      "ev_id": "2250",
+      "dep_id": "552",
+      "ev_gol": 3,
+      "dep_gol": 2
+    },
+    {
+      "id": "401888552",
+      "lig": "par.1",
+      "tarih": "2026-12-04T20:30Z",
+      "ev": "Club Olimpia",
+      "dep": "Sportivo San Lorenzo",
+      "ev_id": "2675",
+      "dep_id": "17671",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "401888550",
+      "lig": "par.1",
+      "tarih": "2026-12-04T23:00Z",
+      "ev": "Guaraní",
+      "dep": "Sportivo Trinidense",
+      "ev_id": "7385",
+      "dep_id": "7466",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401936434",
+      "lig": "per.1",
+      "tarih": "2026-12-05T01:30Z",
+      "ev": "Universitario",
+      "dep": "Sport Huancayo",
+      "ev_id": "2685",
+      "dep_id": "10318",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "401877514",
+      "lig": "jpn.1",
+      "tarih": "2026-12-05T04:00Z",
+      "ev": "JEF United Ichihara-Chiba",
+      "dep": "Kashima Antlers",
+      "ev_id": "7111",
+      "dep_id": "7115",
+      "ev_gol": 3,
+      "dep_gol": 2
     }
   ]
 }
