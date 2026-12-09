@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V06",
-  "guncelleme": "2026-12-08T14:53:02.220732+00:00",
-  "mac_sayisi": 3878,
+  "guncelleme": "2026-12-09T01:00:52.988029+00:00",
+  "mac_sayisi": 3901,
   "lig_sayisi": 43,
   "maclar": [
     {
@@ -42661,6 +42661,259 @@
       "dep_id": "2687",
       "ev_gol": 3,
       "dep_gol": 5
+    },
+    {
+      "id": "401899507",
+      "lig": "ita.2",
+      "tarih": "2026-12-08T11:30Z",
+      "ev": "Benevento",
+      "dep": "Padova",
+      "ev_id": "4059",
+      "dep_id": "3952",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "401899502",
+      "lig": "ita.2",
+      "tarih": "2026-12-08T14:00Z",
+      "ev": "Vicenza",
+      "dep": "Mantova",
+      "ev_id": "120",
+      "dep_id": "3991",
+      "ev_gol": 1,
+      "dep_gol": 4
+    },
+    {
+      "id": "401899506",
+      "lig": "ita.2",
+      "tarih": "2026-12-08T14:00Z",
+      "ev": "Carrarese",
+      "dep": "Pisa",
+      "ev_id": "3988",
+      "dep_id": "3956",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401899508",
+      "lig": "ita.2",
+      "tarih": "2026-12-08T16:15Z",
+      "ev": "Ascoli",
+      "dep": "Juve Stabia",
+      "ev_id": "3346",
+      "dep_id": "3975",
+      "ev_gol": 3,
+      "dep_gol": 3
+    },
+    {
+      "id": "401901994",
+      "lig": "rsa.1",
+      "tarih": "2026-12-08T17:30Z",
+      "ev": "Siwelele",
+      "dep": "Durban City",
+      "ev_id": "131361",
+      "dep_id": "22348",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401876061",
+      "lig": "ned.2",
+      "tarih": "2026-12-08T17:45Z",
+      "ev": "VVV-Venlo",
+      "dep": "RKC Waalwijk",
+      "ev_id": "3731",
+      "dep_id": "155",
+      "ev_gol": 0,
+      "dep_gol": 3
+    },
+    {
+      "id": "401899500",
+      "lig": "ita.2",
+      "tarih": "2026-12-08T18:30Z",
+      "ev": "Sampdoria",
+      "dep": "Modena",
+      "ev_id": "2734",
+      "dep_id": "2573",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401889150",
+      "lig": "eng.5",
+      "tarih": "2026-12-08T19:00Z",
+      "ev": "Boreham Wood",
+      "dep": "Sutton United",
+      "ev_id": "2595",
+      "dep_id": "3231",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401880105",
+      "lig": "eng.2",
+      "tarih": "2026-12-08T19:45Z",
+      "ev": "Wrexham",
+      "dep": "Charlton Athletic",
+      "ev_id": "352",
+      "dep_id": "372",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401880107",
+      "lig": "eng.2",
+      "tarih": "2026-12-08T19:45Z",
+      "ev": "West Bromwich Albion",
+      "dep": "Cardiff City",
+      "ev_id": "383",
+      "dep_id": "347",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401880108",
+      "lig": "eng.2",
+      "tarih": "2026-12-08T19:45Z",
+      "ev": "Swansea City",
+      "dep": "Bolton Wanderers",
+      "ev_id": "318",
+      "dep_id": "358",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401880109",
+      "lig": "eng.2",
+      "tarih": "2026-12-08T19:45Z",
+      "ev": "Queens Park Rangers",
+      "dep": "Wolverhampton Wanderers",
+      "ev_id": "334",
+      "dep_id": "380",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401880110",
+      "lig": "eng.2",
+      "tarih": "2026-12-08T19:45Z",
+      "ev": "Millwall",
+      "dep": "Sheffield United",
+      "ev_id": "391",
+      "dep_id": "398",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401880111",
+      "lig": "eng.2",
+      "tarih": "2026-12-08T19:45Z",
+      "ev": "Blackburn Rovers",
+      "dep": "Norwich City",
+      "ev_id": "365",
+      "dep_id": "381",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401889151",
+      "lig": "eng.5",
+      "tarih": "2026-12-08T19:45Z",
+      "ev": "Southend United",
+      "dep": "Boston United",
+      "ev_id": "310",
+      "dep_id": "3256",
+      "ev_gol": 3,
+      "dep_gol": 2
+    },
+    {
+      "id": "401889152",
+      "lig": "eng.5",
+      "tarih": "2026-12-08T19:45Z",
+      "ev": "Solihull Moors",
+      "dep": "Worthing",
+      "ev_id": "13061",
+      "dep_id": "128663",
+      "ev_gol": 4,
+      "dep_gol": 2
+    },
+    {
+      "id": "401889154",
+      "lig": "eng.5",
+      "tarih": "2026-12-08T19:45Z",
+      "ev": "Kidderminster Harriers",
+      "dep": "Carlisle United",
+      "ev_id": "319",
+      "dep_id": "322",
+      "ev_gol": 1,
+      "dep_gol": 3
+    },
+    {
+      "id": "401889155",
+      "lig": "eng.5",
+      "tarih": "2026-12-08T19:45Z",
+      "ev": "Hartlepool United",
+      "dep": "Forest Green Rovers",
+      "ev_id": "323",
+      "dep_id": "282",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401889156",
+      "lig": "eng.5",
+      "tarih": "2026-12-08T19:45Z",
+      "ev": "Harrogate Town",
+      "dep": "Woking",
+      "ev_id": "19262",
+      "dep_id": "290",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401889157",
+      "lig": "eng.5",
+      "tarih": "2026-12-08T19:45Z",
+      "ev": "Aldershot Town",
+      "dep": "Altrincham",
+      "ev_id": "632",
+      "dep_id": "633",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401889413",
+      "lig": "eng.5",
+      "tarih": "2026-12-08T19:45Z",
+      "ev": "Eastleigh",
+      "dep": "AFC Hornchurch",
+      "ev_id": "3897",
+      "dep_id": "10167",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401880106",
+      "lig": "eng.2",
+      "tarih": "2026-12-08T20:00Z",
+      "ev": "West Ham United",
+      "dep": "Middlesbrough",
+      "ev_id": "371",
+      "dep_id": "369",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
+      "id": "401880112",
+      "lig": "eng.2",
+      "tarih": "2026-12-08T20:00Z",
+      "ev": "Birmingham City",
+      "dep": "Watford",
+      "ev_id": "392",
+      "dep_id": "395",
+      "ev_gol": 3,
+      "dep_gol": 3
     }
   ]
 }
