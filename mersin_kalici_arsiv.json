@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V06",
-  "guncelleme": "2026-12-09T01:00:52.988029+00:00",
-  "mac_sayisi": 3901,
+  "guncelleme": "2026-12-09T11:26:27.838525+00:00",
+  "mac_sayisi": 3904,
   "lig_sayisi": 43,
   "maclar": [
     {
@@ -42914,6 +42914,39 @@
       "dep_id": "395",
       "ev_gol": 3,
       "dep_gol": 3
+    },
+    {
+      "id": "401936454",
+      "lig": "per.1",
+      "tarih": "2026-12-08T23:00Z",
+      "ev": "Universitario",
+      "dep": "Alianza Lima",
+      "ev_id": "2685",
+      "dep_id": "2680",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401937811",
+      "lig": "col.1",
+      "tarih": "2026-12-09T01:15Z",
+      "ev": "América de Cali",
+      "dep": "Atlético Bucaramanga",
+      "ev_id": "8109",
+      "dep_id": "6137",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401937812",
+      "lig": "col.1",
+      "tarih": "2026-12-09T01:15Z",
+      "ev": "Millonarios",
+      "dep": "Deportivo Cali",
+      "ev_id": "5484",
+      "dep_id": "2672",
+      "ev_gol": 2,
+      "dep_gol": 2
     }
   ]
 }
