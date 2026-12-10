@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V17",
   "mod": "DENEYSEL PERFORMANS",
-  "guncelleme": "2026-12-10T00:50:54.012396+00:00",
+  "guncelleme": "2026-12-10T15:46:53.053235+00:00",
   "esikler": {
     "1.5": 75,
     "2.5": 65,
@@ -12,10 +12,10 @@
   },
   "modeller": {
     "PUSULA X": {
-      "toplam": 779,
+      "toplam": 780,
       "dogru": 336,
       "yanlis": 101,
-      "bekleyen": 207,
+      "bekleyen": 208,
       "pas": 135,
       "degerlendirilen": 437,
       "basari": 76.89,
@@ -49,67 +49,67 @@
       },
       "cizgiler": {
         "1.5": {
-          "toplam": 779,
+          "toplam": 780,
           "dogru": 350,
           "yanlis": 87,
-          "bekleyen": 207,
+          "bekleyen": 208,
           "pas": 135,
           "degerlendirilen": 437,
           "basari": 80.09,
-          "brier": 0.165004
+          "brier": 0.164829
         },
         "2.5": {
-          "toplam": 779,
+          "toplam": 780,
           "dogru": 62,
           "yanlis": 31,
           "bekleyen": 54,
-          "pas": 632,
+          "pas": 633,
           "degerlendirilen": 93,
           "basari": 66.67,
-          "brier": 0.242744
+          "brier": 0.242822
         },
         "3.5": {
-          "toplam": 779,
+          "toplam": 780,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 779,
+          "pas": 780,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.229464
+          "brier": 0.229841
         },
         "4.5": {
-          "toplam": 779,
+          "toplam": 780,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 779,
+          "pas": 780,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.144167
+          "brier": 0.143644
         },
         "5.5": {
-          "toplam": 779,
+          "toplam": 780,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 779,
+          "pas": 780,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.074827
+          "brier": 0.074536
         },
         "6.5": {
-          "toplam": 779,
+          "toplam": 780,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 779,
+          "pas": 780,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.038757
+          "brier": 0.038607
         }
       },
-      "brier": 0.149161,
+      "brier": 0.149047,
       "kayitlar": [
         {
           "id": "eng.3|401880728",
@@ -6586,7 +6586,7 @@
           "ev_sahibi": "Independiente Santa Fe",
           "deplasman": "Independiente Medellín",
           "kilit_zamani": "2026-12-09T01:00:53.292198+00:00",
-          "skor": null,
+          "skor": "2-0",
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
@@ -6598,7 +6598,7 @@
           "ev_sahibi": "Atlético Nacional",
           "deplasman": "Once Caldas",
           "kilit_zamani": "2026-12-09T01:00:53.292198+00:00",
-          "skor": null,
+          "skor": "2-2",
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
@@ -9458,15 +9458,27 @@
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
+        },
+        {
+          "id": "gre.1|401896749",
+          "lig": "gre.1",
+          "tarih": "2026-12-16T17:00:00+00:00",
+          "ev_sahibi": "Atromitos",
+          "deplasman": "AEK Athens",
+          "kilit_zamani": "2026-12-10T15:46:52.966381+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 79.52,
+          "sonuc": "BEKLIYOR"
         }
       ]
     },
     "ATLAS X": {
-      "toplam": 608,
+      "toplam": 609,
       "dogru": 251,
       "yanlis": 71,
       "bekleyen": 163,
-      "pas": 123,
+      "pas": 124,
       "degerlendirilen": 322,
       "basari": 77.95,
       "yetersiz_veri": 171,
@@ -9499,61 +9511,61 @@
       },
       "cizgiler": {
         "1.5": {
-          "toplam": 608,
+          "toplam": 609,
           "dogru": 261,
           "yanlis": 61,
           "bekleyen": 163,
-          "pas": 123,
+          "pas": 124,
           "degerlendirilen": 322,
           "basari": 81.06,
           "brier": 0.161888
         },
         "2.5": {
-          "toplam": 608,
+          "toplam": 609,
           "dogru": 44,
           "yanlis": 22,
           "bekleyen": 42,
-          "pas": 500,
+          "pas": 501,
           "degerlendirilen": 66,
           "basari": 66.67,
           "brier": 0.241673
         },
         "3.5": {
-          "toplam": 608,
+          "toplam": 609,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 608,
+          "pas": 609,
           "degerlendirilen": 0,
           "basari": null,
           "brier": 0.222462
         },
         "4.5": {
-          "toplam": 608,
+          "toplam": 609,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 608,
+          "pas": 609,
           "degerlendirilen": 0,
           "basari": null,
           "brier": 0.138615
         },
         "5.5": {
-          "toplam": 608,
+          "toplam": 609,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 608,
+          "pas": 609,
           "degerlendirilen": 0,
           "basari": null,
           "brier": 0.073256
         },
         "6.5": {
-          "toplam": 608,
+          "toplam": 609,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 608,
+          "pas": 609,
           "degerlendirilen": 0,
           "basari": null,
           "brier": 0.035498
@@ -16856,15 +16868,27 @@
           "secim": "1.5",
           "yuzde": 81.43,
           "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "gre.1|401896749",
+          "lig": "gre.1",
+          "tarih": "2026-12-16T17:00:00+00:00",
+          "ev_sahibi": "Atromitos",
+          "deplasman": "AEK Athens",
+          "kilit_zamani": "2026-12-10T15:46:52.966381+00:00",
+          "skor": null,
+          "secim": null,
+          "yuzde": null,
+          "sonuc": "PAS"
         }
       ]
     },
     "RADAR X": {
-      "toplam": 608,
+      "toplam": 609,
       "dogru": 29,
       "yanlis": 22,
       "bekleyen": 17,
-      "pas": 540,
+      "pas": 541,
       "degerlendirilen": 51,
       "basari": 56.86,
       "yetersiz_veri": 171,
@@ -24193,14 +24217,26 @@
           "secim": "NOTR",
           "sapma": 0.0903,
           "sonuc": "PAS"
+        },
+        {
+          "id": "gre.1|401896749",
+          "lig": "gre.1",
+          "tarih": "2026-12-16T17:00:00+00:00",
+          "ev_sahibi": "Atromitos",
+          "deplasman": "AEK Athens",
+          "kilit_zamani": "2026-12-10T15:46:52.966381+00:00",
+          "skor": null,
+          "secim": "NOTR",
+          "sapma": -0.1244,
+          "sonuc": "PAS"
         }
       ]
     },
     "MATRIX X": {
-      "toplam": 779,
+      "toplam": 780,
       "dogru": 341,
       "yanlis": 102,
-      "bekleyen": 218,
+      "bekleyen": 219,
       "pas": 118,
       "degerlendirilen": 443,
       "basari": 76.98,
@@ -24234,67 +24270,67 @@
       },
       "cizgiler": {
         "1.5": {
-          "toplam": 779,
+          "toplam": 780,
           "dogru": 354,
           "yanlis": 89,
-          "bekleyen": 218,
+          "bekleyen": 219,
           "pas": 118,
           "degerlendirilen": 443,
           "basari": 79.91,
-          "brier": 0.164624
+          "brier": 0.164459
         },
         "2.5": {
-          "toplam": 779,
+          "toplam": 780,
           "dogru": 57,
           "yanlis": 27,
           "bekleyen": 51,
-          "pas": 644,
+          "pas": 645,
           "degerlendirilen": 84,
           "basari": 67.86,
-          "brier": 0.241494
+          "brier": 0.241573
         },
         "3.5": {
-          "toplam": 779,
+          "toplam": 780,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 779,
+          "pas": 780,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.227043
+          "brier": 0.227449
         },
         "4.5": {
-          "toplam": 779,
+          "toplam": 780,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 779,
+          "pas": 780,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.144016
+          "brier": 0.143491
         },
         "5.5": {
-          "toplam": 779,
+          "toplam": 780,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 779,
+          "pas": 780,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.074868
+          "brier": 0.074578
         },
         "6.5": {
-          "toplam": 779,
+          "toplam": 780,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 779,
+          "pas": 780,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.038761
+          "brier": 0.038611
         }
       },
-      "brier": 0.148468,
+      "brier": 0.14836,
       "kayitlar": [
         {
           "id": "eng.3|401880728",
@@ -30771,7 +30807,7 @@
           "ev_sahibi": "Independiente Santa Fe",
           "deplasman": "Independiente Medellín",
           "kilit_zamani": "2026-12-09T01:00:53.292198+00:00",
-          "skor": null,
+          "skor": "2-0",
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
@@ -30783,7 +30819,7 @@
           "ev_sahibi": "Atlético Nacional",
           "deplasman": "Once Caldas",
           "kilit_zamani": "2026-12-09T01:00:53.292198+00:00",
-          "skor": null,
+          "skor": "2-2",
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
@@ -33643,14 +33679,26 @@
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
+        },
+        {
+          "id": "gre.1|401896749",
+          "lig": "gre.1",
+          "tarih": "2026-12-16T17:00:00+00:00",
+          "ev_sahibi": "Atromitos",
+          "deplasman": "AEK Athens",
+          "kilit_zamani": "2026-12-10T15:46:52.966381+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 76.26,
+          "sonuc": "BEKLIYOR"
         }
       ]
     },
     "TEMPO X": {
-      "toplam": 779,
+      "toplam": 780,
       "dogru": 310,
       "yanlis": 97,
-      "bekleyen": 208,
+      "bekleyen": 209,
       "pas": 164,
       "degerlendirilen": 407,
       "basari": 76.17,
@@ -33684,67 +33732,67 @@
       },
       "cizgiler": {
         "1.5": {
-          "toplam": 779,
+          "toplam": 780,
           "dogru": 321,
           "yanlis": 86,
-          "bekleyen": 208,
+          "bekleyen": 209,
           "pas": 164,
           "degerlendirilen": 407,
           "basari": 78.87,
-          "brier": 0.165924
+          "brier": 0.165761
         },
         "2.5": {
-          "toplam": 779,
+          "toplam": 780,
           "dogru": 45,
           "yanlis": 23,
           "bekleyen": 35,
-          "pas": 676,
+          "pas": 677,
           "degerlendirilen": 68,
           "basari": 66.18,
-          "brier": 0.241937
+          "brier": 0.242011
         },
         "3.5": {
-          "toplam": 779,
+          "toplam": 780,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 779,
+          "pas": 780,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.22666
+          "brier": 0.227088
         },
         "4.5": {
-          "toplam": 779,
+          "toplam": 780,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 779,
+          "pas": 780,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.143835
+          "brier": 0.143308
         },
         "5.5": {
-          "toplam": 779,
+          "toplam": 780,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 779,
+          "pas": 780,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.07483
+          "brier": 0.074544
         },
         "6.5": {
-          "toplam": 779,
+          "toplam": 780,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 779,
+          "pas": 780,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.038456
+          "brier": 0.038306
         }
       },
-      "brier": 0.148607,
+      "brier": 0.148503,
       "kayitlar": [
         {
           "id": "eng.3|401880728",
@@ -40221,7 +40269,7 @@
           "ev_sahibi": "Independiente Santa Fe",
           "deplasman": "Independiente Medellín",
           "kilit_zamani": "2026-12-09T01:00:53.292198+00:00",
-          "skor": null,
+          "skor": "2-0",
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
@@ -40233,7 +40281,7 @@
           "ev_sahibi": "Atlético Nacional",
           "deplasman": "Once Caldas",
           "kilit_zamani": "2026-12-09T01:00:53.292198+00:00",
-          "skor": null,
+          "skor": "2-2",
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
@@ -43093,14 +43141,26 @@
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
+        },
+        {
+          "id": "gre.1|401896749",
+          "lig": "gre.1",
+          "tarih": "2026-12-16T17:00:00+00:00",
+          "ev_sahibi": "Atromitos",
+          "deplasman": "AEK Athens",
+          "kilit_zamani": "2026-12-10T15:46:52.966381+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 75.11,
+          "sonuc": "BEKLIYOR"
         }
       ]
     },
     "MERSIN": {
-      "toplam": 779,
+      "toplam": 780,
       "dogru": 339,
       "yanlis": 102,
-      "bekleyen": 217,
+      "bekleyen": 218,
       "pas": 121,
       "degerlendirilen": 441,
       "basari": 76.87,
@@ -43134,67 +43194,67 @@
       },
       "cizgiler": {
         "1.5": {
-          "toplam": 779,
+          "toplam": 780,
           "dogru": 352,
           "yanlis": 89,
-          "bekleyen": 217,
+          "bekleyen": 218,
           "pas": 121,
           "degerlendirilen": 441,
           "basari": 79.82,
-          "brier": 0.164633
+          "brier": 0.164468
         },
         "2.5": {
-          "toplam": 779,
+          "toplam": 780,
           "dogru": 56,
           "yanlis": 27,
           "bekleyen": 51,
-          "pas": 645,
+          "pas": 646,
           "degerlendirilen": 83,
           "basari": 67.47,
-          "brier": 0.241495
+          "brier": 0.241574
         },
         "3.5": {
-          "toplam": 779,
+          "toplam": 780,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 779,
+          "pas": 780,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.227057
+          "brier": 0.227463
         },
         "4.5": {
-          "toplam": 779,
+          "toplam": 780,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 779,
+          "pas": 780,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.144018
+          "brier": 0.143493
         },
         "5.5": {
-          "toplam": 779,
+          "toplam": 780,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 779,
+          "pas": 780,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.074893
+          "brier": 0.074604
         },
         "6.5": {
-          "toplam": 779,
+          "toplam": 780,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 779,
+          "pas": 780,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.03865
+          "brier": 0.0385
         }
       },
-      "brier": 0.148458,
+      "brier": 0.14835,
       "kayitlar": [
         {
           "id": "eng.3|401880728",
@@ -49671,7 +49731,7 @@
           "ev_sahibi": "Independiente Santa Fe",
           "deplasman": "Independiente Medellín",
           "kilit_zamani": "2026-12-09T01:00:53.292198+00:00",
-          "skor": null,
+          "skor": "2-0",
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
@@ -49683,7 +49743,7 @@
           "ev_sahibi": "Atlético Nacional",
           "deplasman": "Once Caldas",
           "kilit_zamani": "2026-12-09T01:00:53.292198+00:00",
-          "skor": null,
+          "skor": "2-2",
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
@@ -52543,6 +52603,18 @@
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
+        },
+        {
+          "id": "gre.1|401896749",
+          "lig": "gre.1",
+          "tarih": "2026-12-16T17:00:00+00:00",
+          "ev_sahibi": "Atromitos",
+          "deplasman": "AEK Athens",
+          "kilit_zamani": "2026-12-10T15:46:52.966381+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 76.17,
+          "sonuc": "BEKLIYOR"
         }
       ]
     }

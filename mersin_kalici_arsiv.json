@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V06",
-  "guncelleme": "2026-12-10T00:50:53.335121+00:00",
-  "mac_sayisi": 3924,
+  "guncelleme": "2026-12-10T15:46:52.572743+00:00",
+  "mac_sayisi": 3926,
   "lig_sayisi": 43,
   "maclar": [
     {
@@ -43166,6 +43166,28 @@
       "ev_id": "3747",
       "dep_id": "245",
       "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
+      "id": "401937810",
+      "lig": "col.1",
+      "tarih": "2026-12-10T00:30Z",
+      "ev": "Independiente Santa Fe",
+      "dep": "Independiente Medellín",
+      "ev_id": "5488",
+      "dep_id": "2690",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401937813",
+      "lig": "col.1",
+      "tarih": "2026-12-10T00:30Z",
+      "ev": "Atlético Nacional",
+      "dep": "Once Caldas",
+      "ev_id": "5264",
+      "dep_id": "2919",
+      "ev_gol": 2,
       "dep_gol": 2
     }
   ]
