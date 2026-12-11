@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V06",
-  "guncelleme": "2026-12-11T01:02:17.805112+00:00",
-  "mac_sayisi": 3932,
+  "guncelleme": "2026-12-11T15:14:17.259302+00:00",
+  "mac_sayisi": 3933,
   "lig_sayisi": 43,
   "maclar": [
     {
@@ -43255,6 +43255,17 @@
       "dep_id": "399",
       "ev_gol": 2,
       "dep_gol": 0
+    },
+    {
+      "id": "401938871",
+      "lig": "mex.1",
+      "tarih": "2026-12-11T02:00Z",
+      "ev": "Cruz Azul",
+      "dep": "Guadalajara",
+      "ev_id": "218",
+      "dep_id": "219",
+      "ev_gol": 2,
+      "dep_gol": 1
     }
   ]
 }

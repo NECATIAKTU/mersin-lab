@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V17",
   "mod": "DENEYSEL PERFORMANS",
-  "guncelleme": "2026-12-11T01:02:18.369481+00:00",
+  "guncelleme": "2026-12-11T15:14:17.742782+00:00",
   "esikler": {
     "1.5": 75,
     "2.5": 65,
@@ -12,104 +12,104 @@
   },
   "modeller": {
     "PUSULA X": {
-      "toplam": 789,
-      "dogru": 337,
+      "toplam": 791,
+      "dogru": 338,
       "yanlis": 101,
       "bekleyen": 215,
-      "pas": 136,
-      "degerlendirilen": 438,
-      "basari": 76.94,
+      "pas": 137,
+      "degerlendirilen": 439,
+      "basari": 76.99,
       "yetersiz_veri": 0,
       "gunluk": {
-        "toplam": 0,
-        "dogru": 0,
+        "toplam": 1,
+        "dogru": 1,
         "yanlis": 0,
         "bekleyen": 0,
         "pas": 0,
-        "degerlendirilen": 0,
-        "basari": null
+        "degerlendirilen": 1,
+        "basari": 100.0
       },
       "haftalik": {
-        "toplam": 274,
-        "dogru": 148,
+        "toplam": 275,
+        "dogru": 149,
         "yanlis": 45,
         "bekleyen": 8,
         "pas": 73,
-        "degerlendirilen": 193,
-        "basari": 76.68
+        "degerlendirilen": 194,
+        "basari": 76.8
       },
       "aylik": {
-        "toplam": 542,
-        "dogru": 337,
+        "toplam": 543,
+        "dogru": 338,
         "yanlis": 101,
         "bekleyen": 9,
         "pas": 95,
-        "degerlendirilen": 438,
-        "basari": 76.94
+        "degerlendirilen": 439,
+        "basari": 76.99
       },
       "cizgiler": {
         "1.5": {
-          "toplam": 789,
-          "dogru": 351,
+          "toplam": 791,
+          "dogru": 352,
           "yanlis": 87,
           "bekleyen": 215,
-          "pas": 136,
-          "degerlendirilen": 438,
-          "basari": 80.14,
-          "brier": 0.164591
+          "pas": 137,
+          "degerlendirilen": 439,
+          "basari": 80.18,
+          "brier": 0.164386
         },
         "2.5": {
-          "toplam": 789,
+          "toplam": 791,
           "dogru": 62,
           "yanlis": 31,
           "bekleyen": 54,
-          "pas": 642,
+          "pas": 644,
           "degerlendirilen": 93,
           "basari": 66.67,
-          "brier": 0.242909
+          "brier": 0.24295
         },
         "3.5": {
-          "toplam": 789,
+          "toplam": 791,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 789,
+          "pas": 791,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.229564
+          "brier": 0.229358
         },
         "4.5": {
-          "toplam": 789,
+          "toplam": 791,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 789,
+          "pas": 791,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.143406
+          "brier": 0.143178
         },
         "5.5": {
-          "toplam": 789,
+          "toplam": 791,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 789,
+          "pas": 791,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.074398
+          "brier": 0.074266
         },
         "6.5": {
-          "toplam": 789,
+          "toplam": 791,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 789,
+          "pas": 791,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.038534
+          "brier": 0.038459
         }
       },
-      "brier": 0.1489,
+      "brier": 0.148766,
       "kayitlar": [
         {
           "id": "eng.3|401880728",
@@ -6622,10 +6622,10 @@
           "ev_sahibi": "Cruz Azul",
           "deplasman": "Guadalajara",
           "kilit_zamani": "2026-12-09T01:00:53.292198+00:00",
-          "skor": null,
+          "skor": "2-1",
           "secim": "1.5",
           "yuzde": 75.68,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "tur.1|401888364",
@@ -9556,6 +9556,18 @@
           "sonuc": "BEKLIYOR"
         },
         {
+          "id": "col.1|401940757",
+          "lig": "col.1",
+          "tarih": "2026-12-17T00:30:00+00:00",
+          "ev_sahibi": "Atlético Bucaramanga",
+          "deplasman": "Independiente Santa Fe",
+          "kilit_zamani": "2026-12-11T15:14:17.646022+00:00",
+          "skor": null,
+          "secim": null,
+          "yuzde": null,
+          "sonuc": "PAS"
+        },
+        {
           "id": "ind.1|401925385",
           "lig": "ind.1",
           "tarih": "2026-12-17T11:30:00+00:00",
@@ -9578,15 +9590,27 @@
           "secim": "1.5",
           "yuzde": 80.0,
           "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "eng.4|401881214",
+          "lig": "eng.4",
+          "tarih": "2026-12-17T20:00:00+00:00",
+          "ev_sahibi": "Crewe Alexandra",
+          "deplasman": "Salford City",
+          "kilit_zamani": "2026-12-11T15:14:17.646022+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 77.78,
+          "sonuc": "BEKLIYOR"
         }
       ]
     },
     "ATLAS X": {
-      "toplam": 609,
+      "toplam": 611,
       "dogru": 252,
       "yanlis": 71,
-      "bekleyen": 162,
-      "pas": 124,
+      "bekleyen": 163,
+      "pas": 125,
       "degerlendirilen": 323,
       "basari": 78.02,
       "yetersiz_veri": 180,
@@ -9619,61 +9643,61 @@
       },
       "cizgiler": {
         "1.5": {
-          "toplam": 609,
+          "toplam": 611,
           "dogru": 262,
           "yanlis": 61,
-          "bekleyen": 162,
-          "pas": 124,
+          "bekleyen": 163,
+          "pas": 125,
           "degerlendirilen": 323,
           "basari": 81.11,
           "brier": 0.161625
         },
         "2.5": {
-          "toplam": 609,
+          "toplam": 611,
           "dogru": 44,
           "yanlis": 22,
           "bekleyen": 42,
-          "pas": 501,
+          "pas": 503,
           "degerlendirilen": 66,
           "basari": 66.67,
           "brier": 0.241757
         },
         "3.5": {
-          "toplam": 609,
+          "toplam": 611,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 609,
+          "pas": 611,
           "degerlendirilen": 0,
           "basari": null,
           "brier": 0.22214
         },
         "4.5": {
-          "toplam": 609,
+          "toplam": 611,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 609,
+          "pas": 611,
           "degerlendirilen": 0,
           "basari": null,
           "brier": 0.138328
         },
         "5.5": {
-          "toplam": 609,
+          "toplam": 611,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 609,
+          "pas": 611,
           "degerlendirilen": 0,
           "basari": null,
           "brier": 0.073085
         },
         "6.5": {
-          "toplam": 609,
+          "toplam": 611,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 609,
+          "pas": 611,
           "degerlendirilen": 0,
           "basari": null,
           "brier": 0.035412
@@ -16988,15 +17012,39 @@
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
+        },
+        {
+          "id": "col.1|401940757",
+          "lig": "col.1",
+          "tarih": "2026-12-17T00:30:00+00:00",
+          "ev_sahibi": "Atlético Bucaramanga",
+          "deplasman": "Independiente Santa Fe",
+          "kilit_zamani": "2026-12-11T15:14:17.646022+00:00",
+          "skor": null,
+          "secim": null,
+          "yuzde": null,
+          "sonuc": "PAS"
+        },
+        {
+          "id": "eng.4|401881214",
+          "lig": "eng.4",
+          "tarih": "2026-12-17T20:00:00+00:00",
+          "ev_sahibi": "Crewe Alexandra",
+          "deplasman": "Salford City",
+          "kilit_zamani": "2026-12-11T15:14:17.646022+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 81.1,
+          "sonuc": "BEKLIYOR"
         }
       ]
     },
     "RADAR X": {
-      "toplam": 609,
+      "toplam": 611,
       "dogru": 29,
       "yanlis": 22,
-      "bekleyen": 17,
-      "pas": 541,
+      "bekleyen": 18,
+      "pas": 542,
       "degerlendirilen": 51,
       "basari": 56.86,
       "yetersiz_veri": 180,
@@ -24337,108 +24385,132 @@
           "secim": "NOTR",
           "sapma": -0.1244,
           "sonuc": "PAS"
+        },
+        {
+          "id": "col.1|401940757",
+          "lig": "col.1",
+          "tarih": "2026-12-17T00:30:00+00:00",
+          "ev_sahibi": "Atlético Bucaramanga",
+          "deplasman": "Independiente Santa Fe",
+          "kilit_zamani": "2026-12-11T15:14:17.646022+00:00",
+          "skor": null,
+          "secim": "NOTR",
+          "sapma": -0.2266,
+          "sonuc": "PAS"
+        },
+        {
+          "id": "eng.4|401881214",
+          "lig": "eng.4",
+          "tarih": "2026-12-17T20:00:00+00:00",
+          "ev_sahibi": "Crewe Alexandra",
+          "deplasman": "Salford City",
+          "kilit_zamani": "2026-12-11T15:14:17.646022+00:00",
+          "skor": null,
+          "secim": "POZITIF",
+          "sapma": 0.5433,
+          "sonuc": "BEKLIYOR"
         }
       ]
     },
     "MATRIX X": {
-      "toplam": 789,
-      "dogru": 342,
+      "toplam": 791,
+      "dogru": 343,
       "yanlis": 102,
       "bekleyen": 226,
-      "pas": 119,
-      "degerlendirilen": 444,
-      "basari": 77.03,
+      "pas": 120,
+      "degerlendirilen": 445,
+      "basari": 77.08,
       "yetersiz_veri": 0,
       "gunluk": {
-        "toplam": 0,
-        "dogru": 0,
+        "toplam": 1,
+        "dogru": 1,
         "yanlis": 0,
         "bekleyen": 0,
         "pas": 0,
-        "degerlendirilen": 0,
-        "basari": null
+        "degerlendirilen": 1,
+        "basari": 100.0
       },
       "haftalik": {
-        "toplam": 274,
-        "dogru": 169,
+        "toplam": 275,
+        "dogru": 170,
         "yanlis": 49,
         "bekleyen": 11,
         "pas": 45,
-        "degerlendirilen": 218,
-        "basari": 77.52
+        "degerlendirilen": 219,
+        "basari": 77.63
       },
       "aylik": {
-        "toplam": 542,
-        "dogru": 342,
+        "toplam": 543,
+        "dogru": 343,
         "yanlis": 102,
         "bekleyen": 12,
         "pas": 86,
-        "degerlendirilen": 444,
-        "basari": 77.03
+        "degerlendirilen": 445,
+        "basari": 77.08
       },
       "cizgiler": {
         "1.5": {
-          "toplam": 789,
-          "dogru": 355,
+          "toplam": 791,
+          "dogru": 356,
           "yanlis": 89,
           "bekleyen": 226,
-          "pas": 119,
-          "degerlendirilen": 444,
-          "basari": 79.95,
-          "brier": 0.164237
+          "pas": 120,
+          "degerlendirilen": 445,
+          "basari": 80.0,
+          "brier": 0.164028
         },
         "2.5": {
-          "toplam": 789,
+          "toplam": 791,
           "dogru": 57,
           "yanlis": 27,
           "bekleyen": 51,
-          "pas": 654,
+          "pas": 656,
           "degerlendirilen": 84,
           "basari": 67.86,
-          "brier": 0.24165
+          "brier": 0.241653
         },
         "3.5": {
-          "toplam": 789,
+          "toplam": 791,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 789,
+          "pas": 791,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.227185
+          "brier": 0.226951
         },
         "4.5": {
-          "toplam": 789,
+          "toplam": 791,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 789,
+          "pas": 791,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.143255
+          "brier": 0.143024
         },
         "5.5": {
-          "toplam": 789,
+          "toplam": 791,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 789,
+          "pas": 791,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.074441
+          "brier": 0.074306
         },
         "6.5": {
-          "toplam": 789,
+          "toplam": 791,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 789,
+          "pas": 791,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.038537
+          "brier": 0.038462
         }
       },
-      "brier": 0.148218,
+      "brier": 0.148071,
       "kayitlar": [
         {
           "id": "eng.3|401880728",
@@ -30951,10 +31023,10 @@
           "ev_sahibi": "Cruz Azul",
           "deplasman": "Guadalajara",
           "kilit_zamani": "2026-12-09T01:00:53.292198+00:00",
-          "skor": null,
+          "skor": "2-1",
           "secim": "1.5",
           "yuzde": 76.14,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "tur.1|401888364",
@@ -33885,6 +33957,18 @@
           "sonuc": "BEKLIYOR"
         },
         {
+          "id": "col.1|401940757",
+          "lig": "col.1",
+          "tarih": "2026-12-17T00:30:00+00:00",
+          "ev_sahibi": "Atlético Bucaramanga",
+          "deplasman": "Independiente Santa Fe",
+          "kilit_zamani": "2026-12-11T15:14:17.646022+00:00",
+          "skor": null,
+          "secim": null,
+          "yuzde": null,
+          "sonuc": "PAS"
+        },
+        {
           "id": "ind.1|401925385",
           "lig": "ind.1",
           "tarih": "2026-12-17T11:30:00+00:00",
@@ -33907,108 +33991,120 @@
           "secim": "1.5",
           "yuzde": 79.22,
           "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "eng.4|401881214",
+          "lig": "eng.4",
+          "tarih": "2026-12-17T20:00:00+00:00",
+          "ev_sahibi": "Crewe Alexandra",
+          "deplasman": "Salford City",
+          "kilit_zamani": "2026-12-11T15:14:17.646022+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 78.24,
+          "sonuc": "BEKLIYOR"
         }
       ]
     },
     "TEMPO X": {
-      "toplam": 789,
-      "dogru": 311,
+      "toplam": 791,
+      "dogru": 312,
       "yanlis": 97,
       "bekleyen": 216,
-      "pas": 165,
-      "degerlendirilen": 408,
-      "basari": 76.23,
+      "pas": 166,
+      "degerlendirilen": 409,
+      "basari": 76.28,
       "yetersiz_veri": 0,
       "gunluk": {
-        "toplam": 0,
-        "dogru": 0,
+        "toplam": 1,
+        "dogru": 1,
         "yanlis": 0,
         "bekleyen": 0,
         "pas": 0,
-        "degerlendirilen": 0,
-        "basari": null
+        "degerlendirilen": 1,
+        "basari": 100.0
       },
       "haftalik": {
-        "toplam": 274,
-        "dogru": 153,
+        "toplam": 275,
+        "dogru": 154,
         "yanlis": 46,
         "bekleyen": 11,
         "pas": 64,
-        "degerlendirilen": 199,
-        "basari": 76.88
+        "degerlendirilen": 200,
+        "basari": 77.0
       },
       "aylik": {
-        "toplam": 542,
-        "dogru": 311,
+        "toplam": 543,
+        "dogru": 312,
         "yanlis": 97,
         "bekleyen": 12,
         "pas": 122,
-        "degerlendirilen": 408,
-        "basari": 76.23
+        "degerlendirilen": 409,
+        "basari": 76.28
       },
       "cizgiler": {
         "1.5": {
-          "toplam": 789,
-          "dogru": 322,
+          "toplam": 791,
+          "dogru": 323,
           "yanlis": 86,
           "bekleyen": 216,
-          "pas": 165,
-          "degerlendirilen": 408,
-          "basari": 78.92,
-          "brier": 0.165546
+          "pas": 166,
+          "degerlendirilen": 409,
+          "basari": 78.97,
+          "brier": 0.16533
         },
         "2.5": {
-          "toplam": 789,
+          "toplam": 791,
           "dogru": 45,
           "yanlis": 23,
           "bekleyen": 35,
-          "pas": 686,
+          "pas": 688,
           "degerlendirilen": 68,
           "basari": 66.18,
-          "brier": 0.242085
+          "brier": 0.24205
         },
         "3.5": {
-          "toplam": 789,
+          "toplam": 791,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 789,
+          "pas": 791,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.226833
+          "brier": 0.226572
         },
         "4.5": {
-          "toplam": 789,
+          "toplam": 791,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 789,
+          "pas": 791,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.143076
+          "brier": 0.142841
         },
         "5.5": {
-          "toplam": 789,
+          "toplam": 791,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 789,
+          "pas": 791,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.074407
+          "brier": 0.074271
         },
         "6.5": {
-          "toplam": 789,
+          "toplam": 791,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 789,
+          "pas": 791,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.038233
+          "brier": 0.03816
         }
       },
-      "brier": 0.148363,
+      "brier": 0.148204,
       "kayitlar": [
         {
           "id": "eng.3|401880728",
@@ -40521,10 +40617,10 @@
           "ev_sahibi": "Cruz Azul",
           "deplasman": "Guadalajara",
           "kilit_zamani": "2026-12-09T01:00:53.292198+00:00",
-          "skor": null,
+          "skor": "2-1",
           "secim": "1.5",
           "yuzde": 76.61,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "tur.1|401888364",
@@ -43455,6 +43551,18 @@
           "sonuc": "BEKLIYOR"
         },
         {
+          "id": "col.1|401940757",
+          "lig": "col.1",
+          "tarih": "2026-12-17T00:30:00+00:00",
+          "ev_sahibi": "Atlético Bucaramanga",
+          "deplasman": "Independiente Santa Fe",
+          "kilit_zamani": "2026-12-11T15:14:17.646022+00:00",
+          "skor": null,
+          "secim": null,
+          "yuzde": null,
+          "sonuc": "PAS"
+        },
+        {
           "id": "ind.1|401925385",
           "lig": "ind.1",
           "tarih": "2026-12-17T11:30:00+00:00",
@@ -43477,108 +43585,120 @@
           "secim": "1.5",
           "yuzde": 78.41,
           "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "eng.4|401881214",
+          "lig": "eng.4",
+          "tarih": "2026-12-17T20:00:00+00:00",
+          "ev_sahibi": "Crewe Alexandra",
+          "deplasman": "Salford City",
+          "kilit_zamani": "2026-12-11T15:14:17.646022+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 75.58,
+          "sonuc": "BEKLIYOR"
         }
       ]
     },
     "MERSIN": {
-      "toplam": 789,
-      "dogru": 340,
+      "toplam": 791,
+      "dogru": 341,
       "yanlis": 102,
       "bekleyen": 225,
-      "pas": 122,
-      "degerlendirilen": 442,
-      "basari": 76.92,
+      "pas": 123,
+      "degerlendirilen": 443,
+      "basari": 76.98,
       "yetersiz_veri": 0,
       "gunluk": {
-        "toplam": 0,
-        "dogru": 0,
+        "toplam": 1,
+        "dogru": 1,
         "yanlis": 0,
         "bekleyen": 0,
         "pas": 0,
-        "degerlendirilen": 0,
-        "basari": null
+        "degerlendirilen": 1,
+        "basari": 100.0
       },
       "haftalik": {
-        "toplam": 274,
-        "dogru": 168,
+        "toplam": 275,
+        "dogru": 169,
         "yanlis": 49,
         "bekleyen": 11,
         "pas": 46,
-        "degerlendirilen": 217,
-        "basari": 77.42
+        "degerlendirilen": 218,
+        "basari": 77.52
       },
       "aylik": {
-        "toplam": 542,
-        "dogru": 340,
+        "toplam": 543,
+        "dogru": 341,
         "yanlis": 102,
         "bekleyen": 12,
         "pas": 88,
-        "degerlendirilen": 442,
-        "basari": 76.92
+        "degerlendirilen": 443,
+        "basari": 76.98
       },
       "cizgiler": {
         "1.5": {
-          "toplam": 789,
-          "dogru": 353,
+          "toplam": 791,
+          "dogru": 354,
           "yanlis": 89,
           "bekleyen": 225,
-          "pas": 122,
-          "degerlendirilen": 442,
-          "basari": 79.86,
-          "brier": 0.164246
+          "pas": 123,
+          "degerlendirilen": 443,
+          "basari": 79.91,
+          "brier": 0.164037
         },
         "2.5": {
-          "toplam": 789,
+          "toplam": 791,
           "dogru": 56,
           "yanlis": 27,
           "bekleyen": 51,
-          "pas": 655,
+          "pas": 657,
           "degerlendirilen": 83,
           "basari": 67.47,
-          "brier": 0.241651
+          "brier": 0.241654
         },
         "3.5": {
-          "toplam": 789,
+          "toplam": 791,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 789,
+          "pas": 791,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.227198
+          "brier": 0.226965
         },
         "4.5": {
-          "toplam": 789,
+          "toplam": 791,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 789,
+          "pas": 791,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.143257
+          "brier": 0.143026
         },
         "5.5": {
-          "toplam": 789,
+          "toplam": 791,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 789,
+          "pas": 791,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.074467
+          "brier": 0.074332
         },
         "6.5": {
-          "toplam": 789,
+          "toplam": 791,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 789,
+          "pas": 791,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.038427
+          "brier": 0.038352
         }
       },
-      "brier": 0.148208,
+      "brier": 0.148061,
       "kayitlar": [
         {
           "id": "eng.3|401880728",
@@ -50091,10 +50211,10 @@
           "ev_sahibi": "Cruz Azul",
           "deplasman": "Guadalajara",
           "kilit_zamani": "2026-12-09T01:00:53.292198+00:00",
-          "skor": null,
+          "skor": "2-1",
           "secim": "1.5",
           "yuzde": 76.14,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "tur.1|401888364",
@@ -53025,6 +53145,18 @@
           "sonuc": "BEKLIYOR"
         },
         {
+          "id": "col.1|401940757",
+          "lig": "col.1",
+          "tarih": "2026-12-17T00:30:00+00:00",
+          "ev_sahibi": "Atlético Bucaramanga",
+          "deplasman": "Independiente Santa Fe",
+          "kilit_zamani": "2026-12-11T15:14:17.646022+00:00",
+          "skor": null,
+          "secim": null,
+          "yuzde": null,
+          "sonuc": "PAS"
+        },
+        {
           "id": "ind.1|401925385",
           "lig": "ind.1",
           "tarih": "2026-12-17T11:30:00+00:00",
@@ -53046,6 +53178,18 @@
           "skor": null,
           "secim": "1.5",
           "yuzde": 79.2,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "eng.4|401881214",
+          "lig": "eng.4",
+          "tarih": "2026-12-17T20:00:00+00:00",
+          "ev_sahibi": "Crewe Alexandra",
+          "deplasman": "Salford City",
+          "kilit_zamani": "2026-12-11T15:14:17.646022+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 78.15,
           "sonuc": "BEKLIYOR"
         }
       ]
