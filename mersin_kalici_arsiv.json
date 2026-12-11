@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V06",
-  "guncelleme": "2026-12-10T15:46:52.572743+00:00",
-  "mac_sayisi": 3926,
+  "guncelleme": "2026-12-11T01:02:17.805112+00:00",
+  "mac_sayisi": 3932,
   "lig_sayisi": 43,
   "maclar": [
     {
@@ -43189,6 +43189,72 @@
       "dep_id": "2919",
       "ev_gol": 2,
       "dep_gol": 2
+    },
+    {
+      "id": "401925393",
+      "lig": "ind.1",
+      "tarih": "2026-12-10T11:30Z",
+      "ev": "Kerala Blasters FC",
+      "dep": "Sporting Club Delhi",
+      "ev_id": "17997",
+      "dep_id": "131703",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401900862",
+      "lig": "ksa.1",
+      "tarih": "2026-12-10T12:30Z",
+      "ev": "Abha",
+      "dep": "Al Riyadh",
+      "ev_id": "21833",
+      "dep_id": "21965",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401925392",
+      "lig": "ind.1",
+      "tarih": "2026-12-10T14:00Z",
+      "ev": "Chennaiyin FC",
+      "dep": "Churchill Brothers",
+      "ev_id": "18000",
+      "dep_id": "8896",
+      "ev_gol": 4,
+      "dep_gol": 0
+    },
+    {
+      "id": "401900439",
+      "lig": "ksa.1",
+      "tarih": "2026-12-10T14:45Z",
+      "ev": "Al Faisaly",
+      "dep": "Al Khaleej",
+      "ev_id": "21446",
+      "dep_id": "21829",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "401900856",
+      "lig": "ksa.1",
+      "tarih": "2026-12-10T17:30Z",
+      "ev": "Al Diriyah",
+      "dep": "Al Fayha",
+      "ev_id": "131746",
+      "dep_id": "21827",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401880702",
+      "lig": "eng.3",
+      "tarih": "2026-12-10T20:00Z",
+      "ev": "Leicester City",
+      "dep": "Sheffield Wednesday",
+      "ev_id": "375",
+      "dep_id": "399",
+      "ev_gol": 2,
+      "dep_gol": 0
     }
   ]
 }

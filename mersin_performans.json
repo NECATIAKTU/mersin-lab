@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V17",
   "mod": "DENEYSEL PERFORMANS",
-  "guncelleme": "2026-12-10T15:46:53.053235+00:00",
+  "guncelleme": "2026-12-11T01:02:18.369481+00:00",
   "esikler": {
     "1.5": 75,
     "2.5": 65,
@@ -12,20 +12,20 @@
   },
   "modeller": {
     "PUSULA X": {
-      "toplam": 780,
-      "dogru": 336,
+      "toplam": 789,
+      "dogru": 337,
       "yanlis": 101,
-      "bekleyen": 208,
-      "pas": 135,
-      "degerlendirilen": 437,
-      "basari": 76.89,
+      "bekleyen": 215,
+      "pas": 136,
+      "degerlendirilen": 438,
+      "basari": 76.94,
       "yetersiz_veri": 0,
       "gunluk": {
-        "toplam": 2,
+        "toplam": 0,
         "dogru": 0,
         "yanlis": 0,
         "bekleyen": 0,
-        "pas": 2,
+        "pas": 0,
         "degerlendirilen": 0,
         "basari": null
       },
@@ -39,77 +39,77 @@
         "basari": 76.68
       },
       "aylik": {
-        "toplam": 541,
-        "dogru": 336,
+        "toplam": 542,
+        "dogru": 337,
         "yanlis": 101,
         "bekleyen": 9,
         "pas": 95,
-        "degerlendirilen": 437,
-        "basari": 76.89
+        "degerlendirilen": 438,
+        "basari": 76.94
       },
       "cizgiler": {
         "1.5": {
-          "toplam": 780,
-          "dogru": 350,
+          "toplam": 789,
+          "dogru": 351,
           "yanlis": 87,
-          "bekleyen": 208,
-          "pas": 135,
-          "degerlendirilen": 437,
-          "basari": 80.09,
-          "brier": 0.164829
+          "bekleyen": 215,
+          "pas": 136,
+          "degerlendirilen": 438,
+          "basari": 80.14,
+          "brier": 0.164591
         },
         "2.5": {
-          "toplam": 780,
+          "toplam": 789,
           "dogru": 62,
           "yanlis": 31,
           "bekleyen": 54,
-          "pas": 633,
+          "pas": 642,
           "degerlendirilen": 93,
           "basari": 66.67,
-          "brier": 0.242822
+          "brier": 0.242909
         },
         "3.5": {
-          "toplam": 780,
+          "toplam": 789,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 780,
+          "pas": 789,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.229841
+          "brier": 0.229564
         },
         "4.5": {
-          "toplam": 780,
+          "toplam": 789,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 780,
+          "pas": 789,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.143644
+          "brier": 0.143406
         },
         "5.5": {
-          "toplam": 780,
+          "toplam": 789,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 780,
+          "pas": 789,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.074536
+          "brier": 0.074398
         },
         "6.5": {
-          "toplam": 780,
+          "toplam": 789,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 780,
+          "pas": 789,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.038607
+          "brier": 0.038534
         }
       },
-      "brier": 0.149047,
+      "brier": 0.1489,
       "kayitlar": [
         {
           "id": "eng.3|401880728",
@@ -6610,10 +6610,10 @@
           "ev_sahibi": "Leicester City",
           "deplasman": "Sheffield Wednesday",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-0",
           "secim": "1.5",
           "yuzde": 79.33,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "mex.1|401938871",
@@ -7234,6 +7234,18 @@
           "ev_sahibi": "Alanyaspor",
           "deplasman": "Samsunspor",
           "kilit_zamani": "2026-12-05T22:23:19.516140+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 80.0,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ind.1|401925391",
+          "lig": "ind.1",
+          "tarih": "2026-12-12T14:00:00+00:00",
+          "ev_sahibi": "Inter Kashi",
+          "deplasman": "NorthEast United FC",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
           "skor": null,
           "secim": "1.5",
           "yuzde": 80.0,
@@ -8404,6 +8416,18 @@
           "sonuc": "BEKLIYOR"
         },
         {
+          "id": "ind.1|401925390",
+          "lig": "ind.1",
+          "tarih": "2026-12-13T11:30:00+00:00",
+          "ev_sahibi": "Mumbai City FC",
+          "deplasman": "East Bengal FC",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 80.0,
+          "sonuc": "BEKLIYOR"
+        },
+        {
           "id": "ita.1|401875007",
           "lig": "ita.1",
           "tarih": "2026-12-13T11:30:00+00:00",
@@ -8617,6 +8641,18 @@
           "skor": null,
           "secim": "1.5",
           "yuzde": 80.56,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ind.1|401925389",
+          "lig": "ind.1",
+          "tarih": "2026-12-13T14:00:00+00:00",
+          "ev_sahibi": "Churchill Brothers",
+          "deplasman": "FC GOA",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 80.0,
           "sonuc": "BEKLIYOR"
         },
         {
@@ -9232,6 +9268,18 @@
           "sonuc": "BEKLIYOR"
         },
         {
+          "id": "col.1|401940753",
+          "lig": "col.1",
+          "tarih": "2026-12-13T23:30:00+00:00",
+          "ev_sahibi": "Independiente Santa Fe",
+          "deplasman": "Atlético Bucaramanga",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": null,
+          "yuzde": null,
+          "sonuc": "PAS"
+        },
+        {
           "id": "mex.1|401938872",
           "lig": "mex.1",
           "tarih": "2026-12-14T02:07:00+00:00",
@@ -9241,6 +9289,18 @@
           "skor": null,
           "secim": "1.5",
           "yuzde": 75.68,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ind.1|401925388",
+          "lig": "ind.1",
+          "tarih": "2026-12-14T14:00:00+00:00",
+          "ev_sahibi": "Kerala Blasters FC",
+          "deplasman": "Punjab FC",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 80.0,
           "sonuc": "BEKLIYOR"
         },
         {
@@ -9460,6 +9520,30 @@
           "sonuc": "PAS"
         },
         {
+          "id": "ind.1|401925387",
+          "lig": "ind.1",
+          "tarih": "2026-12-16T11:30:00+00:00",
+          "ev_sahibi": "Chennaiyin FC",
+          "deplasman": "Inter Kashi",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 80.0,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ind.1|401925386",
+          "lig": "ind.1",
+          "tarih": "2026-12-16T14:00:00+00:00",
+          "ev_sahibi": "Odisha FC",
+          "deplasman": "Sporting Club Delhi",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 80.0,
+          "sonuc": "BEKLIYOR"
+        },
+        {
           "id": "gre.1|401896749",
           "lig": "gre.1",
           "tarih": "2026-12-16T17:00:00+00:00",
@@ -9470,18 +9554,42 @@
           "secim": "1.5",
           "yuzde": 79.52,
           "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ind.1|401925385",
+          "lig": "ind.1",
+          "tarih": "2026-12-17T11:30:00+00:00",
+          "ev_sahibi": "Mumbai City FC",
+          "deplasman": "Mohun Bagan Super Giant",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 80.0,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ind.1|401925384",
+          "lig": "ind.1",
+          "tarih": "2026-12-17T14:00:00+00:00",
+          "ev_sahibi": "Bengaluru FC",
+          "deplasman": "East Bengal FC",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 80.0,
+          "sonuc": "BEKLIYOR"
         }
       ]
     },
     "ATLAS X": {
       "toplam": 609,
-      "dogru": 251,
+      "dogru": 252,
       "yanlis": 71,
-      "bekleyen": 163,
+      "bekleyen": 162,
       "pas": 124,
-      "degerlendirilen": 322,
-      "basari": 77.95,
-      "yetersiz_veri": 171,
+      "degerlendirilen": 323,
+      "basari": 78.02,
+      "yetersiz_veri": 180,
       "gunluk": {
         "toplam": 0,
         "dogru": 0,
@@ -9493,32 +9601,32 @@
       },
       "haftalik": {
         "toplam": 211,
-        "dogru": 133,
+        "dogru": 134,
         "yanlis": 37,
         "bekleyen": 2,
-        "pas": 39,
-        "degerlendirilen": 170,
-        "basari": 78.24
+        "pas": 38,
+        "degerlendirilen": 171,
+        "basari": 78.36
       },
       "aylik": {
-        "toplam": 413,
-        "dogru": 251,
+        "toplam": 414,
+        "dogru": 252,
         "yanlis": 71,
         "bekleyen": 3,
         "pas": 88,
-        "degerlendirilen": 322,
-        "basari": 77.95
+        "degerlendirilen": 323,
+        "basari": 78.02
       },
       "cizgiler": {
         "1.5": {
           "toplam": 609,
-          "dogru": 261,
+          "dogru": 262,
           "yanlis": 61,
-          "bekleyen": 163,
+          "bekleyen": 162,
           "pas": 124,
-          "degerlendirilen": 322,
-          "basari": 81.06,
-          "brier": 0.161888
+          "degerlendirilen": 323,
+          "basari": 81.11,
+          "brier": 0.161625
         },
         "2.5": {
           "toplam": 609,
@@ -9528,7 +9636,7 @@
           "pas": 501,
           "degerlendirilen": 66,
           "basari": 66.67,
-          "brier": 0.241673
+          "brier": 0.241757
         },
         "3.5": {
           "toplam": 609,
@@ -9538,7 +9646,7 @@
           "pas": 609,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.222462
+          "brier": 0.22214
         },
         "4.5": {
           "toplam": 609,
@@ -9548,7 +9656,7 @@
           "pas": 609,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.138615
+          "brier": 0.138328
         },
         "5.5": {
           "toplam": 609,
@@ -9558,7 +9666,7 @@
           "pas": 609,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.073256
+          "brier": 0.073085
         },
         "6.5": {
           "toplam": 609,
@@ -9568,10 +9676,10 @@
           "pas": 609,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.035498
+          "brier": 0.035412
         }
       },
-      "brier": 0.145565,
+      "brier": 0.145391,
       "kayitlar": [
         {
           "id": "eng.3|401880728",
@@ -14536,10 +14644,10 @@
           "ev_sahibi": "Leicester City",
           "deplasman": "Sheffield Wednesday",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-0",
           "secim": "1.5",
           "yuzde": 76.5,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "tur.1|401888364",
@@ -16891,7 +16999,7 @@
       "pas": 541,
       "degerlendirilen": 51,
       "basari": 56.86,
-      "yetersiz_veri": 171,
+      "yetersiz_veri": 180,
       "gunluk": {
         "toplam": 0,
         "dogru": 0,
@@ -16911,11 +17019,11 @@
         "basari": 48.28
       },
       "aylik": {
-        "toplam": 413,
+        "toplam": 414,
         "dogru": 29,
         "yanlis": 22,
         "bekleyen": 0,
-        "pas": 362,
+        "pas": 363,
         "degerlendirilen": 51,
         "basari": 56.86
       },
@@ -21885,7 +21993,7 @@
           "ev_sahibi": "Leicester City",
           "deplasman": "Sheffield Wednesday",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-0",
           "secim": "NOTR",
           "sapma": -0.1791,
           "sonuc": "PAS"
@@ -24233,104 +24341,104 @@
       ]
     },
     "MATRIX X": {
-      "toplam": 780,
-      "dogru": 341,
+      "toplam": 789,
+      "dogru": 342,
       "yanlis": 102,
-      "bekleyen": 219,
-      "pas": 118,
-      "degerlendirilen": 443,
-      "basari": 76.98,
+      "bekleyen": 226,
+      "pas": 119,
+      "degerlendirilen": 444,
+      "basari": 77.03,
       "yetersiz_veri": 0,
       "gunluk": {
-        "toplam": 2,
+        "toplam": 0,
         "dogru": 0,
         "yanlis": 0,
         "bekleyen": 0,
-        "pas": 2,
+        "pas": 0,
         "degerlendirilen": 0,
         "basari": null
       },
       "haftalik": {
         "toplam": 274,
-        "dogru": 168,
+        "dogru": 169,
         "yanlis": 49,
         "bekleyen": 11,
-        "pas": 46,
-        "degerlendirilen": 217,
-        "basari": 77.42
+        "pas": 45,
+        "degerlendirilen": 218,
+        "basari": 77.52
       },
       "aylik": {
-        "toplam": 541,
-        "dogru": 341,
+        "toplam": 542,
+        "dogru": 342,
         "yanlis": 102,
         "bekleyen": 12,
         "pas": 86,
-        "degerlendirilen": 443,
-        "basari": 76.98
+        "degerlendirilen": 444,
+        "basari": 77.03
       },
       "cizgiler": {
         "1.5": {
-          "toplam": 780,
-          "dogru": 354,
+          "toplam": 789,
+          "dogru": 355,
           "yanlis": 89,
-          "bekleyen": 219,
-          "pas": 118,
-          "degerlendirilen": 443,
-          "basari": 79.91,
-          "brier": 0.164459
+          "bekleyen": 226,
+          "pas": 119,
+          "degerlendirilen": 444,
+          "basari": 79.95,
+          "brier": 0.164237
         },
         "2.5": {
-          "toplam": 780,
+          "toplam": 789,
           "dogru": 57,
           "yanlis": 27,
           "bekleyen": 51,
-          "pas": 645,
+          "pas": 654,
           "degerlendirilen": 84,
           "basari": 67.86,
-          "brier": 0.241573
+          "brier": 0.24165
         },
         "3.5": {
-          "toplam": 780,
+          "toplam": 789,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 780,
+          "pas": 789,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.227449
+          "brier": 0.227185
         },
         "4.5": {
-          "toplam": 780,
+          "toplam": 789,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 780,
+          "pas": 789,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.143491
+          "brier": 0.143255
         },
         "5.5": {
-          "toplam": 780,
+          "toplam": 789,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 780,
+          "pas": 789,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.074578
+          "brier": 0.074441
         },
         "6.5": {
-          "toplam": 780,
+          "toplam": 789,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 780,
+          "pas": 789,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.038611
+          "brier": 0.038537
         }
       },
-      "brier": 0.14836,
+      "brier": 0.148218,
       "kayitlar": [
         {
           "id": "eng.3|401880728",
@@ -30831,10 +30939,10 @@
           "ev_sahibi": "Leicester City",
           "deplasman": "Sheffield Wednesday",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-0",
           "secim": "1.5",
           "yuzde": 77.48,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "mex.1|401938871",
@@ -31458,6 +31566,18 @@
           "skor": null,
           "secim": "1.5",
           "yuzde": 80.7,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ind.1|401925391",
+          "lig": "ind.1",
+          "tarih": "2026-12-12T14:00:00+00:00",
+          "ev_sahibi": "Inter Kashi",
+          "deplasman": "NorthEast United FC",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 79.22,
           "sonuc": "BEKLIYOR"
         },
         {
@@ -32625,6 +32745,18 @@
           "sonuc": "BEKLIYOR"
         },
         {
+          "id": "ind.1|401925390",
+          "lig": "ind.1",
+          "tarih": "2026-12-13T11:30:00+00:00",
+          "ev_sahibi": "Mumbai City FC",
+          "deplasman": "East Bengal FC",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 79.22,
+          "sonuc": "BEKLIYOR"
+        },
+        {
           "id": "ita.1|401875007",
           "lig": "ita.1",
           "tarih": "2026-12-13T11:30:00+00:00",
@@ -32838,6 +32970,18 @@
           "skor": null,
           "secim": "1.5",
           "yuzde": 78.53,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ind.1|401925389",
+          "lig": "ind.1",
+          "tarih": "2026-12-13T14:00:00+00:00",
+          "ev_sahibi": "Churchill Brothers",
+          "deplasman": "FC GOA",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 79.22,
           "sonuc": "BEKLIYOR"
         },
         {
@@ -33453,6 +33597,18 @@
           "sonuc": "BEKLIYOR"
         },
         {
+          "id": "col.1|401940753",
+          "lig": "col.1",
+          "tarih": "2026-12-13T23:30:00+00:00",
+          "ev_sahibi": "Independiente Santa Fe",
+          "deplasman": "Atlético Bucaramanga",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": null,
+          "yuzde": null,
+          "sonuc": "PAS"
+        },
+        {
           "id": "mex.1|401938872",
           "lig": "mex.1",
           "tarih": "2026-12-14T02:07:00+00:00",
@@ -33462,6 +33618,18 @@
           "skor": null,
           "secim": "1.5",
           "yuzde": 76.14,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ind.1|401925388",
+          "lig": "ind.1",
+          "tarih": "2026-12-14T14:00:00+00:00",
+          "ev_sahibi": "Kerala Blasters FC",
+          "deplasman": "Punjab FC",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 79.22,
           "sonuc": "BEKLIYOR"
         },
         {
@@ -33681,6 +33849,30 @@
           "sonuc": "PAS"
         },
         {
+          "id": "ind.1|401925387",
+          "lig": "ind.1",
+          "tarih": "2026-12-16T11:30:00+00:00",
+          "ev_sahibi": "Chennaiyin FC",
+          "deplasman": "Inter Kashi",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 79.22,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ind.1|401925386",
+          "lig": "ind.1",
+          "tarih": "2026-12-16T14:00:00+00:00",
+          "ev_sahibi": "Odisha FC",
+          "deplasman": "Sporting Club Delhi",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 79.22,
+          "sonuc": "BEKLIYOR"
+        },
+        {
           "id": "gre.1|401896749",
           "lig": "gre.1",
           "tarih": "2026-12-16T17:00:00+00:00",
@@ -33691,24 +33883,48 @@
           "secim": "1.5",
           "yuzde": 76.26,
           "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ind.1|401925385",
+          "lig": "ind.1",
+          "tarih": "2026-12-17T11:30:00+00:00",
+          "ev_sahibi": "Mumbai City FC",
+          "deplasman": "Mohun Bagan Super Giant",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 79.22,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ind.1|401925384",
+          "lig": "ind.1",
+          "tarih": "2026-12-17T14:00:00+00:00",
+          "ev_sahibi": "Bengaluru FC",
+          "deplasman": "East Bengal FC",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 79.22,
+          "sonuc": "BEKLIYOR"
         }
       ]
     },
     "TEMPO X": {
-      "toplam": 780,
-      "dogru": 310,
+      "toplam": 789,
+      "dogru": 311,
       "yanlis": 97,
-      "bekleyen": 209,
-      "pas": 164,
-      "degerlendirilen": 407,
-      "basari": 76.17,
+      "bekleyen": 216,
+      "pas": 165,
+      "degerlendirilen": 408,
+      "basari": 76.23,
       "yetersiz_veri": 0,
       "gunluk": {
-        "toplam": 2,
+        "toplam": 0,
         "dogru": 0,
         "yanlis": 0,
         "bekleyen": 0,
-        "pas": 2,
+        "pas": 0,
         "degerlendirilen": 0,
         "basari": null
       },
@@ -33722,77 +33938,77 @@
         "basari": 76.88
       },
       "aylik": {
-        "toplam": 541,
-        "dogru": 310,
+        "toplam": 542,
+        "dogru": 311,
         "yanlis": 97,
         "bekleyen": 12,
         "pas": 122,
-        "degerlendirilen": 407,
-        "basari": 76.17
+        "degerlendirilen": 408,
+        "basari": 76.23
       },
       "cizgiler": {
         "1.5": {
-          "toplam": 780,
-          "dogru": 321,
+          "toplam": 789,
+          "dogru": 322,
           "yanlis": 86,
-          "bekleyen": 209,
-          "pas": 164,
-          "degerlendirilen": 407,
-          "basari": 78.87,
-          "brier": 0.165761
+          "bekleyen": 216,
+          "pas": 165,
+          "degerlendirilen": 408,
+          "basari": 78.92,
+          "brier": 0.165546
         },
         "2.5": {
-          "toplam": 780,
+          "toplam": 789,
           "dogru": 45,
           "yanlis": 23,
           "bekleyen": 35,
-          "pas": 677,
+          "pas": 686,
           "degerlendirilen": 68,
           "basari": 66.18,
-          "brier": 0.242011
+          "brier": 0.242085
         },
         "3.5": {
-          "toplam": 780,
+          "toplam": 789,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 780,
+          "pas": 789,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.227088
+          "brier": 0.226833
         },
         "4.5": {
-          "toplam": 780,
+          "toplam": 789,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 780,
+          "pas": 789,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.143308
+          "brier": 0.143076
         },
         "5.5": {
-          "toplam": 780,
+          "toplam": 789,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 780,
+          "pas": 789,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.074544
+          "brier": 0.074407
         },
         "6.5": {
-          "toplam": 780,
+          "toplam": 789,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 780,
+          "pas": 789,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.038306
+          "brier": 0.038233
         }
       },
-      "brier": 0.148503,
+      "brier": 0.148363,
       "kayitlar": [
         {
           "id": "eng.3|401880728",
@@ -40293,10 +40509,10 @@
           "ev_sahibi": "Leicester City",
           "deplasman": "Sheffield Wednesday",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-0",
           "secim": "1.5",
           "yuzde": 76.51,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "mex.1|401938871",
@@ -40920,6 +41136,18 @@
           "skor": null,
           "secim": "1.5",
           "yuzde": 81.23,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ind.1|401925391",
+          "lig": "ind.1",
+          "tarih": "2026-12-12T14:00:00+00:00",
+          "ev_sahibi": "Inter Kashi",
+          "deplasman": "NorthEast United FC",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 78.41,
           "sonuc": "BEKLIYOR"
         },
         {
@@ -42087,6 +42315,18 @@
           "sonuc": "BEKLIYOR"
         },
         {
+          "id": "ind.1|401925390",
+          "lig": "ind.1",
+          "tarih": "2026-12-13T11:30:00+00:00",
+          "ev_sahibi": "Mumbai City FC",
+          "deplasman": "East Bengal FC",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 78.41,
+          "sonuc": "BEKLIYOR"
+        },
+        {
           "id": "ita.1|401875007",
           "lig": "ita.1",
           "tarih": "2026-12-13T11:30:00+00:00",
@@ -42300,6 +42540,18 @@
           "skor": null,
           "secim": "1.5",
           "yuzde": 79.12,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ind.1|401925389",
+          "lig": "ind.1",
+          "tarih": "2026-12-13T14:00:00+00:00",
+          "ev_sahibi": "Churchill Brothers",
+          "deplasman": "FC GOA",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 78.41,
           "sonuc": "BEKLIYOR"
         },
         {
@@ -42915,6 +43167,18 @@
           "sonuc": "BEKLIYOR"
         },
         {
+          "id": "col.1|401940753",
+          "lig": "col.1",
+          "tarih": "2026-12-13T23:30:00+00:00",
+          "ev_sahibi": "Independiente Santa Fe",
+          "deplasman": "Atlético Bucaramanga",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": null,
+          "yuzde": null,
+          "sonuc": "PAS"
+        },
+        {
           "id": "mex.1|401938872",
           "lig": "mex.1",
           "tarih": "2026-12-14T02:07:00+00:00",
@@ -42924,6 +43188,18 @@
           "skor": null,
           "secim": "1.5",
           "yuzde": 76.61,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ind.1|401925388",
+          "lig": "ind.1",
+          "tarih": "2026-12-14T14:00:00+00:00",
+          "ev_sahibi": "Kerala Blasters FC",
+          "deplasman": "Punjab FC",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 78.41,
           "sonuc": "BEKLIYOR"
         },
         {
@@ -43143,6 +43419,30 @@
           "sonuc": "PAS"
         },
         {
+          "id": "ind.1|401925387",
+          "lig": "ind.1",
+          "tarih": "2026-12-16T11:30:00+00:00",
+          "ev_sahibi": "Chennaiyin FC",
+          "deplasman": "Inter Kashi",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 78.41,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ind.1|401925386",
+          "lig": "ind.1",
+          "tarih": "2026-12-16T14:00:00+00:00",
+          "ev_sahibi": "Odisha FC",
+          "deplasman": "Sporting Club Delhi",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 78.41,
+          "sonuc": "BEKLIYOR"
+        },
+        {
           "id": "gre.1|401896749",
           "lig": "gre.1",
           "tarih": "2026-12-16T17:00:00+00:00",
@@ -43153,108 +43453,132 @@
           "secim": "1.5",
           "yuzde": 75.11,
           "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ind.1|401925385",
+          "lig": "ind.1",
+          "tarih": "2026-12-17T11:30:00+00:00",
+          "ev_sahibi": "Mumbai City FC",
+          "deplasman": "Mohun Bagan Super Giant",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 78.41,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ind.1|401925384",
+          "lig": "ind.1",
+          "tarih": "2026-12-17T14:00:00+00:00",
+          "ev_sahibi": "Bengaluru FC",
+          "deplasman": "East Bengal FC",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 78.41,
+          "sonuc": "BEKLIYOR"
         }
       ]
     },
     "MERSIN": {
-      "toplam": 780,
-      "dogru": 339,
+      "toplam": 789,
+      "dogru": 340,
       "yanlis": 102,
-      "bekleyen": 218,
-      "pas": 121,
-      "degerlendirilen": 441,
-      "basari": 76.87,
+      "bekleyen": 225,
+      "pas": 122,
+      "degerlendirilen": 442,
+      "basari": 76.92,
       "yetersiz_veri": 0,
       "gunluk": {
-        "toplam": 2,
+        "toplam": 0,
         "dogru": 0,
         "yanlis": 0,
         "bekleyen": 0,
-        "pas": 2,
+        "pas": 0,
         "degerlendirilen": 0,
         "basari": null
       },
       "haftalik": {
         "toplam": 274,
-        "dogru": 167,
+        "dogru": 168,
         "yanlis": 49,
         "bekleyen": 11,
-        "pas": 47,
-        "degerlendirilen": 216,
-        "basari": 77.31
+        "pas": 46,
+        "degerlendirilen": 217,
+        "basari": 77.42
       },
       "aylik": {
-        "toplam": 541,
-        "dogru": 339,
+        "toplam": 542,
+        "dogru": 340,
         "yanlis": 102,
         "bekleyen": 12,
         "pas": 88,
-        "degerlendirilen": 441,
-        "basari": 76.87
+        "degerlendirilen": 442,
+        "basari": 76.92
       },
       "cizgiler": {
         "1.5": {
-          "toplam": 780,
-          "dogru": 352,
+          "toplam": 789,
+          "dogru": 353,
           "yanlis": 89,
-          "bekleyen": 218,
-          "pas": 121,
-          "degerlendirilen": 441,
-          "basari": 79.82,
-          "brier": 0.164468
+          "bekleyen": 225,
+          "pas": 122,
+          "degerlendirilen": 442,
+          "basari": 79.86,
+          "brier": 0.164246
         },
         "2.5": {
-          "toplam": 780,
+          "toplam": 789,
           "dogru": 56,
           "yanlis": 27,
           "bekleyen": 51,
-          "pas": 646,
+          "pas": 655,
           "degerlendirilen": 83,
           "basari": 67.47,
-          "brier": 0.241574
+          "brier": 0.241651
         },
         "3.5": {
-          "toplam": 780,
+          "toplam": 789,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 780,
+          "pas": 789,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.227463
+          "brier": 0.227198
         },
         "4.5": {
-          "toplam": 780,
+          "toplam": 789,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 780,
+          "pas": 789,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.143493
+          "brier": 0.143257
         },
         "5.5": {
-          "toplam": 780,
+          "toplam": 789,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 780,
+          "pas": 789,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.074604
+          "brier": 0.074467
         },
         "6.5": {
-          "toplam": 780,
+          "toplam": 789,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 780,
+          "pas": 789,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.0385
+          "brier": 0.038427
         }
       },
-      "brier": 0.14835,
+      "brier": 0.148208,
       "kayitlar": [
         {
           "id": "eng.3|401880728",
@@ -49755,10 +50079,10 @@
           "ev_sahibi": "Leicester City",
           "deplasman": "Sheffield Wednesday",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-0",
           "secim": "1.5",
           "yuzde": 77.45,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "mex.1|401938871",
@@ -50382,6 +50706,18 @@
           "skor": null,
           "secim": "1.5",
           "yuzde": 80.7,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ind.1|401925391",
+          "lig": "ind.1",
+          "tarih": "2026-12-12T14:00:00+00:00",
+          "ev_sahibi": "Inter Kashi",
+          "deplasman": "NorthEast United FC",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 79.2,
           "sonuc": "BEKLIYOR"
         },
         {
@@ -51549,6 +51885,18 @@
           "sonuc": "BEKLIYOR"
         },
         {
+          "id": "ind.1|401925390",
+          "lig": "ind.1",
+          "tarih": "2026-12-13T11:30:00+00:00",
+          "ev_sahibi": "Mumbai City FC",
+          "deplasman": "East Bengal FC",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 79.2,
+          "sonuc": "BEKLIYOR"
+        },
+        {
           "id": "ita.1|401875007",
           "lig": "ita.1",
           "tarih": "2026-12-13T11:30:00+00:00",
@@ -51762,6 +52110,18 @@
           "skor": null,
           "secim": "1.5",
           "yuzde": 78.46,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ind.1|401925389",
+          "lig": "ind.1",
+          "tarih": "2026-12-13T14:00:00+00:00",
+          "ev_sahibi": "Churchill Brothers",
+          "deplasman": "FC GOA",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 79.2,
           "sonuc": "BEKLIYOR"
         },
         {
@@ -52377,6 +52737,18 @@
           "sonuc": "BEKLIYOR"
         },
         {
+          "id": "col.1|401940753",
+          "lig": "col.1",
+          "tarih": "2026-12-13T23:30:00+00:00",
+          "ev_sahibi": "Independiente Santa Fe",
+          "deplasman": "Atlético Bucaramanga",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": null,
+          "yuzde": null,
+          "sonuc": "PAS"
+        },
+        {
           "id": "mex.1|401938872",
           "lig": "mex.1",
           "tarih": "2026-12-14T02:07:00+00:00",
@@ -52386,6 +52758,18 @@
           "skor": null,
           "secim": "1.5",
           "yuzde": 76.14,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ind.1|401925388",
+          "lig": "ind.1",
+          "tarih": "2026-12-14T14:00:00+00:00",
+          "ev_sahibi": "Kerala Blasters FC",
+          "deplasman": "Punjab FC",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 79.2,
           "sonuc": "BEKLIYOR"
         },
         {
@@ -52605,6 +52989,30 @@
           "sonuc": "PAS"
         },
         {
+          "id": "ind.1|401925387",
+          "lig": "ind.1",
+          "tarih": "2026-12-16T11:30:00+00:00",
+          "ev_sahibi": "Chennaiyin FC",
+          "deplasman": "Inter Kashi",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 79.2,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ind.1|401925386",
+          "lig": "ind.1",
+          "tarih": "2026-12-16T14:00:00+00:00",
+          "ev_sahibi": "Odisha FC",
+          "deplasman": "Sporting Club Delhi",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 79.2,
+          "sonuc": "BEKLIYOR"
+        },
+        {
           "id": "gre.1|401896749",
           "lig": "gre.1",
           "tarih": "2026-12-16T17:00:00+00:00",
@@ -52614,6 +53022,30 @@
           "skor": null,
           "secim": "1.5",
           "yuzde": 76.17,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ind.1|401925385",
+          "lig": "ind.1",
+          "tarih": "2026-12-17T11:30:00+00:00",
+          "ev_sahibi": "Mumbai City FC",
+          "deplasman": "Mohun Bagan Super Giant",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 79.2,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ind.1|401925384",
+          "lig": "ind.1",
+          "tarih": "2026-12-17T14:00:00+00:00",
+          "ev_sahibi": "Bengaluru FC",
+          "deplasman": "East Bengal FC",
+          "kilit_zamani": "2026-12-11T01:02:18.278078+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 79.2,
           "sonuc": "BEKLIYOR"
         }
       ]
