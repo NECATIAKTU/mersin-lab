@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V17",
   "mod": "DENEYSEL PERFORMANS",
-  "guncelleme": "2026-12-11T15:14:17.742782+00:00",
+  "guncelleme": "2026-12-11T19:20:02.593379+00:00",
   "esikler": {
     "1.5": 75,
     "2.5": 65,
@@ -21,28 +21,28 @@
       "basari": 76.99,
       "yetersiz_veri": 0,
       "gunluk": {
-        "toplam": 1,
+        "toplam": 20,
         "dogru": 1,
         "yanlis": 0,
-        "bekleyen": 0,
+        "bekleyen": 19,
         "pas": 0,
         "degerlendirilen": 1,
         "basari": 100.0
       },
       "haftalik": {
-        "toplam": 275,
-        "dogru": 149,
-        "yanlis": 45,
-        "bekleyen": 8,
-        "pas": 73,
-        "degerlendirilen": 194,
-        "basari": 76.8
+        "toplam": 278,
+        "dogru": 142,
+        "yanlis": 41,
+        "bekleyen": 27,
+        "pas": 68,
+        "degerlendirilen": 183,
+        "basari": 77.6
       },
       "aylik": {
-        "toplam": 543,
+        "toplam": 562,
         "dogru": 338,
         "yanlis": 101,
-        "bekleyen": 9,
+        "bekleyen": 28,
         "pas": 95,
         "degerlendirilen": 439,
         "basari": 76.99
@@ -9615,29 +9615,29 @@
       "basari": 78.02,
       "yetersiz_veri": 180,
       "gunluk": {
-        "toplam": 0,
+        "toplam": 19,
         "dogru": 0,
         "yanlis": 0,
-        "bekleyen": 0,
-        "pas": 0,
+        "bekleyen": 18,
+        "pas": 1,
         "degerlendirilen": 0,
         "basari": null
       },
       "haftalik": {
-        "toplam": 211,
-        "dogru": 134,
-        "yanlis": 37,
-        "bekleyen": 2,
+        "toplam": 219,
+        "dogru": 128,
+        "yanlis": 33,
+        "bekleyen": 20,
         "pas": 38,
-        "degerlendirilen": 171,
-        "basari": 78.36
+        "degerlendirilen": 161,
+        "basari": 79.5
       },
       "aylik": {
-        "toplam": 414,
+        "toplam": 433,
         "dogru": 252,
         "yanlis": 71,
-        "bekleyen": 3,
-        "pas": 88,
+        "bekleyen": 21,
+        "pas": 89,
         "degerlendirilen": 323,
         "basari": 78.02
       },
@@ -17049,29 +17049,29 @@
       "basari": 56.86,
       "yetersiz_veri": 180,
       "gunluk": {
-        "toplam": 0,
+        "toplam": 19,
         "dogru": 0,
         "yanlis": 0,
         "bekleyen": 0,
-        "pas": 0,
+        "pas": 19,
         "degerlendirilen": 0,
         "basari": null
       },
       "haftalik": {
-        "toplam": 211,
+        "toplam": 219,
         "dogru": 14,
         "yanlis": 15,
         "bekleyen": 0,
-        "pas": 182,
+        "pas": 190,
         "degerlendirilen": 29,
         "basari": 48.28
       },
       "aylik": {
-        "toplam": 414,
+        "toplam": 433,
         "dogru": 29,
         "yanlis": 22,
         "bekleyen": 0,
-        "pas": 363,
+        "pas": 382,
         "degerlendirilen": 51,
         "basari": 56.86
       },
@@ -24422,28 +24422,28 @@
       "basari": 77.08,
       "yetersiz_veri": 0,
       "gunluk": {
-        "toplam": 1,
+        "toplam": 20,
         "dogru": 1,
         "yanlis": 0,
-        "bekleyen": 0,
+        "bekleyen": 19,
         "pas": 0,
         "degerlendirilen": 1,
         "basari": 100.0
       },
       "haftalik": {
-        "toplam": 275,
-        "dogru": 170,
-        "yanlis": 49,
-        "bekleyen": 11,
+        "toplam": 278,
+        "dogru": 159,
+        "yanlis": 44,
+        "bekleyen": 30,
         "pas": 45,
-        "degerlendirilen": 219,
-        "basari": 77.63
+        "degerlendirilen": 203,
+        "basari": 78.33
       },
       "aylik": {
-        "toplam": 543,
+        "toplam": 562,
         "dogru": 343,
         "yanlis": 102,
-        "bekleyen": 12,
+        "bekleyen": 31,
         "pas": 86,
         "degerlendirilen": 445,
         "basari": 77.08
@@ -34016,28 +34016,28 @@
       "basari": 76.28,
       "yetersiz_veri": 0,
       "gunluk": {
-        "toplam": 1,
+        "toplam": 20,
         "dogru": 1,
         "yanlis": 0,
-        "bekleyen": 0,
+        "bekleyen": 19,
         "pas": 0,
         "degerlendirilen": 1,
         "basari": 100.0
       },
       "haftalik": {
-        "toplam": 275,
-        "dogru": 154,
-        "yanlis": 46,
-        "bekleyen": 11,
+        "toplam": 278,
+        "dogru": 143,
+        "yanlis": 41,
+        "bekleyen": 30,
         "pas": 64,
-        "degerlendirilen": 200,
-        "basari": 77.0
+        "degerlendirilen": 184,
+        "basari": 77.72
       },
       "aylik": {
-        "toplam": 543,
+        "toplam": 562,
         "dogru": 312,
         "yanlis": 97,
-        "bekleyen": 12,
+        "bekleyen": 31,
         "pas": 122,
         "degerlendirilen": 409,
         "basari": 76.28
@@ -43610,28 +43610,28 @@
       "basari": 76.98,
       "yetersiz_veri": 0,
       "gunluk": {
-        "toplam": 1,
+        "toplam": 20,
         "dogru": 1,
         "yanlis": 0,
-        "bekleyen": 0,
+        "bekleyen": 19,
         "pas": 0,
         "degerlendirilen": 1,
         "basari": 100.0
       },
       "haftalik": {
-        "toplam": 275,
-        "dogru": 169,
-        "yanlis": 49,
-        "bekleyen": 11,
+        "toplam": 278,
+        "dogru": 158,
+        "yanlis": 44,
+        "bekleyen": 30,
         "pas": 46,
-        "degerlendirilen": 218,
-        "basari": 77.52
+        "degerlendirilen": 202,
+        "basari": 78.22
       },
       "aylik": {
-        "toplam": 543,
+        "toplam": 562,
         "dogru": 341,
         "yanlis": 102,
-        "bekleyen": 12,
+        "bekleyen": 31,
         "pas": 88,
         "degerlendirilen": 443,
         "basari": 76.98
