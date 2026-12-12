@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V17",
   "mod": "DENEYSEL PERFORMANS",
-  "guncelleme": "2026-12-12T00:04:19.287317+00:00",
+  "guncelleme": "2026-12-12T10:21:00.012357+00:00",
   "esikler": {
     "1.5": 75,
     "2.5": 65,
@@ -13,60 +13,60 @@
   "modeller": {
     "PUSULA X": {
       "toplam": 813,
-      "dogru": 360,
+      "dogru": 363,
       "yanlis": 105,
-      "bekleyen": 210,
+      "bekleyen": 207,
       "pas": 138,
-      "degerlendirilen": 465,
-      "basari": 77.42,
+      "degerlendirilen": 468,
+      "basari": 77.56,
       "yetersiz_veri": 0,
       "gunluk": {
-        "toplam": 0,
-        "dogru": 0,
+        "toplam": 4,
+        "dogru": 1,
         "yanlis": 0,
         "bekleyen": 0,
-        "pas": 0,
-        "degerlendirilen": 0,
-        "basari": null
+        "pas": 3,
+        "degerlendirilen": 1,
+        "basari": 100.0
       },
       "haftalik": {
-        "toplam": 281,
-        "dogru": 160,
+        "toplam": 285,
+        "dogru": 163,
         "yanlis": 43,
-        "bekleyen": 10,
-        "pas": 68,
-        "degerlendirilen": 203,
-        "basari": 78.82
+        "bekleyen": 8,
+        "pas": 71,
+        "degerlendirilen": 206,
+        "basari": 79.13
       },
       "aylik": {
-        "toplam": 574,
-        "dogru": 360,
+        "toplam": 578,
+        "dogru": 363,
         "yanlis": 105,
-        "bekleyen": 11,
-        "pas": 98,
-        "degerlendirilen": 465,
-        "basari": 77.42
+        "bekleyen": 9,
+        "pas": 101,
+        "degerlendirilen": 468,
+        "basari": 77.56
       },
       "cizgiler": {
         "1.5": {
           "toplam": 813,
-          "dogru": 376,
+          "dogru": 379,
           "yanlis": 89,
-          "bekleyen": 210,
+          "bekleyen": 207,
           "pas": 138,
-          "degerlendirilen": 465,
-          "basari": 80.86,
-          "brier": 0.16052
+          "degerlendirilen": 468,
+          "basari": 80.98,
+          "brier": 0.159775
         },
         "2.5": {
           "toplam": 813,
-          "dogru": 72,
+          "dogru": 75,
           "yanlis": 33,
-          "bekleyen": 52,
+          "bekleyen": 49,
           "pas": 656,
-          "degerlendirilen": 105,
-          "basari": 68.57,
-          "brier": 0.241747
+          "degerlendirilen": 108,
+          "basari": 69.44,
+          "brier": 0.241062
         },
         "3.5": {
           "toplam": 813,
@@ -76,7 +76,7 @@
           "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.231669
+          "brier": 0.231496
         },
         "4.5": {
           "toplam": 813,
@@ -86,7 +86,7 @@
           "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.147463
+          "brier": 0.147033
         },
         "5.5": {
           "toplam": 813,
@@ -96,7 +96,7 @@
           "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.075535
+          "brier": 0.075215
         },
         "6.5": {
           "toplam": 813,
@@ -106,10 +106,10 @@
           "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.038142
+          "brier": 0.037932
         }
       },
-      "brier": 0.149179,
+      "brier": 0.148752,
       "kayitlar": [
         {
           "id": "eng.3|401880728",
@@ -6982,10 +6982,10 @@
           "ev_sahibi": "Aurora",
           "deplasman": "Blooming",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-1",
           "secim": "2.5",
           "yuzde": 65.79,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "bol.1|401938065",
@@ -6994,10 +6994,10 @@
           "ev_sahibi": "The Strongest",
           "deplasman": "Guabirá",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-2",
           "secim": "2.5",
           "yuzde": 65.79,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "bol.1|401938063",
@@ -7006,10 +7006,10 @@
           "ev_sahibi": "Oriente Petrolero",
           "deplasman": "Real Oruro",
           "kilit_zamani": "2026-12-05T13:48:17.362248+00:00",
-          "skor": null,
+          "skor": "2-1",
           "secim": "2.5",
           "yuzde": 65.79,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "jpn.1|401877495",
@@ -25206,60 +25206,60 @@
     },
     "MATRIX X": {
       "toplam": 813,
-      "dogru": 365,
+      "dogru": 368,
       "yanlis": 107,
-      "bekleyen": 220,
+      "bekleyen": 217,
       "pas": 121,
-      "degerlendirilen": 472,
-      "basari": 77.33,
+      "degerlendirilen": 475,
+      "basari": 77.47,
       "yetersiz_veri": 0,
       "gunluk": {
-        "toplam": 0,
-        "dogru": 0,
+        "toplam": 4,
+        "dogru": 1,
         "yanlis": 0,
         "bekleyen": 0,
-        "pas": 0,
-        "degerlendirilen": 0,
-        "basari": null
+        "pas": 3,
+        "degerlendirilen": 1,
+        "basari": 100.0
       },
       "haftalik": {
-        "toplam": 281,
-        "dogru": 176,
+        "toplam": 285,
+        "dogru": 179,
         "yanlis": 47,
-        "bekleyen": 13,
-        "pas": 45,
-        "degerlendirilen": 223,
-        "basari": 78.92
+        "bekleyen": 11,
+        "pas": 48,
+        "degerlendirilen": 226,
+        "basari": 79.2
       },
       "aylik": {
-        "toplam": 574,
-        "dogru": 365,
+        "toplam": 578,
+        "dogru": 368,
         "yanlis": 107,
-        "bekleyen": 14,
-        "pas": 88,
-        "degerlendirilen": 472,
-        "basari": 77.33
+        "bekleyen": 12,
+        "pas": 91,
+        "degerlendirilen": 475,
+        "basari": 77.47
       },
       "cizgiler": {
         "1.5": {
           "toplam": 813,
-          "dogru": 380,
+          "dogru": 383,
           "yanlis": 92,
-          "bekleyen": 220,
+          "bekleyen": 217,
           "pas": 121,
-          "degerlendirilen": 472,
-          "basari": 80.51,
-          "brier": 0.160373
+          "degerlendirilen": 475,
+          "basari": 80.63,
+          "brier": 0.159628
         },
         "2.5": {
           "toplam": 813,
-          "dogru": 67,
+          "dogru": 70,
           "yanlis": 29,
-          "bekleyen": 49,
+          "bekleyen": 46,
           "pas": 668,
-          "degerlendirilen": 96,
-          "basari": 69.79,
-          "brier": 0.240446
+          "degerlendirilen": 99,
+          "basari": 70.71,
+          "brier": 0.239795
         },
         "3.5": {
           "toplam": 813,
@@ -25269,7 +25269,7 @@
           "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.229121
+          "brier": 0.228903
         },
         "4.5": {
           "toplam": 813,
@@ -25279,7 +25279,7 @@
           "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.147458
+          "brier": 0.146996
         },
         "5.5": {
           "toplam": 813,
@@ -25289,7 +25289,7 @@
           "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.075497
+          "brier": 0.075168
         },
         "6.5": {
           "toplam": 813,
@@ -25299,10 +25299,10 @@
           "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.038118
+          "brier": 0.037909
         }
       },
-      "brier": 0.148502,
+      "brier": 0.148066,
       "kayitlar": [
         {
           "id": "eng.3|401880728",
@@ -32175,10 +32175,10 @@
           "ev_sahibi": "Aurora",
           "deplasman": "Blooming",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-1",
           "secim": "2.5",
           "yuzde": 65.08,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "bol.1|401938065",
@@ -32187,10 +32187,10 @@
           "ev_sahibi": "The Strongest",
           "deplasman": "Guabirá",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-2",
           "secim": "2.5",
           "yuzde": 65.08,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "bol.1|401938063",
@@ -32199,10 +32199,10 @@
           "ev_sahibi": "Oriente Petrolero",
           "deplasman": "Real Oruro",
           "kilit_zamani": "2026-12-05T13:48:17.362248+00:00",
-          "skor": null,
+          "skor": "2-1",
           "secim": "2.5",
           "yuzde": 65.08,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "jpn.1|401877495",
@@ -35064,50 +35064,50 @@
     },
     "TEMPO X": {
       "toplam": 813,
-      "dogru": 333,
+      "dogru": 336,
       "yanlis": 102,
-      "bekleyen": 211,
+      "bekleyen": 208,
       "pas": 167,
-      "degerlendirilen": 435,
-      "basari": 76.55,
+      "degerlendirilen": 438,
+      "basari": 76.71,
       "yetersiz_veri": 0,
       "gunluk": {
-        "toplam": 0,
-        "dogru": 0,
+        "toplam": 4,
+        "dogru": 1,
         "yanlis": 0,
         "bekleyen": 0,
-        "pas": 0,
-        "degerlendirilen": 0,
-        "basari": null
+        "pas": 3,
+        "degerlendirilen": 1,
+        "basari": 100.0
       },
       "haftalik": {
-        "toplam": 281,
-        "dogru": 160,
+        "toplam": 285,
+        "dogru": 163,
         "yanlis": 44,
-        "bekleyen": 13,
-        "pas": 64,
-        "degerlendirilen": 204,
-        "basari": 78.43
+        "bekleyen": 11,
+        "pas": 67,
+        "degerlendirilen": 207,
+        "basari": 78.74
       },
       "aylik": {
-        "toplam": 574,
-        "dogru": 333,
+        "toplam": 578,
+        "dogru": 336,
         "yanlis": 102,
-        "bekleyen": 14,
-        "pas": 125,
-        "degerlendirilen": 435,
-        "basari": 76.55
+        "bekleyen": 12,
+        "pas": 128,
+        "degerlendirilen": 438,
+        "basari": 76.71
       },
       "cizgiler": {
         "1.5": {
           "toplam": 813,
-          "dogru": 346,
+          "dogru": 349,
           "yanlis": 89,
-          "bekleyen": 211,
+          "bekleyen": 208,
           "pas": 167,
-          "degerlendirilen": 435,
-          "basari": 79.54,
-          "brier": 0.16158
+          "degerlendirilen": 438,
+          "basari": 79.68,
+          "brier": 0.160827
         },
         "2.5": {
           "toplam": 813,
@@ -35117,7 +35117,7 @@
           "pas": 701,
           "degerlendirilen": 79,
           "basari": 68.35,
-          "brier": 0.240753
+          "brier": 0.240128
         },
         "3.5": {
           "toplam": 813,
@@ -35127,7 +35127,7 @@
           "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.228755
+          "brier": 0.228482
         },
         "4.5": {
           "toplam": 813,
@@ -35137,7 +35137,7 @@
           "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.14744
+          "brier": 0.146948
         },
         "5.5": {
           "toplam": 813,
@@ -35147,7 +35147,7 @@
           "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.075459
+          "brier": 0.075122
         },
         "6.5": {
           "toplam": 813,
@@ -35157,10 +35157,10 @@
           "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.037843
+          "brier": 0.03765
         }
       },
-      "brier": 0.148638,
+      "brier": 0.148193,
       "kayitlar": [
         {
           "id": "eng.3|401880728",
@@ -42033,10 +42033,10 @@
           "ev_sahibi": "Aurora",
           "deplasman": "Blooming",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-1",
           "secim": "1.5",
           "yuzde": 84.33,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "bol.1|401938065",
@@ -42045,10 +42045,10 @@
           "ev_sahibi": "The Strongest",
           "deplasman": "Guabirá",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-2",
           "secim": "1.5",
           "yuzde": 84.33,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "bol.1|401938063",
@@ -42057,10 +42057,10 @@
           "ev_sahibi": "Oriente Petrolero",
           "deplasman": "Real Oruro",
           "kilit_zamani": "2026-12-05T13:48:17.362248+00:00",
-          "skor": null,
+          "skor": "2-1",
           "secim": "1.5",
           "yuzde": 84.33,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "jpn.1|401877495",
@@ -44922,60 +44922,60 @@
     },
     "MERSIN": {
       "toplam": 813,
-      "dogru": 363,
+      "dogru": 366,
       "yanlis": 107,
-      "bekleyen": 219,
+      "bekleyen": 216,
       "pas": 124,
-      "degerlendirilen": 470,
-      "basari": 77.23,
+      "degerlendirilen": 473,
+      "basari": 77.38,
       "yetersiz_veri": 0,
       "gunluk": {
-        "toplam": 0,
-        "dogru": 0,
+        "toplam": 4,
+        "dogru": 1,
         "yanlis": 0,
         "bekleyen": 0,
-        "pas": 0,
-        "degerlendirilen": 0,
-        "basari": null
+        "pas": 3,
+        "degerlendirilen": 1,
+        "basari": 100.0
       },
       "haftalik": {
-        "toplam": 281,
-        "dogru": 175,
+        "toplam": 285,
+        "dogru": 178,
         "yanlis": 47,
-        "bekleyen": 13,
-        "pas": 46,
-        "degerlendirilen": 222,
-        "basari": 78.83
+        "bekleyen": 11,
+        "pas": 49,
+        "degerlendirilen": 225,
+        "basari": 79.11
       },
       "aylik": {
-        "toplam": 574,
-        "dogru": 363,
+        "toplam": 578,
+        "dogru": 366,
         "yanlis": 107,
-        "bekleyen": 14,
-        "pas": 90,
-        "degerlendirilen": 470,
-        "basari": 77.23
+        "bekleyen": 12,
+        "pas": 93,
+        "degerlendirilen": 473,
+        "basari": 77.38
       },
       "cizgiler": {
         "1.5": {
           "toplam": 813,
-          "dogru": 378,
+          "dogru": 381,
           "yanlis": 92,
-          "bekleyen": 219,
+          "bekleyen": 216,
           "pas": 124,
-          "degerlendirilen": 470,
-          "basari": 80.43,
-          "brier": 0.160379
+          "degerlendirilen": 473,
+          "basari": 80.55,
+          "brier": 0.159634
         },
         "2.5": {
           "toplam": 813,
-          "dogru": 66,
+          "dogru": 69,
           "yanlis": 29,
-          "bekleyen": 49,
+          "bekleyen": 46,
           "pas": 669,
-          "degerlendirilen": 95,
-          "basari": 69.47,
-          "brier": 0.240447
+          "degerlendirilen": 98,
+          "basari": 70.41,
+          "brier": 0.239796
         },
         "3.5": {
           "toplam": 813,
@@ -44985,7 +44985,7 @@
           "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.229131
+          "brier": 0.228913
         },
         "4.5": {
           "toplam": 813,
@@ -44995,7 +44995,7 @@
           "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.147461
+          "brier": 0.146999
         },
         "5.5": {
           "toplam": 813,
@@ -45005,7 +45005,7 @@
           "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.075515
+          "brier": 0.075186
         },
         "6.5": {
           "toplam": 813,
@@ -45015,10 +45015,10 @@
           "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.038017
+          "brier": 0.037812
         }
       },
-      "brier": 0.148492,
+      "brier": 0.148057,
       "kayitlar": [
         {
           "id": "eng.3|401880728",
@@ -51891,10 +51891,10 @@
           "ev_sahibi": "Aurora",
           "deplasman": "Blooming",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-1",
           "secim": "2.5",
           "yuzde": 65.08,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "bol.1|401938065",
@@ -51903,10 +51903,10 @@
           "ev_sahibi": "The Strongest",
           "deplasman": "Guabirá",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-2",
           "secim": "2.5",
           "yuzde": 65.08,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "bol.1|401938063",
@@ -51915,10 +51915,10 @@
           "ev_sahibi": "Oriente Petrolero",
           "deplasman": "Real Oruro",
           "kilit_zamani": "2026-12-05T13:48:17.362248+00:00",
-          "skor": null,
+          "skor": "2-1",
           "secim": "2.5",
           "yuzde": 65.08,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "jpn.1|401877495",

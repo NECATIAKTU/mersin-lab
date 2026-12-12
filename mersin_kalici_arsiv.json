@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V06",
-  "guncelleme": "2026-12-12T00:04:18.713833+00:00",
-  "mac_sayisi": 3967,
+  "guncelleme": "2026-12-12T10:20:59.694215+00:00",
+  "mac_sayisi": 3971,
   "lig_sayisi": 43,
   "maclar": [
     {
@@ -43639,6 +43639,50 @@
       "ev_id": "17176",
       "dep_id": "4812",
       "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401938064",
+      "lig": "bol.1",
+      "tarih": "2026-12-11T22:30Z",
+      "ev": "Aurora",
+      "dep": "Blooming",
+      "ev_id": "6046",
+      "dep_id": "6047",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401938065",
+      "lig": "bol.1",
+      "tarih": "2026-12-11T22:30Z",
+      "ev": "The Strongest",
+      "dep": "Guabirá",
+      "ev_id": "2687",
+      "dep_id": "9497",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401938063",
+      "lig": "bol.1",
+      "tarih": "2026-12-12T00:30Z",
+      "ev": "Oriente Petrolero",
+      "dep": "Real Oruro",
+      "ev_id": "2682",
+      "dep_id": "22523",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401892126",
+      "lig": "aus.1",
+      "tarih": "2026-12-12T04:00Z",
+      "ev": "Auckland FC",
+      "dep": "Sydney FC",
+      "ev_id": "22344",
+      "dep_id": "5327",
+      "ev_gol": 0,
       "dep_gol": 1
     }
   ]
