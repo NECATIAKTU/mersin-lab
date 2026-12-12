@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V17",
   "mod": "DENEYSEL PERFORMANS",
-  "guncelleme": "2026-12-11T23:29:09.841463+00:00",
+  "guncelleme": "2026-12-12T00:04:19.287317+00:00",
   "esikler": {
     "1.5": 75,
     "2.5": 65,
@@ -12,104 +12,104 @@
   },
   "modeller": {
     "PUSULA X": {
-      "toplam": 805,
-      "dogru": 338,
-      "yanlis": 101,
-      "bekleyen": 229,
-      "pas": 137,
-      "degerlendirilen": 439,
-      "basari": 76.99,
+      "toplam": 813,
+      "dogru": 360,
+      "yanlis": 105,
+      "bekleyen": 210,
+      "pas": 138,
+      "degerlendirilen": 465,
+      "basari": 77.42,
       "yetersiz_veri": 0,
       "gunluk": {
-        "toplam": 32,
-        "dogru": 1,
+        "toplam": 0,
+        "dogru": 0,
         "yanlis": 0,
-        "bekleyen": 28,
-        "pas": 3,
-        "degerlendirilen": 1,
-        "basari": 100.0
+        "bekleyen": 0,
+        "pas": 0,
+        "degerlendirilen": 0,
+        "basari": null
       },
       "haftalik": {
         "toplam": 281,
-        "dogru": 138,
-        "yanlis": 39,
-        "bekleyen": 36,
+        "dogru": 160,
+        "yanlis": 43,
+        "bekleyen": 10,
         "pas": 68,
-        "degerlendirilen": 177,
-        "basari": 77.97
+        "degerlendirilen": 203,
+        "basari": 78.82
       },
       "aylik": {
         "toplam": 574,
-        "dogru": 338,
-        "yanlis": 101,
-        "bekleyen": 37,
+        "dogru": 360,
+        "yanlis": 105,
+        "bekleyen": 11,
         "pas": 98,
-        "degerlendirilen": 439,
-        "basari": 76.99
+        "degerlendirilen": 465,
+        "basari": 77.42
       },
       "cizgiler": {
         "1.5": {
-          "toplam": 805,
-          "dogru": 352,
-          "yanlis": 87,
-          "bekleyen": 229,
-          "pas": 137,
-          "degerlendirilen": 439,
-          "basari": 80.18,
-          "brier": 0.164386
+          "toplam": 813,
+          "dogru": 376,
+          "yanlis": 89,
+          "bekleyen": 210,
+          "pas": 138,
+          "degerlendirilen": 465,
+          "basari": 80.86,
+          "brier": 0.16052
         },
         "2.5": {
-          "toplam": 805,
-          "dogru": 62,
-          "yanlis": 31,
-          "bekleyen": 63,
-          "pas": 649,
-          "degerlendirilen": 93,
-          "basari": 66.67,
-          "brier": 0.24295
+          "toplam": 813,
+          "dogru": 72,
+          "yanlis": 33,
+          "bekleyen": 52,
+          "pas": 656,
+          "degerlendirilen": 105,
+          "basari": 68.57,
+          "brier": 0.241747
         },
         "3.5": {
-          "toplam": 805,
+          "toplam": 813,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 805,
+          "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.229358
+          "brier": 0.231669
         },
         "4.5": {
-          "toplam": 805,
+          "toplam": 813,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 805,
+          "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.143178
+          "brier": 0.147463
         },
         "5.5": {
-          "toplam": 805,
+          "toplam": 813,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 805,
+          "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.074266
+          "brier": 0.075535
         },
         "6.5": {
-          "toplam": 805,
+          "toplam": 813,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 805,
+          "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.038459
+          "brier": 0.038142
         }
       },
-      "brier": 0.148766,
+      "brier": 0.149179,
       "kayitlar": [
         {
           "id": "eng.3|401880728",
@@ -6634,10 +6634,10 @@
           "ev_sahibi": "Çorum FK",
           "deplasman": "Amed SFK",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-4",
           "secim": "1.5",
           "yuzde": 80.0,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ger.2|401885024",
@@ -6646,10 +6646,10 @@
           "ev_sahibi": "1. FC Magdeburg",
           "deplasman": "1. FC Nürnberg",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-1",
           "secim": "1.5",
           "yuzde": 79.21,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ger.2|401885025",
@@ -6658,10 +6658,10 @@
           "ev_sahibi": "Arminia Bielefeld",
           "deplasman": "Kaiserslautern",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-2",
           "secim": "1.5",
           "yuzde": 79.21,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "aut.1|401881726",
@@ -6670,10 +6670,10 @@
           "ev_sahibi": "Austria Lustenau",
           "deplasman": "TSV Hartberg",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-5",
           "secim": "2.5",
           "yuzde": 70.31,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "fra.2|401876668",
@@ -6682,10 +6682,10 @@
           "ev_sahibi": "Nantes",
           "deplasman": "Annecy",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-2",
           "secim": "1.5",
           "yuzde": 75.0,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "fra.2|401876669",
@@ -6694,10 +6694,10 @@
           "ev_sahibi": "AS Nancy Lorraine",
           "deplasman": "Clermont Foot",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-1",
           "secim": "1.5",
           "yuzde": 75.0,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "fra.2|401876671",
@@ -6706,10 +6706,10 @@
           "ev_sahibi": "Stade Laval",
           "deplasman": "Dunkerque",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-4",
           "secim": "1.5",
           "yuzde": 75.0,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "fra.2|401876672",
@@ -6718,10 +6718,10 @@
           "ev_sahibi": "Guingamp",
           "deplasman": "Dijon FCO",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-1",
           "secim": "1.5",
           "yuzde": 75.0,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "YANLIS"
         },
         {
           "id": "fra.2|401876673",
@@ -6730,10 +6730,10 @@
           "ev_sahibi": "Boulogne",
           "deplasman": "Rodez Aveyron",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "3-2",
           "secim": "1.5",
           "yuzde": 75.0,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401875482",
@@ -6742,10 +6742,10 @@
           "ev_sahibi": "Jong AZ",
           "deplasman": "NAC Breda",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-2",
           "secim": "2.5",
           "yuzde": 68.35,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401875483",
@@ -6754,10 +6754,10 @@
           "ev_sahibi": "Jong Ajax",
           "deplasman": "MVV Maastricht",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "4-1",
           "secim": "2.5",
           "yuzde": 68.35,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401875484",
@@ -6766,10 +6766,10 @@
           "ev_sahibi": "Heracles Almelo",
           "deplasman": "FC Volendam",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "4-0",
           "secim": "2.5",
           "yuzde": 68.35,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401875485",
@@ -6778,10 +6778,10 @@
           "ev_sahibi": "De Graafschap",
           "deplasman": "FC Dordrecht",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-0",
           "secim": "2.5",
           "yuzde": 68.35,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "YANLIS"
         },
         {
           "id": "ned.2|401875486",
@@ -6790,10 +6790,10 @@
           "ev_sahibi": "FC Emmen",
           "deplasman": "Jong PSV",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "4-1",
           "secim": "2.5",
           "yuzde": 68.35,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401875487",
@@ -6802,10 +6802,10 @@
           "ev_sahibi": "Almere City",
           "deplasman": "VVV-Venlo",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "6-2",
           "secim": "2.5",
           "yuzde": 68.35,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401876069",
@@ -6814,10 +6814,10 @@
           "ev_sahibi": "Jong FC Utrecht",
           "deplasman": "RKC Waalwijk",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-2",
           "secim": "2.5",
           "yuzde": 68.35,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401876070",
@@ -6826,10 +6826,10 @@
           "ev_sahibi": "Roda JC Kerkrade",
           "deplasman": "FC Den Bosch",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "3-0",
           "secim": "2.5",
           "yuzde": 68.35,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401876071",
@@ -6838,10 +6838,10 @@
           "ev_sahibi": "TOP Oss",
           "deplasman": "FC Eindhoven",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-0",
           "secim": "2.5",
           "yuzde": 68.35,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "YANLIS"
         },
         {
           "id": "ned.2|401876072",
@@ -6850,10 +6850,10 @@
           "ev_sahibi": "Vitesse",
           "deplasman": "Helmond Sport",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "4-0",
           "secim": "2.5",
           "yuzde": 68.35,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "esp.2|401883094",
@@ -6862,10 +6862,10 @@
           "ev_sahibi": "Almería",
           "deplasman": "Albacete",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "3-3",
           "secim": "1.5",
           "yuzde": 78.15,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ger.1|401884704",
@@ -6874,10 +6874,10 @@
           "ev_sahibi": "Hamburg SV",
           "deplasman": "Schalke 04",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-3",
           "secim": "2.5",
           "yuzde": 69.0,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "sco.2|401878511",
@@ -6886,7 +6886,7 @@
           "ev_sahibi": "Arbroath",
           "deplasman": "Partick Thistle",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-4",
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
@@ -6898,10 +6898,10 @@
           "ev_sahibi": "Racing Genk",
           "deplasman": "OH Leuven",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-2",
           "secim": "1.5",
           "yuzde": 76.34,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "fra.1|401876375",
@@ -6910,10 +6910,10 @@
           "ev_sahibi": "AJ Auxerre",
           "deplasman": "Toulouse",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-1",
           "secim": "1.5",
           "yuzde": 82.0,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ita.1|401874775",
@@ -6922,10 +6922,10 @@
           "ev_sahibi": "Udinese",
           "deplasman": "Frosinone",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-3",
           "secim": "1.5",
           "yuzde": 84.3,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "eng.2|401880099",
@@ -6934,7 +6934,7 @@
           "ev_sahibi": "Bolton Wanderers",
           "deplasman": "Wrexham",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-0",
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
@@ -6946,10 +6946,10 @@
           "ev_sahibi": "Elche",
           "deplasman": "Sevilla",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-0",
           "secim": "1.5",
           "yuzde": 76.61,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "YANLIS"
         },
         {
           "id": "por.1|401885375",
@@ -6958,7 +6958,7 @@
           "ev_sahibi": "Académico de Viseu",
           "deplasman": "Arouca",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-1",
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
@@ -6970,10 +6970,10 @@
           "ev_sahibi": "Mushuc Runa",
           "deplasman": "Deportivo Cuenca",
           "kilit_zamani": "2026-12-09T01:00:53.292198+00:00",
-          "skor": null,
+          "skor": "1-1",
           "secim": "1.5",
           "yuzde": 77.14,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "bol.1|401938064",
@@ -9770,108 +9770,204 @@
           "secim": "2.5",
           "yuzde": 68.24,
           "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ger.1|401884700",
+          "lig": "ger.1",
+          "tarih": "2026-12-18T19:30:00+00:00",
+          "ev_sahibi": "Bayern Munich",
+          "deplasman": "Werder Bremen",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "2.5",
+          "yuzde": 68.81,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ita.2|401899484",
+          "lig": "ita.2",
+          "tarih": "2026-12-18T19:30:00+00:00",
+          "ev_sahibi": "Hellas Verona",
+          "deplasman": "Cremonese",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 82.0,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "sco.2|401878503",
+          "lig": "sco.2",
+          "tarih": "2026-12-18T19:30:00+00:00",
+          "ev_sahibi": "Queen's Park",
+          "deplasman": "Raith Rovers",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": null,
+          "yuzde": null,
+          "sonuc": "PAS"
+        },
+        {
+          "id": "bel.1|401878914",
+          "lig": "bel.1",
+          "tarih": "2026-12-18T19:45:00+00:00",
+          "ev_sahibi": "Antwerp",
+          "deplasman": "OH Leuven",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 76.6,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "eng.3|401880057",
+          "lig": "eng.3",
+          "tarih": "2026-12-18T19:45:00+00:00",
+          "ev_sahibi": "Cambridge United",
+          "deplasman": "Stevenage",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 79.56,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "eng.5|401889146",
+          "lig": "eng.5",
+          "tarih": "2026-12-18T19:45:00+00:00",
+          "ev_sahibi": "AFC Fylde",
+          "deplasman": "Southend United",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 84.93,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ita.1|401874996",
+          "lig": "ita.1",
+          "tarih": "2026-12-18T19:45:00+00:00",
+          "ev_sahibi": "Lecce",
+          "deplasman": "Internazionale",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 83.97,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "eng.2|401880078",
+          "lig": "eng.2",
+          "tarih": "2026-12-18T20:00:00+00:00",
+          "ev_sahibi": "West Bromwich Albion",
+          "deplasman": "Sheffield United",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 75.58,
+          "sonuc": "BEKLIYOR"
         }
       ]
     },
     "ATLAS X": {
-      "toplam": 625,
-      "dogru": 252,
-      "yanlis": 71,
-      "bekleyen": 177,
-      "pas": 125,
-      "degerlendirilen": 323,
-      "basari": 78.02,
+      "toplam": 633,
+      "dogru": 272,
+      "yanlis": 76,
+      "bekleyen": 159,
+      "pas": 126,
+      "degerlendirilen": 348,
+      "basari": 78.16,
       "yetersiz_veri": 180,
       "gunluk": {
-        "toplam": 27,
+        "toplam": 0,
         "dogru": 0,
         "yanlis": 0,
-        "bekleyen": 25,
-        "pas": 2,
+        "bekleyen": 0,
+        "pas": 0,
         "degerlendirilen": 0,
         "basari": null
       },
       "haftalik": {
         "toplam": 219,
-        "dogru": 123,
-        "yanlis": 31,
-        "bekleyen": 27,
+        "dogru": 143,
+        "yanlis": 36,
+        "bekleyen": 2,
         "pas": 38,
-        "degerlendirilen": 154,
-        "basari": 79.87
+        "degerlendirilen": 179,
+        "basari": 79.89
       },
       "aylik": {
         "toplam": 441,
-        "dogru": 252,
-        "yanlis": 71,
-        "bekleyen": 28,
+        "dogru": 272,
+        "yanlis": 76,
+        "bekleyen": 3,
         "pas": 90,
-        "degerlendirilen": 323,
-        "basari": 78.02
+        "degerlendirilen": 348,
+        "basari": 78.16
       },
       "cizgiler": {
         "1.5": {
-          "toplam": 625,
-          "dogru": 262,
-          "yanlis": 61,
-          "bekleyen": 177,
-          "pas": 125,
-          "degerlendirilen": 323,
-          "basari": 81.11,
-          "brier": 0.161625
+          "toplam": 633,
+          "dogru": 284,
+          "yanlis": 64,
+          "bekleyen": 159,
+          "pas": 126,
+          "degerlendirilen": 348,
+          "basari": 81.61,
+          "brier": 0.157934
         },
         "2.5": {
-          "toplam": 625,
-          "dogru": 44,
-          "yanlis": 22,
-          "bekleyen": 51,
-          "pas": 508,
-          "degerlendirilen": 66,
-          "basari": 66.67,
-          "brier": 0.241757
+          "toplam": 633,
+          "dogru": 52,
+          "yanlis": 24,
+          "bekleyen": 43,
+          "pas": 514,
+          "degerlendirilen": 76,
+          "basari": 68.42,
+          "brier": 0.240227
         },
         "3.5": {
-          "toplam": 625,
+          "toplam": 633,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 625,
+          "pas": 633,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.22214
+          "brier": 0.225622
         },
         "4.5": {
-          "toplam": 625,
+          "toplam": 633,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 625,
+          "pas": 633,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.138328
+          "brier": 0.144832
         },
         "5.5": {
-          "toplam": 625,
+          "toplam": 633,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 625,
+          "pas": 633,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.073085
+          "brier": 0.074897
         },
         "6.5": {
-          "toplam": 625,
+          "toplam": 633,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 625,
+          "pas": 633,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.035412
+          "brier": 0.035324
         }
       },
-      "brier": 0.145391,
+      "brier": 0.146473,
       "kayitlar": [
         {
           "id": "eng.3|401880728",
@@ -14848,10 +14944,10 @@
           "ev_sahibi": "Çorum FK",
           "deplasman": "Amed SFK",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-4",
           "secim": "1.5",
           "yuzde": 83.98,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ger.2|401885024",
@@ -14860,10 +14956,10 @@
           "ev_sahibi": "1. FC Magdeburg",
           "deplasman": "1. FC Nürnberg",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-1",
           "secim": "1.5",
           "yuzde": 81.33,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ger.2|401885025",
@@ -14872,10 +14968,10 @@
           "ev_sahibi": "Arminia Bielefeld",
           "deplasman": "Kaiserslautern",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-2",
           "secim": "1.5",
           "yuzde": 75.37,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "aut.1|401881726",
@@ -14884,10 +14980,10 @@
           "ev_sahibi": "Austria Lustenau",
           "deplasman": "TSV Hartberg",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-5",
           "secim": "2.5",
           "yuzde": 65.86,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "fra.2|401876668",
@@ -14896,7 +14992,7 @@
           "ev_sahibi": "Nantes",
           "deplasman": "Annecy",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-2",
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
@@ -14908,10 +15004,10 @@
           "ev_sahibi": "AS Nancy Lorraine",
           "deplasman": "Clermont Foot",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-1",
           "secim": "1.5",
           "yuzde": 75.46,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "fra.2|401876671",
@@ -14920,10 +15016,10 @@
           "ev_sahibi": "Stade Laval",
           "deplasman": "Dunkerque",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-4",
           "secim": "1.5",
           "yuzde": 77.51,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "fra.2|401876672",
@@ -14932,10 +15028,10 @@
           "ev_sahibi": "Guingamp",
           "deplasman": "Dijon FCO",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-1",
           "secim": "1.5",
           "yuzde": 81.37,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "YANLIS"
         },
         {
           "id": "fra.2|401876673",
@@ -14944,10 +15040,10 @@
           "ev_sahibi": "Boulogne",
           "deplasman": "Rodez Aveyron",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "3-2",
           "secim": "1.5",
           "yuzde": 79.52,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401875482",
@@ -14956,10 +15052,10 @@
           "ev_sahibi": "Jong AZ",
           "deplasman": "NAC Breda",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-2",
           "secim": "2.5",
           "yuzde": 69.75,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401875483",
@@ -14968,10 +15064,10 @@
           "ev_sahibi": "Jong Ajax",
           "deplasman": "MVV Maastricht",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "4-1",
           "secim": "2.5",
           "yuzde": 67.73,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401875484",
@@ -14980,10 +15076,10 @@
           "ev_sahibi": "Heracles Almelo",
           "deplasman": "FC Volendam",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "4-0",
           "secim": "2.5",
           "yuzde": 71.49,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401875485",
@@ -14992,10 +15088,10 @@
           "ev_sahibi": "De Graafschap",
           "deplasman": "FC Dordrecht",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-0",
           "secim": "2.5",
           "yuzde": 66.53,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "YANLIS"
         },
         {
           "id": "ned.2|401875486",
@@ -15004,10 +15100,10 @@
           "ev_sahibi": "FC Emmen",
           "deplasman": "Jong PSV",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "4-1",
           "secim": "2.5",
           "yuzde": 68.56,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401875487",
@@ -15016,10 +15112,10 @@
           "ev_sahibi": "Almere City",
           "deplasman": "VVV-Venlo",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "6-2",
           "secim": "2.5",
           "yuzde": 70.18,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401876069",
@@ -15028,10 +15124,10 @@
           "ev_sahibi": "Jong FC Utrecht",
           "deplasman": "RKC Waalwijk",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-2",
           "secim": "1.5",
           "yuzde": 84.69,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401876070",
@@ -15040,10 +15136,10 @@
           "ev_sahibi": "Roda JC Kerkrade",
           "deplasman": "FC Den Bosch",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "3-0",
           "secim": "2.5",
           "yuzde": 65.73,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401876071",
@@ -15052,10 +15148,10 @@
           "ev_sahibi": "TOP Oss",
           "deplasman": "FC Eindhoven",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-0",
           "secim": "2.5",
           "yuzde": 67.18,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "YANLIS"
         },
         {
           "id": "ned.2|401876072",
@@ -15064,10 +15160,10 @@
           "ev_sahibi": "Vitesse",
           "deplasman": "Helmond Sport",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "4-0",
           "secim": "2.5",
           "yuzde": 72.13,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "esp.2|401883094",
@@ -15076,10 +15172,10 @@
           "ev_sahibi": "Almería",
           "deplasman": "Albacete",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "3-3",
           "secim": "1.5",
           "yuzde": 77.17,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ger.1|401884704",
@@ -15088,10 +15184,10 @@
           "ev_sahibi": "Hamburg SV",
           "deplasman": "Schalke 04",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-3",
           "secim": "1.5",
           "yuzde": 84.65,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "sco.2|401878511",
@@ -15100,7 +15196,7 @@
           "ev_sahibi": "Arbroath",
           "deplasman": "Partick Thistle",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-4",
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
@@ -15112,10 +15208,10 @@
           "ev_sahibi": "Racing Genk",
           "deplasman": "OH Leuven",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-2",
           "secim": "1.5",
           "yuzde": 78.39,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "fra.1|401876375",
@@ -15124,10 +15220,10 @@
           "ev_sahibi": "AJ Auxerre",
           "deplasman": "Toulouse",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-1",
           "secim": "1.5",
           "yuzde": 78.44,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ita.1|401874775",
@@ -15136,10 +15232,10 @@
           "ev_sahibi": "Udinese",
           "deplasman": "Frosinone",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-3",
           "secim": "1.5",
           "yuzde": 82.91,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "eng.2|401880099",
@@ -15148,10 +15244,10 @@
           "ev_sahibi": "Bolton Wanderers",
           "deplasman": "Wrexham",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-0",
           "secim": "1.5",
           "yuzde": 76.74,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "YANLIS"
         },
         {
           "id": "esp.1|401882773",
@@ -15160,10 +15256,10 @@
           "ev_sahibi": "Elche",
           "deplasman": "Sevilla",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-0",
           "secim": "1.5",
           "yuzde": 82.85,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "YANLIS"
         },
         {
           "id": "tur.1|401888221",
@@ -17372,24 +17468,120 @@
           "secim": "2.5",
           "yuzde": 65.4,
           "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ger.1|401884700",
+          "lig": "ger.1",
+          "tarih": "2026-12-18T19:30:00+00:00",
+          "ev_sahibi": "Bayern Munich",
+          "deplasman": "Werder Bremen",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "2.5",
+          "yuzde": 69.96,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ita.2|401899484",
+          "lig": "ita.2",
+          "tarih": "2026-12-18T19:30:00+00:00",
+          "ev_sahibi": "Hellas Verona",
+          "deplasman": "Cremonese",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 77.17,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "sco.2|401878503",
+          "lig": "sco.2",
+          "tarih": "2026-12-18T19:30:00+00:00",
+          "ev_sahibi": "Queen's Park",
+          "deplasman": "Raith Rovers",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": null,
+          "yuzde": null,
+          "sonuc": "PAS"
+        },
+        {
+          "id": "bel.1|401878914",
+          "lig": "bel.1",
+          "tarih": "2026-12-18T19:45:00+00:00",
+          "ev_sahibi": "Antwerp",
+          "deplasman": "OH Leuven",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 77.9,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "eng.3|401880057",
+          "lig": "eng.3",
+          "tarih": "2026-12-18T19:45:00+00:00",
+          "ev_sahibi": "Cambridge United",
+          "deplasman": "Stevenage",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 75.25,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "eng.5|401889146",
+          "lig": "eng.5",
+          "tarih": "2026-12-18T19:45:00+00:00",
+          "ev_sahibi": "AFC Fylde",
+          "deplasman": "Southend United",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 82.84,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ita.1|401874996",
+          "lig": "ita.1",
+          "tarih": "2026-12-18T19:45:00+00:00",
+          "ev_sahibi": "Lecce",
+          "deplasman": "Internazionale",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "2.5",
+          "yuzde": 67.05,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "eng.2|401880078",
+          "lig": "eng.2",
+          "tarih": "2026-12-18T20:00:00+00:00",
+          "ev_sahibi": "West Bromwich Albion",
+          "deplasman": "Sheffield United",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 76.48,
+          "sonuc": "BEKLIYOR"
         }
       ]
     },
     "RADAR X": {
-      "toplam": 625,
+      "toplam": 633,
       "dogru": 29,
       "yanlis": 22,
-      "bekleyen": 19,
-      "pas": 555,
+      "bekleyen": 20,
+      "pas": 562,
       "degerlendirilen": 51,
       "basari": 56.86,
       "yetersiz_veri": 180,
       "gunluk": {
-        "toplam": 27,
+        "toplam": 0,
         "dogru": 0,
         "yanlis": 0,
         "bekleyen": 0,
-        "pas": 27,
+        "pas": 0,
         "degerlendirilen": 0,
         "basari": null
       },
@@ -22389,7 +22581,7 @@
           "ev_sahibi": "Çorum FK",
           "deplasman": "Amed SFK",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-4",
           "secim": "NOTR",
           "sapma": 0.2593,
           "sonuc": "PAS"
@@ -22401,7 +22593,7 @@
           "ev_sahibi": "1. FC Magdeburg",
           "deplasman": "1. FC Nürnberg",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-1",
           "secim": "NOTR",
           "sapma": 0.3927,
           "sonuc": "PAS"
@@ -22413,7 +22605,7 @@
           "ev_sahibi": "Arminia Bielefeld",
           "deplasman": "Kaiserslautern",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-2",
           "secim": "NOTR",
           "sapma": -0.3829,
           "sonuc": "PAS"
@@ -22425,7 +22617,7 @@
           "ev_sahibi": "Austria Lustenau",
           "deplasman": "TSV Hartberg",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-5",
           "secim": "NOTR",
           "sapma": -0.0768,
           "sonuc": "PAS"
@@ -22437,7 +22629,7 @@
           "ev_sahibi": "Nantes",
           "deplasman": "Annecy",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-2",
           "secim": "NOTR",
           "sapma": -0.3152,
           "sonuc": "PAS"
@@ -22449,7 +22641,7 @@
           "ev_sahibi": "AS Nancy Lorraine",
           "deplasman": "Clermont Foot",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-1",
           "secim": "NOTR",
           "sapma": -0.1993,
           "sonuc": "PAS"
@@ -22461,7 +22653,7 @@
           "ev_sahibi": "Stade Laval",
           "deplasman": "Dunkerque",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-4",
           "secim": "NOTR",
           "sapma": -0.0254,
           "sonuc": "PAS"
@@ -22473,7 +22665,7 @@
           "ev_sahibi": "Guingamp",
           "deplasman": "Dijon FCO",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-1",
           "secim": "NOTR",
           "sapma": 0.2645,
           "sonuc": "PAS"
@@ -22485,7 +22677,7 @@
           "ev_sahibi": "Boulogne",
           "deplasman": "Rodez Aveyron",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "3-2",
           "secim": "NOTR",
           "sapma": 0.2065,
           "sonuc": "PAS"
@@ -22497,7 +22689,7 @@
           "ev_sahibi": "Jong AZ",
           "deplasman": "NAC Breda",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-2",
           "secim": "NOTR",
           "sapma": -0.0281,
           "sonuc": "PAS"
@@ -22509,7 +22701,7 @@
           "ev_sahibi": "Jong Ajax",
           "deplasman": "MVV Maastricht",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "4-1",
           "secim": "NOTR",
           "sapma": -0.0801,
           "sonuc": "PAS"
@@ -22521,7 +22713,7 @@
           "ev_sahibi": "Heracles Almelo",
           "deplasman": "FC Volendam",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "4-0",
           "secim": "NOTR",
           "sapma": -0.1321,
           "sonuc": "PAS"
@@ -22533,7 +22725,7 @@
           "ev_sahibi": "De Graafschap",
           "deplasman": "FC Dordrecht",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-0",
           "secim": "NOTR",
           "sapma": -0.3921,
           "sonuc": "PAS"
@@ -22545,7 +22737,7 @@
           "ev_sahibi": "FC Emmen",
           "deplasman": "Jong PSV",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "4-1",
           "secim": "NOTR",
           "sapma": -0.3401,
           "sonuc": "PAS"
@@ -22557,7 +22749,7 @@
           "ev_sahibi": "Almere City",
           "deplasman": "VVV-Venlo",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "6-2",
           "secim": "NOTR",
           "sapma": 0.1799,
           "sonuc": "PAS"
@@ -22569,7 +22761,7 @@
           "ev_sahibi": "Jong FC Utrecht",
           "deplasman": "RKC Waalwijk",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-2",
           "secim": "NOTR",
           "sapma": -0.0801,
           "sonuc": "PAS"
@@ -22581,7 +22773,7 @@
           "ev_sahibi": "Roda JC Kerkrade",
           "deplasman": "FC Den Bosch",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "3-0",
           "secim": "NOTR",
           "sapma": -0.1321,
           "sonuc": "PAS"
@@ -22593,7 +22785,7 @@
           "ev_sahibi": "TOP Oss",
           "deplasman": "FC Eindhoven",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-0",
           "secim": "NOTR",
           "sapma": -0.1841,
           "sonuc": "PAS"
@@ -22605,7 +22797,7 @@
           "ev_sahibi": "Vitesse",
           "deplasman": "Helmond Sport",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "4-0",
           "secim": "NOTR",
           "sapma": 0.2319,
           "sonuc": "PAS"
@@ -22617,7 +22809,7 @@
           "ev_sahibi": "Almería",
           "deplasman": "Albacete",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "3-3",
           "secim": "NOTR",
           "sapma": 0.0715,
           "sonuc": "PAS"
@@ -22629,7 +22821,7 @@
           "ev_sahibi": "Hamburg SV",
           "deplasman": "Schalke 04",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-3",
           "secim": "NOTR",
           "sapma": -0.1196,
           "sonuc": "PAS"
@@ -22641,7 +22833,7 @@
           "ev_sahibi": "Arbroath",
           "deplasman": "Partick Thistle",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-4",
           "secim": "NOTR",
           "sapma": 0.1669,
           "sonuc": "PAS"
@@ -22653,7 +22845,7 @@
           "ev_sahibi": "Racing Genk",
           "deplasman": "OH Leuven",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-2",
           "secim": "NOTR",
           "sapma": -0.3282,
           "sonuc": "PAS"
@@ -22665,7 +22857,7 @@
           "ev_sahibi": "AJ Auxerre",
           "deplasman": "Toulouse",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-1",
           "secim": "NOTR",
           "sapma": -0.3626,
           "sonuc": "PAS"
@@ -22677,7 +22869,7 @@
           "ev_sahibi": "Udinese",
           "deplasman": "Frosinone",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-3",
           "secim": "NOTR",
           "sapma": 0.157,
           "sonuc": "PAS"
@@ -22689,7 +22881,7 @@
           "ev_sahibi": "Bolton Wanderers",
           "deplasman": "Wrexham",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-0",
           "secim": "NOTR",
           "sapma": -0.0144,
           "sonuc": "PAS"
@@ -22701,7 +22893,7 @@
           "ev_sahibi": "Elche",
           "deplasman": "Sevilla",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-0",
           "secim": "NOTR",
           "sapma": 0.2486,
           "sonuc": "PAS"
@@ -24913,108 +25105,204 @@
           "secim": "NOTR",
           "sapma": -0.2222,
           "sonuc": "PAS"
+        },
+        {
+          "id": "ger.1|401884700",
+          "lig": "ger.1",
+          "tarih": "2026-12-18T19:30:00+00:00",
+          "ev_sahibi": "Bayern Munich",
+          "deplasman": "Werder Bremen",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "NOTR",
+          "sapma": 0.0853,
+          "sonuc": "PAS"
+        },
+        {
+          "id": "ita.2|401899484",
+          "lig": "ita.2",
+          "tarih": "2026-12-18T19:30:00+00:00",
+          "ev_sahibi": "Hellas Verona",
+          "deplasman": "Cremonese",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "NOTR",
+          "sapma": -0.0143,
+          "sonuc": "PAS"
+        },
+        {
+          "id": "sco.2|401878503",
+          "lig": "sco.2",
+          "tarih": "2026-12-18T19:30:00+00:00",
+          "ev_sahibi": "Queen's Park",
+          "deplasman": "Raith Rovers",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "NOTR",
+          "sapma": 0.3965,
+          "sonuc": "PAS"
+        },
+        {
+          "id": "bel.1|401878914",
+          "lig": "bel.1",
+          "tarih": "2026-12-18T19:45:00+00:00",
+          "ev_sahibi": "Antwerp",
+          "deplasman": "OH Leuven",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "NOTR",
+          "sapma": -0.2666,
+          "sonuc": "PAS"
+        },
+        {
+          "id": "eng.3|401880057",
+          "lig": "eng.3",
+          "tarih": "2026-12-18T19:45:00+00:00",
+          "ev_sahibi": "Cambridge United",
+          "deplasman": "Stevenage",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "NOTR",
+          "sapma": -0.1747,
+          "sonuc": "PAS"
+        },
+        {
+          "id": "eng.5|401889146",
+          "lig": "eng.5",
+          "tarih": "2026-12-18T19:45:00+00:00",
+          "ev_sahibi": "AFC Fylde",
+          "deplasman": "Southend United",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "NOTR",
+          "sapma": 0.0164,
+          "sonuc": "PAS"
+        },
+        {
+          "id": "ita.1|401874996",
+          "lig": "ita.1",
+          "tarih": "2026-12-18T19:45:00+00:00",
+          "ev_sahibi": "Lecce",
+          "deplasman": "Internazionale",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "POZITIF",
+          "sapma": 0.5843,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "eng.2|401880078",
+          "lig": "eng.2",
+          "tarih": "2026-12-18T20:00:00+00:00",
+          "ev_sahibi": "West Bromwich Albion",
+          "deplasman": "Sheffield United",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "NOTR",
+          "sapma": -0.0152,
+          "sonuc": "PAS"
         }
       ]
     },
     "MATRIX X": {
-      "toplam": 805,
-      "dogru": 343,
-      "yanlis": 102,
-      "bekleyen": 240,
-      "pas": 120,
-      "degerlendirilen": 445,
-      "basari": 77.08,
+      "toplam": 813,
+      "dogru": 365,
+      "yanlis": 107,
+      "bekleyen": 220,
+      "pas": 121,
+      "degerlendirilen": 472,
+      "basari": 77.33,
       "yetersiz_veri": 0,
       "gunluk": {
-        "toplam": 32,
-        "dogru": 1,
+        "toplam": 0,
+        "dogru": 0,
         "yanlis": 0,
-        "bekleyen": 29,
-        "pas": 2,
-        "degerlendirilen": 1,
-        "basari": 100.0
+        "bekleyen": 0,
+        "pas": 0,
+        "degerlendirilen": 0,
+        "basari": null
       },
       "haftalik": {
         "toplam": 281,
-        "dogru": 154,
-        "yanlis": 42,
-        "bekleyen": 40,
+        "dogru": 176,
+        "yanlis": 47,
+        "bekleyen": 13,
         "pas": 45,
-        "degerlendirilen": 196,
-        "basari": 78.57
+        "degerlendirilen": 223,
+        "basari": 78.92
       },
       "aylik": {
         "toplam": 574,
-        "dogru": 343,
-        "yanlis": 102,
-        "bekleyen": 41,
+        "dogru": 365,
+        "yanlis": 107,
+        "bekleyen": 14,
         "pas": 88,
-        "degerlendirilen": 445,
-        "basari": 77.08
+        "degerlendirilen": 472,
+        "basari": 77.33
       },
       "cizgiler": {
         "1.5": {
-          "toplam": 805,
-          "dogru": 356,
-          "yanlis": 89,
-          "bekleyen": 240,
-          "pas": 120,
-          "degerlendirilen": 445,
-          "basari": 80.0,
-          "brier": 0.164028
+          "toplam": 813,
+          "dogru": 380,
+          "yanlis": 92,
+          "bekleyen": 220,
+          "pas": 121,
+          "degerlendirilen": 472,
+          "basari": 80.51,
+          "brier": 0.160373
         },
         "2.5": {
-          "toplam": 805,
-          "dogru": 57,
-          "yanlis": 27,
-          "bekleyen": 60,
-          "pas": 661,
-          "degerlendirilen": 84,
-          "basari": 67.86,
-          "brier": 0.241653
+          "toplam": 813,
+          "dogru": 67,
+          "yanlis": 29,
+          "bekleyen": 49,
+          "pas": 668,
+          "degerlendirilen": 96,
+          "basari": 69.79,
+          "brier": 0.240446
         },
         "3.5": {
-          "toplam": 805,
+          "toplam": 813,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 805,
+          "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.226951
+          "brier": 0.229121
         },
         "4.5": {
-          "toplam": 805,
+          "toplam": 813,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 805,
+          "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.143024
+          "brier": 0.147458
         },
         "5.5": {
-          "toplam": 805,
+          "toplam": 813,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 805,
+          "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.074306
+          "brier": 0.075497
         },
         "6.5": {
-          "toplam": 805,
+          "toplam": 813,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 805,
+          "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.038462
+          "brier": 0.038118
         }
       },
-      "brier": 0.148071,
+      "brier": 0.148502,
       "kayitlar": [
         {
           "id": "eng.3|401880728",
@@ -31539,10 +31827,10 @@
           "ev_sahibi": "Çorum FK",
           "deplasman": "Amed SFK",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-4",
           "secim": "1.5",
           "yuzde": 81.8,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ger.2|401885024",
@@ -31551,10 +31839,10 @@
           "ev_sahibi": "1. FC Magdeburg",
           "deplasman": "1. FC Nürnberg",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-1",
           "secim": "1.5",
           "yuzde": 79.1,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ger.2|401885025",
@@ -31563,10 +31851,10 @@
           "ev_sahibi": "Arminia Bielefeld",
           "deplasman": "Kaiserslautern",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-2",
           "secim": "1.5",
           "yuzde": 77.09,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "aut.1|401881726",
@@ -31575,10 +31863,10 @@
           "ev_sahibi": "Austria Lustenau",
           "deplasman": "TSV Hartberg",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-5",
           "secim": "2.5",
           "yuzde": 67.67,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "fra.2|401876668",
@@ -31587,10 +31875,10 @@
           "ev_sahibi": "Nantes",
           "deplasman": "Annecy",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-2",
           "secim": "1.5",
           "yuzde": 75.48,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "fra.2|401876669",
@@ -31599,10 +31887,10 @@
           "ev_sahibi": "AS Nancy Lorraine",
           "deplasman": "Clermont Foot",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-1",
           "secim": "1.5",
           "yuzde": 75.81,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "fra.2|401876671",
@@ -31611,10 +31899,10 @@
           "ev_sahibi": "Stade Laval",
           "deplasman": "Dunkerque",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-4",
           "secim": "1.5",
           "yuzde": 76.5,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "fra.2|401876672",
@@ -31623,10 +31911,10 @@
           "ev_sahibi": "Guingamp",
           "deplasman": "Dijon FCO",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-1",
           "secim": "1.5",
           "yuzde": 77.89,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "YANLIS"
         },
         {
           "id": "fra.2|401876673",
@@ -31635,10 +31923,10 @@
           "ev_sahibi": "Boulogne",
           "deplasman": "Rodez Aveyron",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "3-2",
           "secim": "1.5",
           "yuzde": 77.2,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401875482",
@@ -31647,10 +31935,10 @@
           "ev_sahibi": "Jong AZ",
           "deplasman": "NAC Breda",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-2",
           "secim": "2.5",
           "yuzde": 68.82,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401875483",
@@ -31659,10 +31947,10 @@
           "ev_sahibi": "Jong Ajax",
           "deplasman": "MVV Maastricht",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "4-1",
           "secim": "2.5",
           "yuzde": 68.14,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401875484",
@@ -31671,10 +31959,10 @@
           "ev_sahibi": "Heracles Almelo",
           "deplasman": "FC Volendam",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "4-0",
           "secim": "2.5",
           "yuzde": 69.41,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401875485",
@@ -31683,10 +31971,10 @@
           "ev_sahibi": "De Graafschap",
           "deplasman": "FC Dordrecht",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-0",
           "secim": "2.5",
           "yuzde": 67.75,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "YANLIS"
         },
         {
           "id": "ned.2|401875486",
@@ -31695,10 +31983,10 @@
           "ev_sahibi": "FC Emmen",
           "deplasman": "Jong PSV",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "4-1",
           "secim": "2.5",
           "yuzde": 68.42,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401875487",
@@ -31707,10 +31995,10 @@
           "ev_sahibi": "Almere City",
           "deplasman": "VVV-Venlo",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "6-2",
           "secim": "2.5",
           "yuzde": 68.96,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401876069",
@@ -31719,10 +32007,10 @@
           "ev_sahibi": "Jong FC Utrecht",
           "deplasman": "RKC Waalwijk",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-2",
           "secim": "2.5",
           "yuzde": 67.24,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401876070",
@@ -31731,10 +32019,10 @@
           "ev_sahibi": "Roda JC Kerkrade",
           "deplasman": "FC Den Bosch",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "3-0",
           "secim": "2.5",
           "yuzde": 67.48,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401876071",
@@ -31743,10 +32031,10 @@
           "ev_sahibi": "TOP Oss",
           "deplasman": "FC Eindhoven",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-0",
           "secim": "2.5",
           "yuzde": 67.96,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "YANLIS"
         },
         {
           "id": "ned.2|401876072",
@@ -31755,10 +32043,10 @@
           "ev_sahibi": "Vitesse",
           "deplasman": "Helmond Sport",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "4-0",
           "secim": "2.5",
           "yuzde": 69.64,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "esp.2|401883094",
@@ -31767,10 +32055,10 @@
           "ev_sahibi": "Almería",
           "deplasman": "Albacete",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "3-3",
           "secim": "1.5",
           "yuzde": 77.34,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ger.1|401884704",
@@ -31779,10 +32067,10 @@
           "ev_sahibi": "Hamburg SV",
           "deplasman": "Schalke 04",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-3",
           "secim": "2.5",
           "yuzde": 66.21,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "sco.2|401878511",
@@ -31791,7 +32079,7 @@
           "ev_sahibi": "Arbroath",
           "deplasman": "Partick Thistle",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-4",
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
@@ -31803,10 +32091,10 @@
           "ev_sahibi": "Racing Genk",
           "deplasman": "OH Leuven",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-2",
           "secim": "1.5",
           "yuzde": 78.59,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "fra.1|401876375",
@@ -31815,10 +32103,10 @@
           "ev_sahibi": "AJ Auxerre",
           "deplasman": "Toulouse",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-1",
           "secim": "1.5",
           "yuzde": 80.36,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ita.1|401874775",
@@ -31827,10 +32115,10 @@
           "ev_sahibi": "Udinese",
           "deplasman": "Frosinone",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-3",
           "secim": "1.5",
           "yuzde": 83.05,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "eng.2|401880099",
@@ -31839,10 +32127,10 @@
           "ev_sahibi": "Bolton Wanderers",
           "deplasman": "Wrexham",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-0",
           "secim": "1.5",
           "yuzde": 76.23,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "YANLIS"
         },
         {
           "id": "esp.1|401882773",
@@ -31851,10 +32139,10 @@
           "ev_sahibi": "Elche",
           "deplasman": "Sevilla",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-0",
           "secim": "1.5",
           "yuzde": 78.91,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "YANLIS"
         },
         {
           "id": "por.1|401885375",
@@ -31863,7 +32151,7 @@
           "ev_sahibi": "Académico de Viseu",
           "deplasman": "Arouca",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-1",
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
@@ -31875,10 +32163,10 @@
           "ev_sahibi": "Mushuc Runa",
           "deplasman": "Deportivo Cuenca",
           "kilit_zamani": "2026-12-09T01:00:53.292198+00:00",
-          "skor": null,
+          "skor": "1-1",
           "secim": "1.5",
           "yuzde": 75.77,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "bol.1|401938064",
@@ -34675,108 +34963,204 @@
           "secim": "2.5",
           "yuzde": 67.15,
           "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ger.1|401884700",
+          "lig": "ger.1",
+          "tarih": "2026-12-18T19:30:00+00:00",
+          "ev_sahibi": "Bayern Munich",
+          "deplasman": "Werder Bremen",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "2.5",
+          "yuzde": 67.9,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ita.2|401899484",
+          "lig": "ita.2",
+          "tarih": "2026-12-18T19:30:00+00:00",
+          "ev_sahibi": "Hellas Verona",
+          "deplasman": "Cremonese",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 78.36,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "sco.2|401878503",
+          "lig": "sco.2",
+          "tarih": "2026-12-18T19:30:00+00:00",
+          "ev_sahibi": "Queen's Park",
+          "deplasman": "Raith Rovers",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": null,
+          "yuzde": null,
+          "sonuc": "PAS"
+        },
+        {
+          "id": "bel.1|401878914",
+          "lig": "bel.1",
+          "tarih": "2026-12-18T19:45:00+00:00",
+          "ev_sahibi": "Antwerp",
+          "deplasman": "OH Leuven",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 78.46,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "eng.3|401880057",
+          "lig": "eng.3",
+          "tarih": "2026-12-18T19:45:00+00:00",
+          "ev_sahibi": "Cambridge United",
+          "deplasman": "Stevenage",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 77.14,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "eng.5|401889146",
+          "lig": "eng.5",
+          "tarih": "2026-12-18T19:45:00+00:00",
+          "ev_sahibi": "AFC Fylde",
+          "deplasman": "Southend United",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 83.46,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ita.1|401874996",
+          "lig": "ita.1",
+          "tarih": "2026-12-18T19:45:00+00:00",
+          "ev_sahibi": "Lecce",
+          "deplasman": "Internazionale",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 84.13,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "eng.2|401880078",
+          "lig": "eng.2",
+          "tarih": "2026-12-18T20:00:00+00:00",
+          "ev_sahibi": "West Bromwich Albion",
+          "deplasman": "Sheffield United",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 76.47,
+          "sonuc": "BEKLIYOR"
         }
       ]
     },
     "TEMPO X": {
-      "toplam": 805,
-      "dogru": 312,
-      "yanlis": 97,
-      "bekleyen": 230,
-      "pas": 166,
-      "degerlendirilen": 409,
-      "basari": 76.28,
+      "toplam": 813,
+      "dogru": 333,
+      "yanlis": 102,
+      "bekleyen": 211,
+      "pas": 167,
+      "degerlendirilen": 435,
+      "basari": 76.55,
       "yetersiz_veri": 0,
       "gunluk": {
-        "toplam": 32,
-        "dogru": 1,
+        "toplam": 0,
+        "dogru": 0,
         "yanlis": 0,
-        "bekleyen": 28,
-        "pas": 3,
-        "degerlendirilen": 1,
-        "basari": 100.0
+        "bekleyen": 0,
+        "pas": 0,
+        "degerlendirilen": 0,
+        "basari": null
       },
       "haftalik": {
         "toplam": 281,
-        "dogru": 139,
-        "yanlis": 39,
-        "bekleyen": 39,
+        "dogru": 160,
+        "yanlis": 44,
+        "bekleyen": 13,
         "pas": 64,
-        "degerlendirilen": 178,
-        "basari": 78.09
+        "degerlendirilen": 204,
+        "basari": 78.43
       },
       "aylik": {
         "toplam": 574,
-        "dogru": 312,
-        "yanlis": 97,
-        "bekleyen": 40,
+        "dogru": 333,
+        "yanlis": 102,
+        "bekleyen": 14,
         "pas": 125,
-        "degerlendirilen": 409,
-        "basari": 76.28
+        "degerlendirilen": 435,
+        "basari": 76.55
       },
       "cizgiler": {
         "1.5": {
-          "toplam": 805,
-          "dogru": 323,
-          "yanlis": 86,
-          "bekleyen": 230,
-          "pas": 166,
-          "degerlendirilen": 409,
-          "basari": 78.97,
-          "brier": 0.16533
+          "toplam": 813,
+          "dogru": 346,
+          "yanlis": 89,
+          "bekleyen": 211,
+          "pas": 167,
+          "degerlendirilen": 435,
+          "basari": 79.54,
+          "brier": 0.16158
         },
         "2.5": {
-          "toplam": 805,
-          "dogru": 45,
-          "yanlis": 23,
-          "bekleyen": 44,
-          "pas": 693,
-          "degerlendirilen": 68,
-          "basari": 66.18,
-          "brier": 0.24205
+          "toplam": 813,
+          "dogru": 54,
+          "yanlis": 25,
+          "bekleyen": 33,
+          "pas": 701,
+          "degerlendirilen": 79,
+          "basari": 68.35,
+          "brier": 0.240753
         },
         "3.5": {
-          "toplam": 805,
+          "toplam": 813,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 805,
+          "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.226572
+          "brier": 0.228755
         },
         "4.5": {
-          "toplam": 805,
+          "toplam": 813,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 805,
+          "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.142841
+          "brier": 0.14744
         },
         "5.5": {
-          "toplam": 805,
+          "toplam": 813,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 805,
+          "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.074271
+          "brier": 0.075459
         },
         "6.5": {
-          "toplam": 805,
+          "toplam": 813,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 805,
+          "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.03816
+          "brier": 0.037843
         }
       },
-      "brier": 0.148204,
+      "brier": 0.148638,
       "kayitlar": [
         {
           "id": "eng.3|401880728",
@@ -41301,10 +41685,10 @@
           "ev_sahibi": "Çorum FK",
           "deplasman": "Amed SFK",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-4",
           "secim": "1.5",
           "yuzde": 81.23,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ger.2|401885024",
@@ -41313,10 +41697,10 @@
           "ev_sahibi": "1. FC Magdeburg",
           "deplasman": "1. FC Nürnberg",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-1",
           "secim": "1.5",
           "yuzde": 76.55,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ger.2|401885025",
@@ -41325,10 +41709,10 @@
           "ev_sahibi": "Arminia Bielefeld",
           "deplasman": "Kaiserslautern",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-2",
           "secim": "1.5",
           "yuzde": 76.55,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "aut.1|401881726",
@@ -41337,10 +41721,10 @@
           "ev_sahibi": "Austria Lustenau",
           "deplasman": "TSV Hartberg",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-5",
           "secim": "2.5",
           "yuzde": 66.74,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "fra.2|401876668",
@@ -41349,10 +41733,10 @@
           "ev_sahibi": "Nantes",
           "deplasman": "Annecy",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-2",
           "secim": "1.5",
           "yuzde": 76.93,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "fra.2|401876669",
@@ -41361,10 +41745,10 @@
           "ev_sahibi": "AS Nancy Lorraine",
           "deplasman": "Clermont Foot",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-1",
           "secim": "1.5",
           "yuzde": 76.93,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "fra.2|401876671",
@@ -41373,10 +41757,10 @@
           "ev_sahibi": "Stade Laval",
           "deplasman": "Dunkerque",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-4",
           "secim": "1.5",
           "yuzde": 76.93,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "fra.2|401876672",
@@ -41385,10 +41769,10 @@
           "ev_sahibi": "Guingamp",
           "deplasman": "Dijon FCO",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-1",
           "secim": "1.5",
           "yuzde": 76.93,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "YANLIS"
         },
         {
           "id": "fra.2|401876673",
@@ -41397,10 +41781,10 @@
           "ev_sahibi": "Boulogne",
           "deplasman": "Rodez Aveyron",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "3-2",
           "secim": "1.5",
           "yuzde": 76.93,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401875482",
@@ -41409,10 +41793,10 @@
           "ev_sahibi": "Jong AZ",
           "deplasman": "NAC Breda",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-2",
           "secim": "2.5",
           "yuzde": 68.34,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401875483",
@@ -41421,10 +41805,10 @@
           "ev_sahibi": "Jong Ajax",
           "deplasman": "MVV Maastricht",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "4-1",
           "secim": "2.5",
           "yuzde": 68.34,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401875484",
@@ -41433,10 +41817,10 @@
           "ev_sahibi": "Heracles Almelo",
           "deplasman": "FC Volendam",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "4-0",
           "secim": "2.5",
           "yuzde": 68.34,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401875485",
@@ -41445,10 +41829,10 @@
           "ev_sahibi": "De Graafschap",
           "deplasman": "FC Dordrecht",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-0",
           "secim": "2.5",
           "yuzde": 68.34,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "YANLIS"
         },
         {
           "id": "ned.2|401875486",
@@ -41457,10 +41841,10 @@
           "ev_sahibi": "FC Emmen",
           "deplasman": "Jong PSV",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "4-1",
           "secim": "2.5",
           "yuzde": 68.34,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401875487",
@@ -41469,10 +41853,10 @@
           "ev_sahibi": "Almere City",
           "deplasman": "VVV-Venlo",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "6-2",
           "secim": "2.5",
           "yuzde": 68.34,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401876069",
@@ -41481,10 +41865,10 @@
           "ev_sahibi": "Jong FC Utrecht",
           "deplasman": "RKC Waalwijk",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-2",
           "secim": "2.5",
           "yuzde": 68.34,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401876070",
@@ -41493,10 +41877,10 @@
           "ev_sahibi": "Roda JC Kerkrade",
           "deplasman": "FC Den Bosch",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "3-0",
           "secim": "2.5",
           "yuzde": 68.34,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401876071",
@@ -41505,10 +41889,10 @@
           "ev_sahibi": "TOP Oss",
           "deplasman": "FC Eindhoven",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-0",
           "secim": "2.5",
           "yuzde": 68.34,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "YANLIS"
         },
         {
           "id": "ned.2|401876072",
@@ -41517,10 +41901,10 @@
           "ev_sahibi": "Vitesse",
           "deplasman": "Helmond Sport",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "4-0",
           "secim": "2.5",
           "yuzde": 68.34,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "esp.2|401883094",
@@ -41529,10 +41913,10 @@
           "ev_sahibi": "Almería",
           "deplasman": "Albacete",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "3-3",
           "secim": "1.5",
           "yuzde": 76.69,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ger.1|401884704",
@@ -41541,10 +41925,10 @@
           "ev_sahibi": "Hamburg SV",
           "deplasman": "Schalke 04",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-3",
           "secim": "1.5",
           "yuzde": 83.56,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "sco.2|401878511",
@@ -41553,7 +41937,7 @@
           "ev_sahibi": "Arbroath",
           "deplasman": "Partick Thistle",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-4",
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
@@ -41565,10 +41949,10 @@
           "ev_sahibi": "Racing Genk",
           "deplasman": "OH Leuven",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-2",
           "secim": "1.5",
           "yuzde": 80.85,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "fra.1|401876375",
@@ -41577,10 +41961,10 @@
           "ev_sahibi": "AJ Auxerre",
           "deplasman": "Toulouse",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-1",
           "secim": "1.5",
           "yuzde": 80.53,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ita.1|401874775",
@@ -41589,10 +41973,10 @@
           "ev_sahibi": "Udinese",
           "deplasman": "Frosinone",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-3",
           "secim": "1.5",
           "yuzde": 81.86,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "eng.2|401880099",
@@ -41601,10 +41985,10 @@
           "ev_sahibi": "Bolton Wanderers",
           "deplasman": "Wrexham",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-0",
           "secim": "1.5",
           "yuzde": 77.29,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "YANLIS"
         },
         {
           "id": "esp.1|401882773",
@@ -41613,10 +41997,10 @@
           "ev_sahibi": "Elche",
           "deplasman": "Sevilla",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-0",
           "secim": "1.5",
           "yuzde": 76.81,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "YANLIS"
         },
         {
           "id": "por.1|401885375",
@@ -41625,7 +42009,7 @@
           "ev_sahibi": "Académico de Viseu",
           "deplasman": "Arouca",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-1",
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
@@ -41637,7 +42021,7 @@
           "ev_sahibi": "Mushuc Runa",
           "deplasman": "Deportivo Cuenca",
           "kilit_zamani": "2026-12-09T01:00:53.292198+00:00",
-          "skor": null,
+          "skor": "1-1",
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
@@ -44437,108 +44821,204 @@
           "secim": "2.5",
           "yuzde": 67.77,
           "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ger.1|401884700",
+          "lig": "ger.1",
+          "tarih": "2026-12-18T19:30:00+00:00",
+          "ev_sahibi": "Bayern Munich",
+          "deplasman": "Werder Bremen",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 83.83,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ita.2|401899484",
+          "lig": "ita.2",
+          "tarih": "2026-12-18T19:30:00+00:00",
+          "ev_sahibi": "Hellas Verona",
+          "deplasman": "Cremonese",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 75.49,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "sco.2|401878503",
+          "lig": "sco.2",
+          "tarih": "2026-12-18T19:30:00+00:00",
+          "ev_sahibi": "Queen's Park",
+          "deplasman": "Raith Rovers",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": null,
+          "yuzde": null,
+          "sonuc": "PAS"
+        },
+        {
+          "id": "bel.1|401878914",
+          "lig": "bel.1",
+          "tarih": "2026-12-18T19:45:00+00:00",
+          "ev_sahibi": "Antwerp",
+          "deplasman": "OH Leuven",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 80.73,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "eng.3|401880057",
+          "lig": "eng.3",
+          "tarih": "2026-12-18T19:45:00+00:00",
+          "ev_sahibi": "Cambridge United",
+          "deplasman": "Stevenage",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 76.45,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "eng.5|401889146",
+          "lig": "eng.5",
+          "tarih": "2026-12-18T19:45:00+00:00",
+          "ev_sahibi": "AFC Fylde",
+          "deplasman": "Southend United",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 82.53,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ita.1|401874996",
+          "lig": "ita.1",
+          "tarih": "2026-12-18T19:45:00+00:00",
+          "ev_sahibi": "Lecce",
+          "deplasman": "Internazionale",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 82.33,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "eng.2|401880078",
+          "lig": "eng.2",
+          "tarih": "2026-12-18T20:00:00+00:00",
+          "ev_sahibi": "West Bromwich Albion",
+          "deplasman": "Sheffield United",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 77.31,
+          "sonuc": "BEKLIYOR"
         }
       ]
     },
     "MERSIN": {
-      "toplam": 805,
-      "dogru": 341,
-      "yanlis": 102,
-      "bekleyen": 239,
-      "pas": 123,
-      "degerlendirilen": 443,
-      "basari": 76.98,
+      "toplam": 813,
+      "dogru": 363,
+      "yanlis": 107,
+      "bekleyen": 219,
+      "pas": 124,
+      "degerlendirilen": 470,
+      "basari": 77.23,
       "yetersiz_veri": 0,
       "gunluk": {
-        "toplam": 32,
-        "dogru": 1,
+        "toplam": 0,
+        "dogru": 0,
         "yanlis": 0,
-        "bekleyen": 29,
-        "pas": 2,
-        "degerlendirilen": 1,
-        "basari": 100.0
+        "bekleyen": 0,
+        "pas": 0,
+        "degerlendirilen": 0,
+        "basari": null
       },
       "haftalik": {
         "toplam": 281,
-        "dogru": 153,
-        "yanlis": 42,
-        "bekleyen": 40,
+        "dogru": 175,
+        "yanlis": 47,
+        "bekleyen": 13,
         "pas": 46,
-        "degerlendirilen": 195,
-        "basari": 78.46
+        "degerlendirilen": 222,
+        "basari": 78.83
       },
       "aylik": {
         "toplam": 574,
-        "dogru": 341,
-        "yanlis": 102,
-        "bekleyen": 41,
+        "dogru": 363,
+        "yanlis": 107,
+        "bekleyen": 14,
         "pas": 90,
-        "degerlendirilen": 443,
-        "basari": 76.98
+        "degerlendirilen": 470,
+        "basari": 77.23
       },
       "cizgiler": {
         "1.5": {
-          "toplam": 805,
-          "dogru": 354,
-          "yanlis": 89,
-          "bekleyen": 239,
-          "pas": 123,
-          "degerlendirilen": 443,
-          "basari": 79.91,
-          "brier": 0.164037
+          "toplam": 813,
+          "dogru": 378,
+          "yanlis": 92,
+          "bekleyen": 219,
+          "pas": 124,
+          "degerlendirilen": 470,
+          "basari": 80.43,
+          "brier": 0.160379
         },
         "2.5": {
-          "toplam": 805,
-          "dogru": 56,
-          "yanlis": 27,
-          "bekleyen": 60,
-          "pas": 662,
-          "degerlendirilen": 83,
-          "basari": 67.47,
-          "brier": 0.241654
+          "toplam": 813,
+          "dogru": 66,
+          "yanlis": 29,
+          "bekleyen": 49,
+          "pas": 669,
+          "degerlendirilen": 95,
+          "basari": 69.47,
+          "brier": 0.240447
         },
         "3.5": {
-          "toplam": 805,
+          "toplam": 813,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 805,
+          "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.226965
+          "brier": 0.229131
         },
         "4.5": {
-          "toplam": 805,
+          "toplam": 813,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 805,
+          "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.143026
+          "brier": 0.147461
         },
         "5.5": {
-          "toplam": 805,
+          "toplam": 813,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 805,
+          "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.074332
+          "brier": 0.075515
         },
         "6.5": {
-          "toplam": 805,
+          "toplam": 813,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 805,
+          "pas": 813,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.038352
+          "brier": 0.038017
         }
       },
-      "brier": 0.148061,
+      "brier": 0.148492,
       "kayitlar": [
         {
           "id": "eng.3|401880728",
@@ -51063,10 +51543,10 @@
           "ev_sahibi": "Çorum FK",
           "deplasman": "Amed SFK",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-4",
           "secim": "1.5",
           "yuzde": 81.74,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ger.2|401885024",
@@ -51075,10 +51555,10 @@
           "ev_sahibi": "1. FC Magdeburg",
           "deplasman": "1. FC Nürnberg",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-1",
           "secim": "1.5",
           "yuzde": 79.03,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ger.2|401885025",
@@ -51087,10 +51567,10 @@
           "ev_sahibi": "Arminia Bielefeld",
           "deplasman": "Kaiserslautern",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-2",
           "secim": "1.5",
           "yuzde": 77.04,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "aut.1|401881726",
@@ -51099,10 +51579,10 @@
           "ev_sahibi": "Austria Lustenau",
           "deplasman": "TSV Hartberg",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-5",
           "secim": "2.5",
           "yuzde": 67.64,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "fra.2|401876668",
@@ -51111,10 +51591,10 @@
           "ev_sahibi": "Nantes",
           "deplasman": "Annecy",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-2",
           "secim": "1.5",
           "yuzde": 75.46,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "fra.2|401876669",
@@ -51123,10 +51603,10 @@
           "ev_sahibi": "AS Nancy Lorraine",
           "deplasman": "Clermont Foot",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-1",
           "secim": "1.5",
           "yuzde": 75.8,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "fra.2|401876671",
@@ -51135,10 +51615,10 @@
           "ev_sahibi": "Stade Laval",
           "deplasman": "Dunkerque",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-4",
           "secim": "1.5",
           "yuzde": 76.48,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "fra.2|401876672",
@@ -51147,10 +51627,10 @@
           "ev_sahibi": "Guingamp",
           "deplasman": "Dijon FCO",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-1",
           "secim": "1.5",
           "yuzde": 77.77,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "YANLIS"
         },
         {
           "id": "fra.2|401876673",
@@ -51159,10 +51639,10 @@
           "ev_sahibi": "Boulogne",
           "deplasman": "Rodez Aveyron",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "3-2",
           "secim": "1.5",
           "yuzde": 77.15,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401875482",
@@ -51171,10 +51651,10 @@
           "ev_sahibi": "Jong AZ",
           "deplasman": "NAC Breda",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-2",
           "secim": "2.5",
           "yuzde": 68.81,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401875483",
@@ -51183,10 +51663,10 @@
           "ev_sahibi": "Jong Ajax",
           "deplasman": "MVV Maastricht",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "4-1",
           "secim": "2.5",
           "yuzde": 68.14,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401875484",
@@ -51195,10 +51675,10 @@
           "ev_sahibi": "Heracles Almelo",
           "deplasman": "FC Volendam",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "4-0",
           "secim": "2.5",
           "yuzde": 69.39,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401875485",
@@ -51207,10 +51687,10 @@
           "ev_sahibi": "De Graafschap",
           "deplasman": "FC Dordrecht",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-0",
           "secim": "2.5",
           "yuzde": 67.74,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "YANLIS"
         },
         {
           "id": "ned.2|401875486",
@@ -51219,10 +51699,10 @@
           "ev_sahibi": "FC Emmen",
           "deplasman": "Jong PSV",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "4-1",
           "secim": "2.5",
           "yuzde": 68.42,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401875487",
@@ -51231,10 +51711,10 @@
           "ev_sahibi": "Almere City",
           "deplasman": "VVV-Venlo",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "6-2",
           "secim": "2.5",
           "yuzde": 68.95,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401876069",
@@ -51243,10 +51723,10 @@
           "ev_sahibi": "Jong FC Utrecht",
           "deplasman": "RKC Waalwijk",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-2",
           "secim": "2.5",
           "yuzde": 67.22,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401876070",
@@ -51255,10 +51735,10 @@
           "ev_sahibi": "Roda JC Kerkrade",
           "deplasman": "FC Den Bosch",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "3-0",
           "secim": "2.5",
           "yuzde": 67.47,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ned.2|401876071",
@@ -51267,10 +51747,10 @@
           "ev_sahibi": "TOP Oss",
           "deplasman": "FC Eindhoven",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-0",
           "secim": "2.5",
           "yuzde": 67.96,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "YANLIS"
         },
         {
           "id": "ned.2|401876072",
@@ -51279,10 +51759,10 @@
           "ev_sahibi": "Vitesse",
           "deplasman": "Helmond Sport",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "4-0",
           "secim": "2.5",
           "yuzde": 69.61,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "esp.2|401883094",
@@ -51291,10 +51771,10 @@
           "ev_sahibi": "Almería",
           "deplasman": "Albacete",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "3-3",
           "secim": "1.5",
           "yuzde": 77.34,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ger.1|401884704",
@@ -51303,10 +51783,10 @@
           "ev_sahibi": "Hamburg SV",
           "deplasman": "Schalke 04",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-3",
           "secim": "2.5",
           "yuzde": 66.18,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "sco.2|401878511",
@@ -51315,7 +51795,7 @@
           "ev_sahibi": "Arbroath",
           "deplasman": "Partick Thistle",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-4",
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
@@ -51327,10 +51807,10 @@
           "ev_sahibi": "Racing Genk",
           "deplasman": "OH Leuven",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-2",
           "secim": "1.5",
           "yuzde": 78.53,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "fra.1|401876375",
@@ -51339,10 +51819,10 @@
           "ev_sahibi": "AJ Auxerre",
           "deplasman": "Toulouse",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-1",
           "secim": "1.5",
           "yuzde": 80.32,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "ita.1|401874775",
@@ -51351,10 +51831,10 @@
           "ev_sahibi": "Udinese",
           "deplasman": "Frosinone",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "2-3",
           "secim": "1.5",
           "yuzde": 83.02,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "eng.2|401880099",
@@ -51363,10 +51843,10 @@
           "ev_sahibi": "Bolton Wanderers",
           "deplasman": "Wrexham",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-0",
           "secim": "1.5",
           "yuzde": 76.22,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "YANLIS"
         },
         {
           "id": "esp.1|401882773",
@@ -51375,10 +51855,10 @@
           "ev_sahibi": "Elche",
           "deplasman": "Sevilla",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "0-0",
           "secim": "1.5",
           "yuzde": 78.76,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "YANLIS"
         },
         {
           "id": "por.1|401885375",
@@ -51387,7 +51867,7 @@
           "ev_sahibi": "Académico de Viseu",
           "deplasman": "Arouca",
           "kilit_zamani": "2026-12-05T08:13:55.713469+00:00",
-          "skor": null,
+          "skor": "1-1",
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
@@ -51399,10 +51879,10 @@
           "ev_sahibi": "Mushuc Runa",
           "deplasman": "Deportivo Cuenca",
           "kilit_zamani": "2026-12-09T01:00:53.292198+00:00",
-          "skor": null,
+          "skor": "1-1",
           "secim": "1.5",
           "yuzde": 75.74,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "bol.1|401938064",
@@ -54198,6 +54678,102 @@
           "skor": null,
           "secim": "2.5",
           "yuzde": 67.14,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ger.1|401884700",
+          "lig": "ger.1",
+          "tarih": "2026-12-18T19:30:00+00:00",
+          "ev_sahibi": "Bayern Munich",
+          "deplasman": "Werder Bremen",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "2.5",
+          "yuzde": 67.87,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ita.2|401899484",
+          "lig": "ita.2",
+          "tarih": "2026-12-18T19:30:00+00:00",
+          "ev_sahibi": "Hellas Verona",
+          "deplasman": "Cremonese",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 78.22,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "sco.2|401878503",
+          "lig": "sco.2",
+          "tarih": "2026-12-18T19:30:00+00:00",
+          "ev_sahibi": "Queen's Park",
+          "deplasman": "Raith Rovers",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": null,
+          "yuzde": null,
+          "sonuc": "PAS"
+        },
+        {
+          "id": "bel.1|401878914",
+          "lig": "bel.1",
+          "tarih": "2026-12-18T19:45:00+00:00",
+          "ev_sahibi": "Antwerp",
+          "deplasman": "OH Leuven",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 78.41,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "eng.3|401880057",
+          "lig": "eng.3",
+          "tarih": "2026-12-18T19:45:00+00:00",
+          "ev_sahibi": "Cambridge United",
+          "deplasman": "Stevenage",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 77.09,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "eng.5|401889146",
+          "lig": "eng.5",
+          "tarih": "2026-12-18T19:45:00+00:00",
+          "ev_sahibi": "AFC Fylde",
+          "deplasman": "Southend United",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 83.43,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ita.1|401874996",
+          "lig": "ita.1",
+          "tarih": "2026-12-18T19:45:00+00:00",
+          "ev_sahibi": "Lecce",
+          "deplasman": "Internazionale",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 84.07,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "eng.2|401880078",
+          "lig": "eng.2",
+          "tarih": "2026-12-18T20:00:00+00:00",
+          "ev_sahibi": "West Bromwich Albion",
+          "deplasman": "Sheffield United",
+          "kilit_zamani": "2026-12-12T00:04:19.182305+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 76.46,
           "sonuc": "BEKLIYOR"
         }
       ]
