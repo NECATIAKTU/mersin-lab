@@ -2,7 +2,7 @@ import json
 import math
 from pathlib import Path
 from datetime import datetime, timezone
-
+from motor_ulke_filtresi import izin_var
 from entegrasyon import hazirla
 from motorlar import (
     LINES, pusula, atlas, radar,
@@ -87,13 +87,14 @@ def aktar():
             "ev_gecmis_mac": len(ev),
             "dep_gecmis_mac": len(dep),
             "motorlar": {
-                "PUSULA X": yuzdeler(p),
-                "ATLAS X": yuzdeler(a),
+                "PUSULA X": yuzdeler(p) if izin_var("PUSULA X", lig) else None,
+                "ATLAS X": yuzdeler(a) if izin_var("ATLAS X", lig) else None,
                 "RADAR X": r,
-                "TEMPO X": yuzdeler(t),
-                "MATRIX X": yuzdeler(mx),
+                "TEMPO X": yuzdeler(t) if izin_var("TEMPO X", lig) else None,
+                "MATRIX X": yuzdeler(mx) if izin_var("MATRIX X", lig) else None,
                 "MERSIN": yuzdeler(ms)
             },
+
             "olasiliklar": yuzdeler(ms)
         })
 
