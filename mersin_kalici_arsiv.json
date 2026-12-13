@@ -1,8 +1,8 @@
 {
   "sistem": "MERSIN LAB V06",
-  "guncelleme": "2026-12-13T10:41:01.943687+00:00",
-  "mac_sayisi": 4084,
-  "lig_sayisi": 43,
+  "guncelleme": "2026-12-13T14:17:44.600358+00:00",
+  "mac_sayisi": 4159,
+  "lig_sayisi": 47,
   "maclar": [
     {
       "id": "401882924",
@@ -29826,6 +29826,17 @@
       "dep_gol": 0
     },
     {
+      "id": "401876822",
+      "lig": "crc.1",
+      "tarih": "2026-11-08T17:00Z",
+      "ev": "Cartaginés",
+      "dep": "Escorpiones Belén",
+      "ev_id": "7239",
+      "dep_id": "132447",
+      "ev_gol": 4,
+      "dep_gol": 2
+    },
+    {
       "id": "401874556",
       "lig": "den.1",
       "tarih": "2026-11-08T17:00Z",
@@ -30134,6 +30145,28 @@
       "dep_gol": 3
     },
     {
+      "id": "401879603",
+      "lig": "gua.1",
+      "tarih": "2026-11-08T21:00Z",
+      "ev": "Cobán Imperial",
+      "dep": "Xelajú MC",
+      "ev_id": "7254",
+      "dep_id": "7259",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401926711",
+      "lig": "hon.1",
+      "tarih": "2026-11-08T21:00Z",
+      "ev": "Platense",
+      "dep": "Génesis PN",
+      "ev_id": "7243",
+      "dep_id": "131282",
+      "ev_gol": 2,
+      "dep_gol": 4
+    },
+    {
       "id": "401930965",
       "lig": "ven.1",
       "tarih": "2026-11-08T21:00Z",
@@ -30187,6 +30220,17 @@
       "dep_id": "6037",
       "ev_gol": 0,
       "dep_gol": 0
+    },
+    {
+      "id": "401876821",
+      "lig": "crc.1",
+      "tarih": "2026-11-08T22:00Z",
+      "ev": "Saprissa",
+      "dep": "Puntarenas FC",
+      "ev_id": "858",
+      "dep_id": "7237",
+      "ev_gol": 2,
+      "dep_gol": 1
     },
     {
       "id": "401841668",
@@ -30244,6 +30288,17 @@
       "dep_gol": 1
     },
     {
+      "id": "401926710",
+      "lig": "hon.1",
+      "tarih": "2026-11-08T23:15Z",
+      "ev": "CA Independiente Siguatepeque",
+      "dep": "Real España",
+      "ev_id": "132448",
+      "dep_id": "7245",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
       "id": "401930005",
       "lig": "bol.1",
       "tarih": "2026-11-08T23:30Z",
@@ -30253,6 +30308,17 @@
       "dep_id": "2682",
       "ev_gol": 0,
       "dep_gol": 1
+    },
+    {
+      "id": "401879604",
+      "lig": "gua.1",
+      "tarih": "2026-11-09T00:00Z",
+      "ev": "Antigua GFC",
+      "dep": "CD Malacateco",
+      "ev_id": "7253",
+      "dep_id": "7870",
+      "ev_gol": 2,
+      "dep_gol": 0
     },
     {
       "id": "401876903",
@@ -30266,6 +30332,17 @@
       "dep_gol": 2
     },
     {
+      "id": "401876888",
+      "lig": "crc.1",
+      "tarih": "2026-11-09T00:30Z",
+      "ev": "Herediano",
+      "dep": "Inter de San Carlos",
+      "ev_id": "862",
+      "dep_id": "131790",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
       "id": "401878031",
       "lig": "col.1",
       "tarih": "2026-11-09T01:15Z",
@@ -30275,6 +30352,17 @@
       "dep_id": "7915",
       "ev_gol": 1,
       "dep_gol": 2
+    },
+    {
+      "id": "401926709",
+      "lig": "hon.1",
+      "tarih": "2026-11-09T01:30Z",
+      "ev": "Club Deportivo Marathón",
+      "dep": "CD Choloma",
+      "ev_id": "7249",
+      "dep_id": "11677",
+      "ev_gol": 2,
+      "dep_gol": 0
     },
     {
       "id": "401886140",
@@ -30406,6 +30494,17 @@
       "ev_id": "6046",
       "dep_id": "21379",
       "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401879608",
+      "lig": "gua.1",
+      "tarih": "2026-11-12T22:00Z",
+      "ev": "Aurora FC",
+      "dep": "Deportivo Mixco",
+      "ev_id": "131213",
+      "dep_id": "20036",
+      "ev_gol": 0,
       "dep_gol": 1
     },
     {
@@ -30893,6 +30992,28 @@
       "dep_gol": 1
     },
     {
+      "id": "401933118",
+      "lig": "arg.3",
+      "tarih": "2026-11-14T18:30Z",
+      "ev": "Villa Dálmine",
+      "dep": "Camioneros",
+      "ev_id": "10064",
+      "dep_id": "18662",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401933120",
+      "lig": "arg.3",
+      "tarih": "2026-11-14T18:30Z",
+      "ev": "Deportivo Armenio",
+      "dep": "Sportivo Italiano",
+      "ev_id": "10152",
+      "dep_id": "17703",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
       "id": "401932763",
       "lig": "arg.2",
       "tarih": "2026-11-14T19:00Z",
@@ -31080,6 +31201,28 @@
       "dep_gol": 0
     },
     {
+      "id": "401933142",
+      "lig": "arg.3",
+      "tarih": "2026-11-14T21:00Z",
+      "ev": "Comunicaciones",
+      "dep": "Arsenal Sarandi",
+      "ev_id": "14074",
+      "dep_id": "2635",
+      "ev_gol": 2,
+      "dep_gol": 3
+    },
+    {
+      "id": "401879607",
+      "lig": "gua.1",
+      "tarih": "2026-11-14T21:00Z",
+      "ev": "Xelajú MC",
+      "dep": "CD Guastatoya",
+      "ev_id": "7259",
+      "dep_id": "17516",
+      "ev_gol": 4,
+      "dep_gol": 0
+    },
+    {
       "id": "401841311",
       "lig": "bra.1",
       "tarih": "2026-11-14T21:30Z",
@@ -31091,6 +31234,17 @@
       "dep_gol": 0
     },
     {
+      "id": "401933119",
+      "lig": "arg.3",
+      "tarih": "2026-11-14T22:00Z",
+      "ev": "Real Pilar",
+      "dep": "Talleres de Remedios",
+      "ev_id": "18844",
+      "dep_id": "10161",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
       "id": "401932762",
       "lig": "arg.2",
       "tarih": "2026-11-14T23:00Z",
@@ -31098,6 +31252,17 @@
       "dep": "Almirante Brown",
       "ev_id": "5263",
       "dep_id": "9740",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401879610",
+      "lig": "gua.1",
+      "tarih": "2026-11-14T23:00Z",
+      "ev": "Comunicaciones",
+      "dep": "Cobán Imperial",
+      "ev_id": "7257",
+      "dep_id": "7254",
       "ev_gol": 2,
       "dep_gol": 0
     },
@@ -31133,6 +31298,17 @@
       "dep_id": "3454",
       "ev_gol": 0,
       "dep_gol": 2
+    },
+    {
+      "id": "401879609",
+      "lig": "gua.1",
+      "tarih": "2026-11-15T01:00Z",
+      "ev": "CD Malacateco",
+      "dep": "Municipal",
+      "ev_id": "7870",
+      "dep_id": "7258",
+      "ev_gol": 0,
+      "dep_gol": 1
     },
     {
       "id": "401883113",
@@ -31245,6 +31421,17 @@
       "dep_gol": 2
     },
     {
+      "id": "401879641",
+      "lig": "gua.1",
+      "tarih": "2026-11-15T21:00Z",
+      "ev": "Deportivo San Pedro",
+      "dep": "Marquense",
+      "ev_id": "131835",
+      "dep_id": "7252",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
       "id": "401933376",
       "lig": "uru.1",
       "tarih": "2026-11-15T23:00Z",
@@ -31252,6 +31439,17 @@
       "dep": "Peñarol",
       "ev_id": "1007",
       "dep_id": "2683",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401879611",
+      "lig": "gua.1",
+      "tarih": "2026-11-15T23:05Z",
+      "ev": "Suchitepequez",
+      "dep": "Antigua GFC",
+      "ev_id": "7251",
+      "dep_id": "7253",
       "ev_gol": 1,
       "dep_gol": 1
     },
@@ -31980,6 +32178,17 @@
       "dep_id": "5484",
       "ev_gol": 0,
       "dep_gol": 0
+    },
+    {
+      "id": "401876818",
+      "lig": "crc.1",
+      "tarih": "2026-11-21T02:00Z",
+      "ev": "Escorpiones Belén",
+      "dep": "AD San Carlos",
+      "ev_id": "132447",
+      "dep_id": "859",
+      "ev_gol": 2,
+      "dep_gol": 2
     },
     {
       "id": "401877053",
@@ -33313,6 +33522,39 @@
       "dep_gol": 1
     },
     {
+      "id": "401933117",
+      "lig": "arg.3",
+      "tarih": "2026-11-21T18:00Z",
+      "ev": "Arsenal Sarandi",
+      "dep": "Comunicaciones",
+      "ev_id": "2635",
+      "dep_id": "14074",
+      "ev_gol": 3,
+      "dep_gol": 2
+    },
+    {
+      "id": "401933139",
+      "lig": "arg.3",
+      "tarih": "2026-11-21T18:00Z",
+      "ev": "Camioneros",
+      "dep": "Villa Dálmine",
+      "ev_id": "18662",
+      "dep_id": "10064",
+      "ev_gol": 4,
+      "dep_gol": 0
+    },
+    {
+      "id": "401933141",
+      "lig": "arg.3",
+      "tarih": "2026-11-21T18:00Z",
+      "ev": "Sportivo Italiano",
+      "dep": "Deportivo Armenio",
+      "ev_id": "17703",
+      "dep_id": "10152",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
       "id": "401881746",
       "lig": "aut.1",
       "tarih": "2026-11-21T18:30Z",
@@ -33365,6 +33607,17 @@
       "ev_id": "3243",
       "dep_id": "178",
       "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401879613",
+      "lig": "gua.1",
+      "tarih": "2026-11-21T19:00Z",
+      "ev": "Xelajú MC",
+      "dep": "Suchitepequez",
+      "ev_id": "7259",
+      "dep_id": "7251",
+      "ev_gol": 3,
       "dep_gol": 1
     },
     {
@@ -33599,6 +33852,28 @@
       "dep_gol": 1
     },
     {
+      "id": "401879612",
+      "lig": "gua.1",
+      "tarih": "2026-11-21T21:00Z",
+      "ev": "Deportivo Mixco",
+      "dep": "CD Malacateco",
+      "ev_id": "20036",
+      "dep_id": "7870",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401926706",
+      "lig": "hon.1",
+      "tarih": "2026-11-21T21:00Z",
+      "ev": "Génesis PN",
+      "dep": "CA Independiente Siguatepeque",
+      "ev_id": "131282",
+      "dep_id": "132448",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
       "id": "401933732",
       "lig": "usa.1",
       "tarih": "2026-11-21T21:00Z",
@@ -33687,6 +33962,17 @@
       "dep_gol": 3
     },
     {
+      "id": "401926708",
+      "lig": "hon.1",
+      "tarih": "2026-11-21T23:15Z",
+      "ev": "CD Estrella Roja",
+      "dep": "UPNFM",
+      "ev_id": "132449",
+      "dep_id": "18809",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
       "id": "401930030",
       "lig": "bol.1",
       "tarih": "2026-11-21T23:30Z",
@@ -33707,6 +33993,17 @@
       "dep_id": "7427",
       "ev_gol": 2,
       "dep_gol": 3
+    },
+    {
+      "id": "401876816",
+      "lig": "crc.1",
+      "tarih": "2026-11-21T23:30Z",
+      "ev": "Puntarenas FC",
+      "dep": "Herediano",
+      "ev_id": "7237",
+      "dep_id": "862",
+      "ev_gol": 2,
+      "dep_gol": 1
     },
     {
       "id": "401841325",
@@ -33753,6 +34050,17 @@
       "dep_gol": 0
     },
     {
+      "id": "401926707",
+      "lig": "hon.1",
+      "tarih": "2026-11-22T01:30Z",
+      "ev": "Real España",
+      "dep": "Club Deportivo Marathón",
+      "ev_id": "7245",
+      "dep_id": "7249",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
       "id": "401892134",
       "lig": "aus.1",
       "tarih": "2026-11-22T02:00Z",
@@ -33762,6 +34070,28 @@
       "dep_id": "19340",
       "ev_gol": 1,
       "dep_gol": 2
+    },
+    {
+      "id": "401876817",
+      "lig": "crc.1",
+      "tarih": "2026-11-22T02:00Z",
+      "ev": "Pérez Zeledón",
+      "dep": "Saprissa",
+      "ev_id": "7234",
+      "dep_id": "858",
+      "ev_gol": 1,
+      "dep_gol": 3
+    },
+    {
+      "id": "401879615",
+      "lig": "gua.1",
+      "tarih": "2026-11-22T02:00Z",
+      "ev": "CD Guastatoya",
+      "dep": "Comunicaciones",
+      "ev_id": "17516",
+      "dep_id": "7257",
+      "ev_gol": 4,
+      "dep_gol": 1
     },
     {
       "id": "401877048",
@@ -34523,6 +34853,28 @@
       "dep_gol": 0
     },
     {
+      "id": "401879642",
+      "lig": "gua.1",
+      "tarih": "2026-11-22T21:00Z",
+      "ev": "Cobán Imperial",
+      "dep": "Deportivo San Pedro",
+      "ev_id": "7254",
+      "dep_id": "131835",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401926724",
+      "lig": "hon.1",
+      "tarih": "2026-11-22T21:00Z",
+      "ev": "Platense",
+      "dep": "CD Choloma",
+      "ev_id": "7243",
+      "dep_id": "11677",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
       "id": "401888645",
       "lig": "par.1",
       "tarih": "2026-11-22T21:00Z",
@@ -34611,6 +34963,17 @@
       "dep_gol": 1
     },
     {
+      "id": "401876887",
+      "lig": "crc.1",
+      "tarih": "2026-11-22T22:00Z",
+      "ev": "Inter de San Carlos",
+      "dep": "Sporting San José",
+      "ev_id": "131790",
+      "dep_id": "20705",
+      "ev_gol": 2,
+      "dep_gol": 4
+    },
+    {
       "id": "401841321",
       "lig": "bra.1",
       "tarih": "2026-11-22T22:30Z",
@@ -34622,6 +34985,17 @@
       "dep_gol": 0
     },
     {
+      "id": "401879616",
+      "lig": "gua.1",
+      "tarih": "2026-11-22T23:05Z",
+      "ev": "Municipal",
+      "dep": "Antigua GFC",
+      "ev_id": "7258",
+      "dep_id": "7253",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
       "id": "401877047",
       "lig": "mex.1",
       "tarih": "2026-11-22T23:07Z",
@@ -34630,6 +35004,17 @@
       "ev_id": "219",
       "dep_id": "218",
       "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401926722",
+      "lig": "hon.1",
+      "tarih": "2026-11-22T23:15Z",
+      "ev": "FC Motagua",
+      "dep": "Club Deportivo Olimpia",
+      "ev_id": "7242",
+      "dep_id": "884",
+      "ev_gol": 2,
       "dep_gol": 0
     },
     {
@@ -34688,6 +35073,17 @@
       "dep_gol": 1
     },
     {
+      "id": "401879614",
+      "lig": "gua.1",
+      "tarih": "2026-11-23T01:10Z",
+      "ev": "Marquense",
+      "dep": "Aurora FC",
+      "ev_id": "7252",
+      "dep_id": "131213",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
       "id": "401877046",
       "lig": "mex.1",
       "tarih": "2026-11-23T01:10Z",
@@ -34697,6 +35093,17 @@
       "dep_id": "229",
       "ev_gol": 2,
       "dep_gol": 2
+    },
+    {
+      "id": "401926723",
+      "lig": "hon.1",
+      "tarih": "2026-11-23T01:30Z",
+      "ev": "Juticalpa FC",
+      "dep": "Olancho FC",
+      "ev_id": "17939",
+      "dep_id": "21583",
+      "ev_gol": 1,
+      "dep_gol": 1
     },
     {
       "id": "401933729",
@@ -34971,6 +35378,17 @@
       "ev_id": "21812",
       "dep_id": "18966",
       "ev_gol": 3,
+      "dep_gol": 2
+    },
+    {
+      "id": "401876819",
+      "lig": "crc.1",
+      "tarih": "2026-11-24T02:00Z",
+      "ev": "Alajuelense",
+      "dep": "Cartaginés",
+      "ev_id": "2057",
+      "dep_id": "7239",
+      "ev_gol": 1,
       "dep_gol": 2
     },
     {
@@ -35656,6 +36074,17 @@
       "dep_gol": 1
     },
     {
+      "id": "401879605",
+      "lig": "gua.1",
+      "tarih": "2026-11-26T02:00Z",
+      "ev": "Municipal",
+      "dep": "Aurora FC",
+      "ev_id": "7258",
+      "dep_id": "131213",
+      "ev_gol": 3,
+      "dep_gol": 2
+    },
+    {
       "id": "401931998",
       "lig": "mex.1",
       "tarih": "2026-11-26T03:10Z",
@@ -36171,6 +36600,17 @@
       "dep_id": "20890",
       "ev_gol": 1,
       "dep_gol": 0
+    },
+    {
+      "id": "401876813",
+      "lig": "crc.1",
+      "tarih": "2026-11-28T02:00Z",
+      "ev": "Herediano",
+      "dep": "Escorpiones Belén",
+      "ev_id": "862",
+      "dep_id": "132447",
+      "ev_gol": 2,
+      "dep_gol": 1
     },
     {
       "id": "401933725",
@@ -37504,6 +37944,72 @@
       "dep_gol": 1
     },
     {
+      "id": "401879617",
+      "lig": "gua.1",
+      "tarih": "2026-11-28T21:00Z",
+      "ev": "Comunicaciones",
+      "dep": "Xelajú MC",
+      "ev_id": "7257",
+      "dep_id": "7259",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401879618",
+      "lig": "gua.1",
+      "tarih": "2026-11-28T21:00Z",
+      "ev": "Antigua GFC",
+      "dep": "Deportivo Mixco",
+      "ev_id": "7253",
+      "dep_id": "20036",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401879619",
+      "lig": "gua.1",
+      "tarih": "2026-11-28T21:00Z",
+      "ev": "Suchitepequez",
+      "dep": "Municipal",
+      "ev_id": "7251",
+      "dep_id": "7258",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
+      "id": "401879620",
+      "lig": "gua.1",
+      "tarih": "2026-11-28T21:00Z",
+      "ev": "Aurora FC",
+      "dep": "Cobán Imperial",
+      "ev_id": "131213",
+      "dep_id": "7254",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401879621",
+      "lig": "gua.1",
+      "tarih": "2026-11-28T21:00Z",
+      "ev": "CD Malacateco",
+      "dep": "Marquense",
+      "ev_id": "7870",
+      "dep_id": "7252",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401879643",
+      "lig": "gua.1",
+      "tarih": "2026-11-28T21:00Z",
+      "ev": "Deportivo San Pedro",
+      "dep": "CD Guastatoya",
+      "ev_id": "131835",
+      "dep_id": "17516",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
       "id": "401930036",
       "lig": "bol.1",
       "tarih": "2026-11-28T21:15Z",
@@ -37623,6 +38129,105 @@
       "dep_id": "16",
       "ev_gol": 0,
       "dep_gol": 1
+    },
+    {
+      "id": "401876812",
+      "lig": "crc.1",
+      "tarih": "2026-11-29T01:00Z",
+      "ev": "Sporting San José",
+      "dep": "Puntarenas FC",
+      "ev_id": "20705",
+      "dep_id": "7237",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401876814",
+      "lig": "crc.1",
+      "tarih": "2026-11-29T01:00Z",
+      "ev": "Cartaginés",
+      "dep": "Pérez Zeledón",
+      "ev_id": "7239",
+      "dep_id": "7234",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401876815",
+      "lig": "crc.1",
+      "tarih": "2026-11-29T01:00Z",
+      "ev": "AD San Carlos",
+      "dep": "Alajuelense",
+      "ev_id": "859",
+      "dep_id": "2057",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401876886",
+      "lig": "crc.1",
+      "tarih": "2026-11-29T01:00Z",
+      "ev": "Saprissa",
+      "dep": "Inter de San Carlos",
+      "ev_id": "858",
+      "dep_id": "131790",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "401926702",
+      "lig": "hon.1",
+      "tarih": "2026-11-29T01:00Z",
+      "ev": "Olancho FC",
+      "dep": "FC Motagua",
+      "ev_id": "21583",
+      "dep_id": "7242",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401926703",
+      "lig": "hon.1",
+      "tarih": "2026-11-29T01:00Z",
+      "ev": "Club Deportivo Olimpia",
+      "dep": "CD Estrella Roja",
+      "ev_id": "884",
+      "dep_id": "132449",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401926705",
+      "lig": "hon.1",
+      "tarih": "2026-11-29T01:00Z",
+      "ev": "Club Deportivo Marathón",
+      "dep": "Génesis PN",
+      "ev_id": "7249",
+      "dep_id": "131282",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "401926720",
+      "lig": "hon.1",
+      "tarih": "2026-11-29T01:00Z",
+      "ev": "UPNFM",
+      "dep": "Juticalpa FC",
+      "ev_id": "18809",
+      "dep_id": "17939",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401926721",
+      "lig": "hon.1",
+      "tarih": "2026-11-29T01:00Z",
+      "ev": "CD Choloma",
+      "dep": "Real España",
+      "ev_id": "11677",
+      "dep_id": "7245",
+      "ev_gol": 3,
+      "dep_gol": 2
     },
     {
       "id": "401931997",
@@ -38549,6 +39154,28 @@
       "dep_gol": 0
     },
     {
+      "id": "401936476",
+      "lig": "arg.3",
+      "tarih": "2026-11-29T20:00Z",
+      "ev": "Deportivo Armenio",
+      "dep": "Arsenal Sarandi",
+      "ev_id": "10152",
+      "dep_id": "2635",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401936477",
+      "lig": "arg.3",
+      "tarih": "2026-11-29T20:00Z",
+      "ev": "Camioneros",
+      "dep": "Talleres de Remedios",
+      "ev_id": "18662",
+      "dep_id": "10161",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
       "id": "401882788",
       "lig": "esp.1",
       "tarih": "2026-11-29T20:00Z",
@@ -38789,6 +39416,17 @@
       "dep_id": "234",
       "ev_gol": 4,
       "dep_gol": 1
+    },
+    {
+      "id": "401926704",
+      "lig": "hon.1",
+      "tarih": "2026-11-30T02:00Z",
+      "ev": "CA Independiente Siguatepeque",
+      "dep": "Platense",
+      "ev_id": "132448",
+      "dep_id": "7243",
+      "ev_gol": 2,
+      "dep_gol": 2
     },
     {
       "id": "401932000",
@@ -39649,6 +40287,17 @@
       "dep_gol": 0
     },
     {
+      "id": "401937460",
+      "lig": "hon.1",
+      "tarih": "2026-12-03T01:00Z",
+      "ev": "UPNFM",
+      "dep": "FC Motagua",
+      "ev_id": "18809",
+      "dep_id": "7242",
+      "ev_gol": 2,
+      "dep_gol": 3
+    },
+    {
       "id": "401936042",
       "lig": "col.1",
       "tarih": "2026-12-03T01:30Z",
@@ -39667,6 +40316,17 @@
       "dep": "LAFC",
       "ev_id": "21812",
       "dep_id": "18966",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401937449",
+      "lig": "gua.1",
+      "tarih": "2026-12-03T02:00Z",
+      "ev": "CD Guastatoya",
+      "dep": "Xelajú MC",
+      "ev_id": "17516",
+      "dep_id": "7259",
       "ev_gol": 1,
       "dep_gol": 0
     },
@@ -39748,6 +40408,17 @@
       "dep_gol": 1
     },
     {
+      "id": "401937448",
+      "lig": "gua.1",
+      "tarih": "2026-12-03T21:00Z",
+      "ev": "Deportivo San Pedro",
+      "dep": "Deportivo Mixco",
+      "ev_id": "131835",
+      "dep_id": "20036",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
       "id": "401888642",
       "lig": "par.1",
       "tarih": "2026-12-03T22:00Z",
@@ -39778,6 +40449,17 @@
       "ev_id": "6046",
       "dep_id": "20889",
       "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401937473",
+      "lig": "hon.1",
+      "tarih": "2026-12-04T01:00Z",
+      "ev": "CD Estrella Roja",
+      "dep": "Real España",
+      "ev_id": "132449",
+      "dep_id": "7245",
+      "ev_gol": 2,
       "dep_gol": 1
     },
     {
@@ -41255,6 +41937,17 @@
       "dep_gol": 1
     },
     {
+      "id": "401936475",
+      "lig": "arg.3",
+      "tarih": "2026-12-05T20:00Z",
+      "ev": "Talleres de Remedios",
+      "dep": "Camioneros",
+      "ev_id": "10161",
+      "dep_id": "18662",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
       "id": "401879214",
       "lig": "eng.1",
       "tarih": "2026-12-05T20:00Z",
@@ -41354,6 +42047,17 @@
       "dep_gol": 0
     },
     {
+      "id": "401937459",
+      "lig": "gua.1",
+      "tarih": "2026-12-05T21:00Z",
+      "ev": "Xelajú MC",
+      "dep": "CD Guastatoya",
+      "ev_id": "7259",
+      "dep_id": "17516",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
       "id": "401888553",
       "lig": "par.1",
       "tarih": "2026-12-05T21:00Z",
@@ -41440,6 +42144,17 @@
       "dep_id": "183",
       "ev_gol": 2,
       "dep_gol": 1
+    },
+    {
+      "id": "401937452",
+      "lig": "hon.1",
+      "tarih": "2026-12-06T01:00Z",
+      "ev": "FC Motagua",
+      "dep": "UPNFM",
+      "ev_id": "7242",
+      "dep_id": "18809",
+      "ev_gol": 1,
+      "dep_gol": 2
     },
     {
       "id": "401892131",
@@ -42091,6 +42806,17 @@
       "dep_gol": 2
     },
     {
+      "id": "401937458",
+      "lig": "gua.1",
+      "tarih": "2026-12-06T17:00Z",
+      "ev": "Deportivo Mixco",
+      "dep": "Deportivo San Pedro",
+      "ev_id": "20036",
+      "dep_id": "131835",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
       "id": "401875006",
       "lig": "ita.1",
       "tarih": "2026-12-06T17:00Z",
@@ -42386,6 +43112,17 @@
       "dep_id": "5492",
       "ev_gol": 1,
       "dep_gol": 0
+    },
+    {
+      "id": "401937451",
+      "lig": "hon.1",
+      "tarih": "2026-12-06T23:15Z",
+      "ev": "Real España",
+      "dep": "CD Estrella Roja",
+      "ev_id": "7245",
+      "dep_id": "132449",
+      "ev_gol": 2,
+      "dep_gol": 1
     },
     {
       "id": "401937613",
@@ -42971,6 +43708,17 @@
       "dep_gol": 1
     },
     {
+      "id": "401938875",
+      "lig": "gua.1",
+      "tarih": "2026-12-09T17:00Z",
+      "ev": "Deportivo Mixco",
+      "dep": "Municipal",
+      "ev_id": "20036",
+      "dep_id": "7258",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
       "id": "401902006",
       "lig": "rsa.1",
       "tarih": "2026-12-09T17:30Z",
@@ -43191,6 +43939,28 @@
       "dep_gol": 2
     },
     {
+      "id": "401937464",
+      "lig": "hon.1",
+      "tarih": "2026-12-10T01:30Z",
+      "ev": "Real España",
+      "dep": "Club Deportivo Olimpia",
+      "ev_id": "7245",
+      "dep_id": "884",
+      "ev_gol": 3,
+      "dep_gol": 4
+    },
+    {
+      "id": "401915251",
+      "lig": "crc.1",
+      "tarih": "2026-12-10T02:00Z",
+      "ev": "Alajuelense",
+      "dep": "Saprissa",
+      "ev_id": "2057",
+      "dep_id": "858",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
       "id": "401925393",
       "lig": "ind.1",
       "tarih": "2026-12-10T11:30Z",
@@ -43254,6 +44024,39 @@
       "ev_id": "375",
       "dep_id": "399",
       "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401938818",
+      "lig": "gua.1",
+      "tarih": "2026-12-10T21:00Z",
+      "ev": "Xelajú MC",
+      "dep": "Antigua GFC",
+      "ev_id": "7259",
+      "dep_id": "7253",
+      "ev_gol": 3,
+      "dep_gol": 0
+    },
+    {
+      "id": "401937463",
+      "lig": "hon.1",
+      "tarih": "2026-12-11T01:30Z",
+      "ev": "FC Motagua",
+      "dep": "Club Deportivo Marathón",
+      "ev_id": "7242",
+      "dep_id": "7249",
+      "ev_gol": 3,
+      "dep_gol": 2
+    },
+    {
+      "id": "401915249",
+      "lig": "crc.1",
+      "tarih": "2026-12-11T02:00Z",
+      "ev": "Sporting San José",
+      "dep": "Cartaginés",
+      "ev_id": "20705",
+      "dep_id": "7239",
+      "ev_gol": 0,
       "dep_gol": 0
     },
     {
@@ -44905,6 +45708,28 @@
       "dep_id": "21300",
       "ev_gol": 2,
       "dep_gol": 0
+    },
+    {
+      "id": "401938817",
+      "lig": "gua.1",
+      "tarih": "2026-12-13T00:00Z",
+      "ev": "Municipal",
+      "dep": "Deportivo Mixco",
+      "ev_id": "7258",
+      "dep_id": "20036",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401937462",
+      "lig": "hon.1",
+      "tarih": "2026-12-13T01:00Z",
+      "ev": "Club Deportivo Olimpia",
+      "dep": "Real España",
+      "ev_id": "884",
+      "dep_id": "7245",
+      "ev_gol": 4,
+      "dep_gol": 2
     },
     {
       "id": "401938810",
