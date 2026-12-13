@@ -24,7 +24,9 @@ LIGLER = [
     "ecu.1", "ind.1", "ksa.1",
     "par.1", "per.1", "uru.1",
     "mex.1", "usa.1", "ven.1",
-    "col.1"
+    "col.1",
+    "arg.3", "crc.1", "hon.1", "gua.1"
+
 ]
 
 
