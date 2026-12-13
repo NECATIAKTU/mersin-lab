@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V17",
-  "guncelleme": "2026-12-13T03:24:16.640796+00:00",
-  "toplam_mac": 930,
+  "guncelleme": "2026-12-13T10:41:02.253041+00:00",
+  "toplam_mac": 931,
   "maclar": [
     {
       "id": "eng.3|401880728",
@@ -49891,6 +49891,30 @@
           "4.5": 11.67,
           "5.5": 3.77,
           "6.5": 1.06
+        }
+      }
+    },
+    {
+      "id": "arg.2|401938815",
+      "lig": "arg.2",
+      "tarih": "2026-12-19T23:00:00+00:00",
+      "ev_sahibi": "Deportivo Madryn",
+      "deplasman": "Colón (Santa Fe)",
+      "hesaplama_zamani": "2026-12-13T10:41:02.139807+00:00",
+      "kilit_zamani": "2026-12-13T10:41:02.253041+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": null,
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 48.34,
+          "2.5": 24.3,
+          "3.5": 10.71,
+          "4.5": 3.42,
+          "5.5": 2.09,
+          "6.5": 0.24
         }
       }
     }

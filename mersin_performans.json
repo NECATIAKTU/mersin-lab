@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V17",
   "mod": "DENEYSEL PERFORMANS",
-  "guncelleme": "2026-12-13T03:24:16.721258+00:00",
+  "guncelleme": "2026-12-13T10:41:02.331075+00:00",
   "esikler": {
     "1.5": 75,
     "2.5": 65,
@@ -13,50 +13,50 @@
   "modeller": {
     "PUSULA X": {
       "toplam": 930,
-      "dogru": 427,
+      "dogru": 428,
       "yanlis": 126,
-      "bekleyen": 223,
+      "bekleyen": 222,
       "pas": 154,
-      "degerlendirilen": 553,
-      "basari": 77.22,
-      "yetersiz_veri": 0,
+      "degerlendirilen": 554,
+      "basari": 77.26,
+      "yetersiz_veri": 1,
       "gunluk": {
-        "toplam": 1,
-        "dogru": 0,
+        "toplam": 9,
+        "dogru": 1,
         "yanlis": 0,
         "bekleyen": 1,
-        "pas": 0,
-        "degerlendirilen": 0,
-        "basari": null
+        "pas": 7,
+        "degerlendirilen": 1,
+        "basari": 100.0
       },
       "haftalik": {
-        "toplam": 293,
+        "toplam": 296,
         "dogru": 175,
         "yanlis": 47,
         "bekleyen": 8,
-        "pas": 63,
+        "pas": 66,
         "degerlendirilen": 222,
         "basari": 78.83
       },
       "aylik": {
-        "toplam": 683,
-        "dogru": 427,
+        "toplam": 691,
+        "dogru": 428,
         "yanlis": 126,
         "bekleyen": 10,
-        "pas": 120,
-        "degerlendirilen": 553,
-        "basari": 77.22
+        "pas": 127,
+        "degerlendirilen": 554,
+        "basari": 77.26
       },
       "cizgiler": {
         "1.5": {
           "toplam": 930,
-          "dogru": 445,
+          "dogru": 446,
           "yanlis": 108,
-          "bekleyen": 223,
+          "bekleyen": 222,
           "pas": 154,
-          "degerlendirilen": 553,
-          "basari": 80.47,
-          "brier": 0.1625
+          "degerlendirilen": 554,
+          "basari": 80.51,
+          "brier": 0.162762
         },
         "2.5": {
           "toplam": 930,
@@ -66,7 +66,7 @@
           "pas": 759,
           "degerlendirilen": 124,
           "basari": 69.35,
-          "brier": 0.242129
+          "brier": 0.242325
         },
         "3.5": {
           "toplam": 930,
@@ -76,7 +76,7 @@
           "pas": 930,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.23132
+          "brier": 0.23095
         },
         "4.5": {
           "toplam": 930,
@@ -86,7 +86,7 @@
           "pas": 930,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.149058
+          "brier": 0.148684
         },
         "5.5": {
           "toplam": 930,
@@ -96,7 +96,7 @@
           "pas": 930,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.079637
+          "brier": 0.079407
         },
         "6.5": {
           "toplam": 930,
@@ -106,10 +106,10 @@
           "pas": 930,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.035086
+          "brier": 0.034979
         }
       },
-      "brier": 0.149955,
+      "brier": 0.149851,
       "kayitlar": [
         {
           "id": "eng.3|401880728",
@@ -8302,10 +8302,10 @@
           "ev_sahibi": "Vancouver Whitecaps",
           "deplasman": "St. Louis CITY SC",
           "kilit_zamani": "2026-12-09T01:00:53.292198+00:00",
-          "skor": null,
+          "skor": "2-0",
           "secim": "1.5",
           "yuzde": 77.36,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "jpn.1|401877507",
@@ -8314,7 +8314,7 @@
           "ev_sahibi": "Yokohama F. Marinos",
           "deplasman": "V-Varen Nagasaki",
           "kilit_zamani": "2026-12-08T14:53:02.509528+00:00",
-          "skor": null,
+          "skor": "1-0",
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
@@ -11281,30 +11281,30 @@
       "pas": 152,
       "degerlendirilen": 420,
       "basari": 77.14,
-      "yetersiz_veri": 199,
+      "yetersiz_veri": 200,
       "gunluk": {
-        "toplam": 0,
+        "toplam": 1,
         "dogru": 0,
         "yanlis": 0,
-        "bekleyen": 0,
+        "bekleyen": 1,
         "pas": 0,
         "degerlendirilen": 0,
         "basari": null
       },
       "haftalik": {
         "toplam": 230,
-        "dogru": 144,
+        "dogru": 143,
         "yanlis": 43,
-        "bekleyen": 1,
+        "bekleyen": 2,
         "pas": 42,
-        "degerlendirilen": 187,
-        "basari": 77.01
+        "degerlendirilen": 186,
+        "basari": 76.88
       },
       "aylik": {
-        "toplam": 532,
+        "toplam": 533,
         "dogru": 324,
         "yanlis": 96,
-        "bekleyen": 3,
+        "bekleyen": 4,
         "pas": 109,
         "degerlendirilen": 420,
         "basari": 77.14
@@ -20155,31 +20155,31 @@
       "pas": 649,
       "degerlendirilen": 62,
       "basari": 56.45,
-      "yetersiz_veri": 199,
+      "yetersiz_veri": 200,
       "gunluk": {
-        "toplam": 0,
+        "toplam": 1,
         "dogru": 0,
         "yanlis": 0,
         "bekleyen": 0,
-        "pas": 0,
+        "pas": 1,
         "degerlendirilen": 0,
         "basari": null
       },
       "haftalik": {
         "toplam": 230,
         "dogru": 13,
-        "yanlis": 14,
+        "yanlis": 13,
         "bekleyen": 0,
-        "pas": 203,
-        "degerlendirilen": 27,
-        "basari": 48.15
+        "pas": 204,
+        "degerlendirilen": 26,
+        "basari": 50.0
       },
       "aylik": {
-        "toplam": 532,
+        "toplam": 533,
         "dogru": 35,
         "yanlis": 27,
         "bekleyen": 0,
-        "pas": 470,
+        "pas": 471,
         "degerlendirilen": 62,
         "basari": 56.45
       },
@@ -28962,50 +28962,50 @@
     },
     "MATRIX X": {
       "toplam": 930,
-      "dogru": 438,
+      "dogru": 439,
       "yanlis": 130,
-      "bekleyen": 221,
+      "bekleyen": 220,
       "pas": 141,
-      "degerlendirilen": 568,
-      "basari": 77.11,
-      "yetersiz_veri": 0,
+      "degerlendirilen": 569,
+      "basari": 77.15,
+      "yetersiz_veri": 1,
       "gunluk": {
-        "toplam": 1,
-        "dogru": 0,
+        "toplam": 9,
+        "dogru": 1,
         "yanlis": 0,
         "bekleyen": 1,
-        "pas": 0,
-        "degerlendirilen": 0,
-        "basari": null
+        "pas": 7,
+        "degerlendirilen": 1,
+        "basari": 100.0
       },
       "haftalik": {
-        "toplam": 293,
+        "toplam": 296,
         "dogru": 188,
         "yanlis": 52,
         "bekleyen": 8,
-        "pas": 45,
+        "pas": 48,
         "degerlendirilen": 240,
         "basari": 78.33
       },
       "aylik": {
-        "toplam": 683,
-        "dogru": 438,
+        "toplam": 691,
+        "dogru": 439,
         "yanlis": 130,
         "bekleyen": 13,
-        "pas": 102,
-        "degerlendirilen": 568,
-        "basari": 77.11
+        "pas": 109,
+        "degerlendirilen": 569,
+        "basari": 77.15
       },
       "cizgiler": {
         "1.5": {
           "toplam": 930,
-          "dogru": 454,
+          "dogru": 455,
           "yanlis": 114,
-          "bekleyen": 221,
+          "bekleyen": 220,
           "pas": 141,
-          "degerlendirilen": 568,
-          "basari": 79.93,
-          "brier": 0.162046
+          "degerlendirilen": 569,
+          "basari": 79.96,
+          "brier": 0.162328
         },
         "2.5": {
           "toplam": 930,
@@ -29015,7 +29015,7 @@
           "pas": 776,
           "degerlendirilen": 112,
           "basari": 71.43,
-          "brier": 0.241116
+          "brier": 0.241267
         },
         "3.5": {
           "toplam": 930,
@@ -29025,7 +29025,7 @@
           "pas": 930,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.229227
+          "brier": 0.22884
         },
         "4.5": {
           "toplam": 930,
@@ -29035,7 +29035,7 @@
           "pas": 930,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.149196
+          "brier": 0.14882
         },
         "5.5": {
           "toplam": 930,
@@ -29045,7 +29045,7 @@
           "pas": 930,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.079438
+          "brier": 0.07921
         },
         "6.5": {
           "toplam": 930,
@@ -29055,10 +29055,10 @@
           "pas": 930,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.035002
+          "brier": 0.034896
         }
       },
-      "brier": 0.149337,
+      "brier": 0.149227,
       "kayitlar": [
         {
           "id": "eng.3|401880728",
@@ -37251,10 +37251,10 @@
           "ev_sahibi": "Vancouver Whitecaps",
           "deplasman": "St. Louis CITY SC",
           "kilit_zamani": "2026-12-09T01:00:53.292198+00:00",
-          "skor": null,
+          "skor": "2-0",
           "secim": "1.5",
           "yuzde": 79.48,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "jpn.1|401877507",
@@ -37263,7 +37263,7 @@
           "ev_sahibi": "Yokohama F. Marinos",
           "deplasman": "V-Varen Nagasaki",
           "kilit_zamani": "2026-12-08T14:53:02.509528+00:00",
-          "skor": null,
+          "skor": "1-0",
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
@@ -40224,50 +40224,50 @@
     },
     "TEMPO X": {
       "toplam": 930,
-      "dogru": 400,
+      "dogru": 401,
       "yanlis": 123,
-      "bekleyen": 224,
+      "bekleyen": 223,
       "pas": 183,
-      "degerlendirilen": 523,
-      "basari": 76.48,
-      "yetersiz_veri": 0,
+      "degerlendirilen": 524,
+      "basari": 76.53,
+      "yetersiz_veri": 1,
       "gunluk": {
-        "toplam": 1,
-        "dogru": 0,
+        "toplam": 9,
+        "dogru": 1,
         "yanlis": 0,
         "bekleyen": 1,
-        "pas": 0,
-        "degerlendirilen": 0,
-        "basari": null
+        "pas": 7,
+        "degerlendirilen": 1,
+        "basari": 100.0
       },
       "haftalik": {
-        "toplam": 293,
+        "toplam": 296,
         "dogru": 169,
         "yanlis": 47,
         "bekleyen": 8,
-        "pas": 69,
+        "pas": 72,
         "degerlendirilen": 216,
         "basari": 78.24
       },
       "aylik": {
-        "toplam": 683,
-        "dogru": 400,
+        "toplam": 691,
+        "dogru": 401,
         "yanlis": 123,
         "bekleyen": 13,
-        "pas": 147,
-        "degerlendirilen": 523,
-        "basari": 76.48
+        "pas": 154,
+        "degerlendirilen": 524,
+        "basari": 76.53
       },
       "cizgiler": {
         "1.5": {
           "toplam": 930,
-          "dogru": 414,
+          "dogru": 415,
           "yanlis": 109,
-          "bekleyen": 224,
+          "bekleyen": 223,
           "pas": 183,
-          "degerlendirilen": 523,
-          "basari": 79.16,
-          "brier": 0.163093
+          "degerlendirilen": 524,
+          "basari": 79.2,
+          "brier": 0.163392
         },
         "2.5": {
           "toplam": 930,
@@ -40277,7 +40277,7 @@
           "pas": 813,
           "degerlendirilen": 84,
           "basari": 67.86,
-          "brier": 0.241685
+          "brier": 0.241788
         },
         "3.5": {
           "toplam": 930,
@@ -40287,7 +40287,7 @@
           "pas": 930,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.229092
+          "brier": 0.228686
         },
         "4.5": {
           "toplam": 930,
@@ -40297,7 +40297,7 @@
           "pas": 930,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.149531
+          "brier": 0.149151
         },
         "5.5": {
           "toplam": 930,
@@ -40307,7 +40307,7 @@
           "pas": 930,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.079493
+          "brier": 0.079266
         },
         "6.5": {
           "toplam": 930,
@@ -40317,10 +40317,10 @@
           "pas": 930,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.034645
+          "brier": 0.034541
         }
       },
-      "brier": 0.14959,
+      "brier": 0.149471,
       "kayitlar": [
         {
           "id": "eng.3|401880728",
@@ -48513,10 +48513,10 @@
           "ev_sahibi": "Vancouver Whitecaps",
           "deplasman": "St. Louis CITY SC",
           "kilit_zamani": "2026-12-09T01:00:53.292198+00:00",
-          "skor": null,
+          "skor": "2-0",
           "secim": "1.5",
           "yuzde": 81.45,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "jpn.1|401877507",
@@ -48525,7 +48525,7 @@
           "ev_sahibi": "Yokohama F. Marinos",
           "deplasman": "V-Varen Nagasaki",
           "kilit_zamani": "2026-12-08T14:53:02.509528+00:00",
-          "skor": null,
+          "skor": "1-0",
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
@@ -51485,104 +51485,104 @@
       ]
     },
     "MERSIN": {
-      "toplam": 930,
-      "dogru": 436,
+      "toplam": 931,
+      "dogru": 437,
       "yanlis": 130,
-      "bekleyen": 220,
-      "pas": 144,
-      "degerlendirilen": 566,
-      "basari": 77.03,
+      "bekleyen": 219,
+      "pas": 145,
+      "degerlendirilen": 567,
+      "basari": 77.07,
       "yetersiz_veri": 0,
       "gunluk": {
-        "toplam": 1,
-        "dogru": 0,
+        "toplam": 9,
+        "dogru": 1,
         "yanlis": 0,
         "bekleyen": 1,
-        "pas": 0,
-        "degerlendirilen": 0,
-        "basari": null
+        "pas": 7,
+        "degerlendirilen": 1,
+        "basari": 100.0
       },
       "haftalik": {
-        "toplam": 293,
+        "toplam": 296,
         "dogru": 188,
         "yanlis": 52,
         "bekleyen": 8,
-        "pas": 45,
+        "pas": 48,
         "degerlendirilen": 240,
         "basari": 78.33
       },
       "aylik": {
-        "toplam": 683,
-        "dogru": 436,
+        "toplam": 691,
+        "dogru": 437,
         "yanlis": 130,
         "bekleyen": 13,
-        "pas": 104,
-        "degerlendirilen": 566,
-        "basari": 77.03
+        "pas": 111,
+        "degerlendirilen": 567,
+        "basari": 77.07
       },
       "cizgiler": {
         "1.5": {
-          "toplam": 930,
-          "dogru": 452,
+          "toplam": 931,
+          "dogru": 453,
           "yanlis": 114,
-          "bekleyen": 220,
-          "pas": 144,
-          "degerlendirilen": 566,
-          "basari": 79.86,
-          "brier": 0.162062
+          "bekleyen": 219,
+          "pas": 145,
+          "degerlendirilen": 567,
+          "basari": 79.89,
+          "brier": 0.162344
         },
         "2.5": {
-          "toplam": 930,
+          "toplam": 931,
           "dogru": 79,
           "yanlis": 32,
           "bekleyen": 42,
-          "pas": 777,
+          "pas": 778,
           "degerlendirilen": 111,
           "basari": 71.17,
-          "brier": 0.241116
+          "brier": 0.241267
         },
         "3.5": {
-          "toplam": 930,
+          "toplam": 931,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 930,
+          "pas": 931,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.229235
+          "brier": 0.228848
         },
         "4.5": {
-          "toplam": 930,
+          "toplam": 931,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 930,
+          "pas": 931,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.149191
+          "brier": 0.148814
         },
         "5.5": {
-          "toplam": 930,
+          "toplam": 931,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 930,
+          "pas": 931,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.079453
+          "brier": 0.079224
         },
         "6.5": {
-          "toplam": 930,
+          "toplam": 931,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 930,
+          "pas": 931,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.034854
+          "brier": 0.034749
         }
       },
-      "brier": 0.149318,
+      "brier": 0.149208,
       "kayitlar": [
         {
           "id": "eng.3|401880728",
@@ -59775,10 +59775,10 @@
           "ev_sahibi": "Vancouver Whitecaps",
           "deplasman": "St. Louis CITY SC",
           "kilit_zamani": "2026-12-09T01:00:53.292198+00:00",
-          "skor": null,
+          "skor": "2-0",
           "secim": "1.5",
           "yuzde": 79.4,
-          "sonuc": "BEKLIYOR"
+          "sonuc": "DOGRU"
         },
         {
           "id": "jpn.1|401877507",
@@ -59787,7 +59787,7 @@
           "ev_sahibi": "Yokohama F. Marinos",
           "deplasman": "V-Varen Nagasaki",
           "kilit_zamani": "2026-12-08T14:53:02.509528+00:00",
-          "skor": null,
+          "skor": "1-0",
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
@@ -62739,6 +62739,18 @@
           "ev_sahibi": "Arouca",
           "deplasman": "Casa Pia",
           "kilit_zamani": "2026-12-12T22:38:42.475186+00:00",
+          "skor": null,
+          "secim": null,
+          "yuzde": null,
+          "sonuc": "PAS"
+        },
+        {
+          "id": "arg.2|401938815",
+          "lig": "arg.2",
+          "tarih": "2026-12-19T23:00:00+00:00",
+          "ev_sahibi": "Deportivo Madryn",
+          "deplasman": "Colón (Santa Fe)",
+          "kilit_zamani": "2026-12-13T10:41:02.253041+00:00",
           "skor": null,
           "secim": null,
           "yuzde": null,

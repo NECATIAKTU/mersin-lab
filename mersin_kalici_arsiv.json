@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V06",
-  "guncelleme": "2026-12-13T03:24:16.378153+00:00",
-  "mac_sayisi": 4082,
+  "guncelleme": "2026-12-13T10:41:01.943687+00:00",
+  "mac_sayisi": 4084,
   "lig_sayisi": 43,
   "maclar": [
     {
@@ -44904,6 +44904,28 @@
       "ev_id": "189",
       "dep_id": "21300",
       "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401938810",
+      "lig": "usa.1",
+      "tarih": "2026-12-13T02:00Z",
+      "ev": "Vancouver Whitecaps",
+      "dep": "St. Louis CITY SC",
+      "ev_id": "9727",
+      "dep_id": "21812",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401877507",
+      "lig": "jpn.1",
+      "tarih": "2026-12-13T04:00Z",
+      "ev": "Yokohama F. Marinos",
+      "dep": "V-Varen Nagasaki",
+      "ev_id": "7116",
+      "dep_id": "19001",
+      "ev_gol": 1,
       "dep_gol": 0
     }
   ]
