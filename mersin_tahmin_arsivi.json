@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V17",
-  "guncelleme": "2026-12-13T14:46:20.701655+00:00",
-  "toplam_mac": 931,
+  "guncelleme": "2026-12-13T15:30:25.982910+00:00",
+  "toplam_mac": 958,
   "maclar": [
     {
       "id": "eng.3|401880728",
@@ -43957,6 +43957,30 @@
       }
     },
     {
+      "id": "usa.1|401938809",
+      "lig": "usa.1",
+      "tarih": "2026-12-19T02:00:00+00:00",
+      "ev_sahibi": "Vancouver Whitecaps",
+      "deplasman": "New England Revolution",
+      "hesaplama_zamani": "2026-12-13T15:30:25.880943+00:00",
+      "kilit_zamani": "2026-12-13T15:30:25.982910+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": null,
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 79.53,
+          "2.5": 59.45,
+          "3.5": 36.43,
+          "4.5": 19.7,
+          "5.5": 9.02,
+          "6.5": 2.73
+        }
+      }
+    },
+    {
       "id": "jpn.1|401877498",
       "lig": "jpn.1",
       "tarih": "2026-12-19T04:00:00+00:00",
@@ -49915,6 +49939,859 @@
           "4.5": 3.42,
           "5.5": 2.09,
           "6.5": 0.24
+        }
+      }
+    },
+    {
+      "id": "tur.1|401888362",
+      "lig": "tur.1",
+      "tarih": "2026-12-20T10:30:00+00:00",
+      "ev_sahibi": "Genclerbirligi",
+      "deplasman": "Çorum FK",
+      "hesaplama_zamani": "2026-12-13T15:30:25.880943+00:00",
+      "kilit_zamani": "2026-12-13T15:30:25.982910+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": -0.1232,
+          "lig_ortalama": 3.125,
+          "takim_ortalama": 2.9
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 81.6,
+          "2.5": 62.02,
+          "3.5": 38.18,
+          "4.5": 21.19,
+          "5.5": 10.73,
+          "6.5": 4.9
+        }
+      }
+    },
+    {
+      "id": "ned.1|401875506",
+      "lig": "ned.1",
+      "tarih": "2026-12-20T11:15:00+00:00",
+      "ev_sahibi": "NEC Nijmegen",
+      "deplasman": "ADO Den Haag",
+      "hesaplama_zamani": "2026-12-13T15:30:25.880943+00:00",
+      "kilit_zamani": "2026-12-13T15:30:25.982910+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": -0.3676,
+          "lig_ortalama": 3.7079646017699117,
+          "takim_ortalama": 3
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 86.9,
+          "2.5": 69.5,
+          "3.5": 50.94,
+          "4.5": 30.24,
+          "5.5": 16.05,
+          "6.5": 8.46
+        }
+      }
+    },
+    {
+      "id": "ind.1|401925383",
+      "lig": "ind.1",
+      "tarih": "2026-12-20T11:30:00+00:00",
+      "ev_sahibi": "Sporting Club Delhi",
+      "deplasman": "Churchill Brothers",
+      "hesaplama_zamani": "2026-12-13T15:30:25.880943+00:00",
+      "kilit_zamani": "2026-12-13T15:30:25.982910+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": null,
+        "MATRIX X": {
+          "1.5": 80.03,
+          "2.5": 58.12,
+          "3.5": 36.37,
+          "4.5": 20.23,
+          "5.5": 8.36,
+          "6.5": 5.69
+        },
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 80.02,
+          "2.5": 58.12,
+          "3.5": 36.37,
+          "4.5": 20.25,
+          "5.5": 8.62,
+          "6.5": 5.73
+        }
+      }
+    },
+    {
+      "id": "ita.1|401874836",
+      "lig": "ita.1",
+      "tarih": "2026-12-20T11:30:00+00:00",
+      "ev_sahibi": "Fiorentina",
+      "deplasman": "Bologna",
+      "hesaplama_zamani": "2026-12-13T15:30:25.880943+00:00",
+      "kilit_zamani": "2026-12-13T15:30:25.982910+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.045,
+          "lig_ortalama": 3.1194029850746268,
+          "takim_ortalama": 3.2
+        },
+        "MATRIX X": {
+          "1.5": 81.55,
+          "2.5": 59.76,
+          "3.5": 35.7,
+          "4.5": 19.37,
+          "5.5": 9.84,
+          "6.5": 4.02
+        },
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 81.53,
+          "2.5": 59.75,
+          "3.5": 35.72,
+          "4.5": 19.38,
+          "5.5": 9.89,
+          "6.5": 4.04
+        }
+      }
+    },
+    {
+      "id": "eng.5|401889138",
+      "lig": "eng.5",
+      "tarih": "2026-12-20T12:00:00+00:00",
+      "ev_sahibi": "FC Halifax Town",
+      "deplasman": "Solihull Moors",
+      "hesaplama_zamani": "2026-12-13T15:30:25.880943+00:00",
+      "kilit_zamani": "2026-12-13T15:30:25.982910+00:00",
+      "motorlar": {
+        "PUSULA X": {
+          "1.5": 84.93,
+          "2.5": 63.47,
+          "3.5": 38.36,
+          "4.5": 20.09,
+          "5.5": 8.68,
+          "6.5": 2.74
+        },
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.1406,
+          "lig_ortalama": 3.17351598173516,
+          "takim_ortalama": 3.4
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 83.67,
+          "2.5": 62.68,
+          "3.5": 39.48,
+          "4.5": 21.48,
+          "5.5": 10.02,
+          "6.5": 3.95
+        }
+      }
+    },
+    {
+      "id": "sco.1|401878308",
+      "lig": "sco.1",
+      "tarih": "2026-12-20T12:00:00+00:00",
+      "ev_sahibi": "Aberdeen",
+      "deplasman": "Celtic",
+      "hesaplama_zamani": "2026-12-13T15:30:25.880943+00:00",
+      "kilit_zamani": "2026-12-13T15:30:25.982910+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": -0.1533,
+          "lig_ortalama": 3.1648351648351647,
+          "takim_ortalama": 2.9
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 80.65,
+          "2.5": 60.19,
+          "3.5": 35.44,
+          "4.5": 18.11,
+          "5.5": 8.15,
+          "6.5": 3.71
+        }
+      }
+    },
+    {
+      "id": "bel.1|401878910",
+      "lig": "bel.1",
+      "tarih": "2026-12-20T12:30:00+00:00",
+      "ev_sahibi": "Standard Liege",
+      "deplasman": "Anderlecht",
+      "hesaplama_zamani": "2026-12-13T15:30:25.880943+00:00",
+      "kilit_zamani": "2026-12-13T15:30:25.982910+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": -0.5087,
+          "lig_ortalama": 3.1020408163265305,
+          "takim_ortalama": 2.2
+        },
+        "MATRIX X": {
+          "1.5": 78.71,
+          "2.5": 58.11,
+          "3.5": 35.69,
+          "4.5": 18.25,
+          "5.5": 8.93,
+          "6.5": 3.43
+        },
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 78.64,
+          "2.5": 58.08,
+          "3.5": 35.77,
+          "4.5": 18.35,
+          "5.5": 9.13,
+          "6.5": 3.52
+        }
+      }
+    },
+    {
+      "id": "ger.2|401885016",
+      "lig": "ger.2",
+      "tarih": "2026-12-20T12:30:00+00:00",
+      "ev_sahibi": "SV Darmstadt 98",
+      "deplasman": "SpVgg Greuther Fürth",
+      "hesaplama_zamani": "2026-12-13T15:30:25.880943+00:00",
+      "kilit_zamani": "2026-12-13T15:30:25.982910+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": -0.0824,
+          "lig_ortalama": 2.9473684210526314,
+          "takim_ortalama": 2.8
+        },
+        "MATRIX X": null,
+        "TEMPO X": {
+          "1.5": 78.03,
+          "2.5": 55.6,
+          "3.5": 34.13,
+          "4.5": 18.29,
+          "5.5": 8.69,
+          "6.5": 3.71
+        },
+        "MERSIN": {
+          "1.5": 79.01,
+          "2.5": 57.19,
+          "3.5": 32.92,
+          "4.5": 16.01,
+          "5.5": 8.42,
+          "6.5": 4.3
+        }
+      }
+    },
+    {
+      "id": "ger.2|401885017",
+      "lig": "ger.2",
+      "tarih": "2026-12-20T12:30:00+00:00",
+      "ev_sahibi": "Hannover 96",
+      "deplasman": "Kaiserslautern",
+      "hesaplama_zamani": "2026-12-13T15:30:25.880943+00:00",
+      "kilit_zamani": "2026-12-13T15:30:25.982910+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": -0.1942,
+          "lig_ortalama": 2.9473684210526314,
+          "takim_ortalama": 2.6
+        },
+        "MATRIX X": null,
+        "TEMPO X": {
+          "1.5": 78.03,
+          "2.5": 55.6,
+          "3.5": 34.13,
+          "4.5": 18.29,
+          "5.5": 8.69,
+          "6.5": 3.71
+        },
+        "MERSIN": {
+          "1.5": 78.72,
+          "2.5": 56.77,
+          "3.5": 32.51,
+          "4.5": 15.72,
+          "5.5": 8.25,
+          "6.5": 4.22
+        }
+      }
+    },
+    {
+      "id": "ger.2|401885018",
+      "lig": "ger.2",
+      "tarih": "2026-12-20T12:30:00+00:00",
+      "ev_sahibi": "1. FC Heidenheim 1846",
+      "deplasman": "TSV Eintracht Braunschweig",
+      "hesaplama_zamani": "2026-12-13T15:30:25.880943+00:00",
+      "kilit_zamani": "2026-12-13T15:30:25.982910+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": -0.4177,
+          "lig_ortalama": 2.9473684210526314,
+          "takim_ortalama": 2.2
+        },
+        "MATRIX X": null,
+        "TEMPO X": {
+          "1.5": 78.03,
+          "2.5": 55.6,
+          "3.5": 34.13,
+          "4.5": 18.29,
+          "5.5": 8.69,
+          "6.5": 3.71
+        },
+        "MERSIN": {
+          "1.5": 78.82,
+          "2.5": 56.92,
+          "3.5": 32.66,
+          "4.5": 15.82,
+          "5.5": 8.31,
+          "6.5": 4.25
+        }
+      }
+    },
+    {
+      "id": "eng.4|401881215",
+      "lig": "eng.4",
+      "tarih": "2026-12-20T13:00:00+00:00",
+      "ev_sahibi": "Colchester United",
+      "deplasman": "Fleetwood Town",
+      "hesaplama_zamani": "2026-12-13T15:30:25.880943+00:00",
+      "kilit_zamani": "2026-12-13T15:30:25.982910+00:00",
+      "motorlar": {
+        "PUSULA X": {
+          "1.5": 77.61,
+          "2.5": 49.25,
+          "3.5": 31.84,
+          "4.5": 16.42,
+          "5.5": 5.97,
+          "6.5": 0.5
+        },
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": -0.1521,
+          "lig_ortalama": 2.746268656716418,
+          "takim_ortalama": 2.5
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 75.92,
+          "2.5": 50.13,
+          "3.5": 29.64,
+          "4.5": 14.59,
+          "5.5": 5.76,
+          "6.5": 1.53
+        }
+      }
+    },
+    {
+      "id": "esp.1|401882759",
+      "lig": "esp.1",
+      "tarih": "2026-12-20T13:00:00+00:00",
+      "ev_sahibi": "Rayo Vallecano",
+      "deplasman": "Málaga",
+      "hesaplama_zamani": "2026-12-13T15:30:25.880943+00:00",
+      "kilit_zamani": "2026-12-13T15:30:25.982910+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": {
+          "1.5": 81.61,
+          "2.5": 60.0,
+          "3.5": 37.64,
+          "4.5": 20.28,
+          "5.5": 9.49,
+          "6.5": 3.91
+        },
+        "RADAR X": {
+          "sapma": -0.1116,
+          "lig_ortalama": 3.129496402877698,
+          "takim_ortalama": 2.9
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 79.11,
+          "2.5": 58.63,
+          "3.5": 37.07,
+          "4.5": 22.23,
+          "5.5": 11.46,
+          "6.5": 6.15
+        }
+      }
+    },
+    {
+      "id": "esp.2|401882287",
+      "lig": "esp.2",
+      "tarih": "2026-12-20T13:00:00+00:00",
+      "ev_sahibi": "Albacete",
+      "deplasman": "Mallorca",
+      "hesaplama_zamani": "2026-12-13T15:30:25.880943+00:00",
+      "kilit_zamani": "2026-12-13T15:30:25.982910+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": {
+          "1.5": 66.95,
+          "2.5": 40.44,
+          "3.5": 20.1,
+          "4.5": 8.39,
+          "5.5": 3.01,
+          "6.5": 0.94
+        },
+        "RADAR X": {
+          "sapma": -0.4655,
+          "lig_ortalama": 2.7588235294117647,
+          "takim_ortalama": 2
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 73.4,
+          "2.5": 47.7,
+          "3.5": 27.64,
+          "4.5": 12.96,
+          "5.5": 4.62,
+          "6.5": 1.66
+        }
+      }
+    },
+    {
+      "id": "tur.1|401888214",
+      "lig": "tur.1",
+      "tarih": "2026-12-20T13:00:00+00:00",
+      "ev_sahibi": "Samsunspor",
+      "deplasman": "Gaziantep FK",
+      "hesaplama_zamani": "2026-12-13T15:30:25.880943+00:00",
+      "kilit_zamani": "2026-12-13T15:30:25.982910+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": -0.2327,
+          "lig_ortalama": 3.125,
+          "takim_ortalama": 2.7
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 80.68,
+          "2.5": 60.58,
+          "3.5": 36.67,
+          "4.5": 20.0,
+          "5.5": 9.98,
+          "6.5": 4.5
+        }
+      }
+    },
+    {
+      "id": "ned.1|401875504",
+      "lig": "ned.1",
+      "tarih": "2026-12-20T13:30:00+00:00",
+      "ev_sahibi": "SC Cambuur",
+      "deplasman": "FC Groningen",
+      "hesaplama_zamani": "2026-12-13T15:30:25.880943+00:00",
+      "kilit_zamani": "2026-12-13T15:30:25.982910+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.3074,
+          "lig_ortalama": 3.7079646017699117,
+          "takim_ortalama": 4.3
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 88.22,
+          "2.5": 71.96,
+          "3.5": 53.98,
+          "4.5": 33.07,
+          "5.5": 18.15,
+          "6.5": 9.77
+        }
+      }
+    },
+    {
+      "id": "ned.1|401875509",
+      "lig": "ned.1",
+      "tarih": "2026-12-20T13:30:00+00:00",
+      "ev_sahibi": "Feyenoord Rotterdam",
+      "deplasman": "FC Twente",
+      "hesaplama_zamani": "2026-12-13T15:30:25.880943+00:00",
+      "kilit_zamani": "2026-12-13T15:30:25.982910+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": -0.108,
+          "lig_ortalama": 3.7079646017699117,
+          "takim_ortalama": 3.5
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 87.55,
+          "2.5": 70.68,
+          "3.5": 52.35,
+          "4.5": 31.51,
+          "5.5": 16.96,
+          "6.5": 9.01
+        }
+      }
+    },
+    {
+      "id": "eng.1|401878738",
+      "lig": "eng.1",
+      "tarih": "2026-12-20T14:00:00+00:00",
+      "ev_sahibi": "Sunderland",
+      "deplasman": "Crystal Palace",
+      "hesaplama_zamani": "2026-12-13T15:30:25.880943+00:00",
+      "kilit_zamani": "2026-12-13T15:30:25.982910+00:00",
+      "motorlar": {
+        "PUSULA X": {
+          "1.5": 77.61,
+          "2.5": 47.01,
+          "3.5": 31.34,
+          "4.5": 14.93,
+          "5.5": 5.22,
+          "6.5": 2.99
+        },
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.0404,
+          "lig_ortalama": 2.7313432835820897,
+          "takim_ortalama": 2.8
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 75.68,
+          "2.5": 49.29,
+          "3.5": 29.58,
+          "4.5": 14.31,
+          "5.5": 5.71,
+          "6.5": 2.49
+        }
+      }
+    },
+    {
+      "id": "eng.1|401878739",
+      "lig": "eng.1",
+      "tarih": "2026-12-20T14:00:00+00:00",
+      "ev_sahibi": "Brighton & Hove Albion",
+      "deplasman": "Ipswich Town",
+      "hesaplama_zamani": "2026-12-13T15:30:25.880943+00:00",
+      "kilit_zamani": "2026-12-13T15:30:25.982910+00:00",
+      "motorlar": {
+        "PUSULA X": {
+          "1.5": 77.61,
+          "2.5": 47.01,
+          "3.5": 31.34,
+          "4.5": 14.93,
+          "5.5": 5.22,
+          "6.5": 2.99
+        },
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.0992,
+          "lig_ortalama": 2.7313432835820897,
+          "takim_ortalama": 2.9
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 77.03,
+          "2.5": 51.17,
+          "3.5": 31.33,
+          "4.5": 15.53,
+          "5.5": 6.39,
+          "6.5": 2.81
+        }
+      }
+    },
+    {
+      "id": "eng.1|401879198",
+      "lig": "eng.1",
+      "tarih": "2026-12-20T14:00:00+00:00",
+      "ev_sahibi": "Nottingham Forest",
+      "deplasman": "Everton",
+      "hesaplama_zamani": "2026-12-13T15:30:25.880943+00:00",
+      "kilit_zamani": "2026-12-13T15:30:25.982910+00:00",
+      "motorlar": {
+        "PUSULA X": {
+          "1.5": 77.61,
+          "2.5": 47.01,
+          "3.5": 31.34,
+          "4.5": 14.93,
+          "5.5": 5.22,
+          "6.5": 2.99
+        },
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": -0.1361,
+          "lig_ortalama": 2.7313432835820897,
+          "takim_ortalama": 2.5
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 74.37,
+          "2.5": 47.6,
+          "3.5": 28.14,
+          "4.5": 13.38,
+          "5.5": 5.23,
+          "6.5": 2.28
+        }
+      }
+    },
+    {
+      "id": "eng.5|401889137",
+      "lig": "eng.5",
+      "tarih": "2026-12-20T14:00:00+00:00",
+      "ev_sahibi": "Wealdstone",
+      "deplasman": "Barrow",
+      "hesaplama_zamani": "2026-12-13T15:30:25.880943+00:00",
+      "kilit_zamani": "2026-12-13T15:30:25.982910+00:00",
+      "motorlar": {
+        "PUSULA X": {
+          "1.5": 84.93,
+          "2.5": 63.47,
+          "3.5": 38.36,
+          "4.5": 20.09,
+          "5.5": 8.68,
+          "6.5": 2.74
+        },
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.389,
+          "lig_ortalama": 3.17351598173516,
+          "takim_ortalama": 3.8
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 83.98,
+          "2.5": 63.18,
+          "3.5": 40.03,
+          "4.5": 21.94,
+          "5.5": 10.32,
+          "6.5": 4.11
+        }
+      }
+    },
+    {
+      "id": "ind.1|401925382",
+      "lig": "ind.1",
+      "tarih": "2026-12-20T14:00:00+00:00",
+      "ev_sahibi": "Odisha FC",
+      "deplasman": "Kerala Blasters FC",
+      "hesaplama_zamani": "2026-12-13T15:30:25.880943+00:00",
+      "kilit_zamani": "2026-12-13T15:30:25.982910+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": null,
+        "MATRIX X": {
+          "1.5": 80.03,
+          "2.5": 58.12,
+          "3.5": 36.37,
+          "4.5": 20.23,
+          "5.5": 8.36,
+          "6.5": 5.69
+        },
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 80.02,
+          "2.5": 58.12,
+          "3.5": 36.37,
+          "4.5": 20.25,
+          "5.5": 8.62,
+          "6.5": 5.73
+        }
+      }
+    },
+    {
+      "id": "ita.1|401874785",
+      "lig": "ita.1",
+      "tarih": "2026-12-20T14:00:00+00:00",
+      "ev_sahibi": "Torino",
+      "deplasman": "Cagliari",
+      "hesaplama_zamani": "2026-12-13T15:30:25.880943+00:00",
+      "kilit_zamani": "2026-12-13T15:30:25.982910+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.2685,
+          "lig_ortalama": 3.1194029850746268,
+          "takim_ortalama": 3.6
+        },
+        "MATRIX X": {
+          "1.5": 82.22,
+          "2.5": 60.8,
+          "3.5": 36.77,
+          "4.5": 20.19,
+          "5.5": 10.4,
+          "6.5": 4.31
+        },
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 82.21,
+          "2.5": 60.8,
+          "3.5": 36.8,
+          "4.5": 20.22,
+          "5.5": 10.41,
+          "6.5": 4.31
+        }
+      }
+    },
+    {
+      "id": "ita.1|401875118",
+      "lig": "ita.1",
+      "tarih": "2026-12-20T14:00:00+00:00",
+      "ev_sahibi": "Venezia",
+      "deplasman": "Monza",
+      "hesaplama_zamani": "2026-12-13T15:30:25.880943+00:00",
+      "kilit_zamani": "2026-12-13T15:30:25.982910+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": -0.0667,
+          "lig_ortalama": 3.1194029850746268,
+          "takim_ortalama": 3
+        },
+        "MATRIX X": {
+          "1.5": 81.98,
+          "2.5": 60.43,
+          "3.5": 36.39,
+          "4.5": 19.9,
+          "5.5": 10.2,
+          "6.5": 4.2
+        },
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 81.98,
+          "2.5": 60.43,
+          "3.5": 36.42,
+          "4.5": 19.92,
+          "5.5": 10.22,
+          "6.5": 4.21
+        }
+      }
+    },
+    {
+      "id": "ita.2|401899486",
+      "lig": "ita.2",
+      "tarih": "2026-12-20T14:00:00+00:00",
+      "ev_sahibi": "Catanzaro",
+      "deplasman": "Arezzo",
+      "hesaplama_zamani": "2026-12-13T15:30:25.880943+00:00",
+      "kilit_zamani": "2026-12-13T15:30:25.982910+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.4302,
+          "lig_ortalama": 2.703225806451613,
+          "takim_ortalama": 3.3
+        },
+        "MATRIX X": {
+          "1.5": 78.6,
+          "2.5": 51.82,
+          "3.5": 29.65,
+          "4.5": 13.34,
+          "5.5": 5.13,
+          "6.5": 1.56
+        },
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 78.47,
+          "2.5": 51.81,
+          "3.5": 29.7,
+          "4.5": 13.55,
+          "5.5": 5.4,
+          "6.5": 1.84
+        }
+      }
+    },
+    {
+      "id": "ger.1|401884697",
+      "lig": "ger.1",
+      "tarih": "2026-12-20T14:30:00+00:00",
+      "ev_sahibi": "SC Freiburg",
+      "deplasman": "VfB Stuttgart",
+      "hesaplama_zamani": "2026-12-13T15:30:25.880943+00:00",
+      "kilit_zamani": "2026-12-13T15:30:25.982910+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": -0.195,
+          "lig_ortalama": 3.482456140350877,
+          "takim_ortalama": 3.1
+        },
+        "MATRIX X": null,
+        "TEMPO X": {
+          "1.5": 84.87,
+          "2.5": 66.22,
+          "3.5": 45.44,
+          "4.5": 27.58,
+          "5.5": 14.97,
+          "6.5": 7.34
+        },
+        "MERSIN": {
+          "1.5": 84.06,
+          "2.5": 68.22,
+          "3.5": 47.98,
+          "4.5": 28.11,
+          "5.5": 14.5,
+          "6.5": 7.31
+        }
+      }
+    },
+    {
+      "id": "sco.1|401878304",
+      "lig": "sco.1",
+      "tarih": "2026-12-20T14:30:00+00:00",
+      "ev_sahibi": "Rangers",
+      "deplasman": "Heart of Midlothian",
+      "hesaplama_zamani": "2026-12-13T15:30:25.880943+00:00",
+      "kilit_zamani": "2026-12-13T15:30:25.982910+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.7151,
+          "lig_ortalama": 3.1648351648351647,
+          "takim_ortalama": 4.4
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 83.46,
+          "2.5": 64.54,
+          "3.5": 39.95,
+          "4.5": 21.62,
+          "5.5": 10.35,
+          "6.5": 4.86
         }
       }
     }
