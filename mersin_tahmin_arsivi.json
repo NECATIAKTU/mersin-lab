@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V17",
-  "guncelleme": "2026-12-13T15:42:39.196255+00:00",
-  "toplam_mac": 958,
+  "guncelleme": "2026-12-14T03:53:45.700813+00:00",
+  "toplam_mac": 965,
   "maclar": [
     {
       "id": "eng.3|401880728",
@@ -50792,6 +50792,230 @@
           "4.5": 21.62,
           "5.5": 10.35,
           "6.5": 4.86
+        }
+      }
+    },
+    {
+      "id": "bel.1|401878909",
+      "lig": "bel.1",
+      "tarih": "2026-12-20T15:00:00+00:00",
+      "ev_sahibi": "Sint-Truidense",
+      "deplasman": "KV Kortrijk",
+      "hesaplama_zamani": "2026-12-14T03:53:45.544610+00:00",
+      "kilit_zamani": "2026-12-14T03:53:45.700813+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.1047,
+          "lig_ortalama": 3.1176470588235294,
+          "takim_ortalama": 3.3
+        },
+        "MATRIX X": {
+          "1.5": 80.65,
+          "2.5": 61.01,
+          "3.5": 38.25,
+          "4.5": 19.78,
+          "5.5": 9.95,
+          "6.5": 3.94
+        },
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 80.6,
+          "2.5": 61.0,
+          "3.5": 38.25,
+          "4.5": 19.79,
+          "5.5": 9.96,
+          "6.5": 3.94
+        }
+      }
+    },
+    {
+      "id": "gre.1|401896704",
+      "lig": "gre.1",
+      "tarih": "2026-12-20T15:00:00+00:00",
+      "ev_sahibi": "Olympiacos",
+      "deplasman": "Panetolikos",
+      "hesaplama_zamani": "2026-12-14T03:53:45.544610+00:00",
+      "kilit_zamani": "2026-12-14T03:53:45.700813+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.3743,
+          "lig_ortalama": 2.7191011235955056,
+          "takim_ortalama": 3.3
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 78.25,
+          "2.5": 52.66,
+          "3.5": 29.6,
+          "4.5": 14.34,
+          "5.5": 5.51,
+          "6.5": 2.4
+        }
+      }
+    },
+    {
+      "id": "esp.1|401882764",
+      "lig": "esp.1",
+      "tarih": "2026-12-20T15:15:00+00:00",
+      "ev_sahibi": "Celta Vigo",
+      "deplasman": "Atlético Madrid",
+      "hesaplama_zamani": "2026-12-14T03:53:45.544610+00:00",
+      "kilit_zamani": "2026-12-14T03:53:45.700813+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": {
+          "1.5": 78.62,
+          "2.5": 55.52,
+          "3.5": 33.15,
+          "4.5": 16.91,
+          "5.5": 7.47,
+          "6.5": 2.9
+        },
+        "RADAR X": {
+          "sapma": -0.3104,
+          "lig_ortalama": 3.132867132867133,
+          "takim_ortalama": 2.5
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 78.43,
+          "2.5": 57.15,
+          "3.5": 35.74,
+          "4.5": 21.1,
+          "5.5": 10.63,
+          "6.5": 5.69
+        }
+      }
+    },
+    {
+      "id": "esp.2|401883080",
+      "lig": "esp.2",
+      "tarih": "2026-12-20T15:15:00+00:00",
+      "ev_sahibi": "Tenerife",
+      "deplasman": "Real Oviedo",
+      "hesaplama_zamani": "2026-12-14T03:53:45.544610+00:00",
+      "kilit_zamani": "2026-12-14T03:53:45.700813+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": {
+          "1.5": 73.35,
+          "2.5": 48.28,
+          "3.5": 26.5,
+          "4.5": 12.32,
+          "5.5": 4.94,
+          "6.5": 1.73
+        },
+        "RADAR X": {
+          "sapma": -0.2012,
+          "lig_ortalama": 2.7314285714285713,
+          "takim_ortalama": 2.4
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 75.02,
+          "2.5": 49.99,
+          "3.5": 29.45,
+          "4.5": 14.17,
+          "5.5": 5.15,
+          "6.5": 1.87
+        }
+      }
+    },
+    {
+      "id": "gre.1|401896801",
+      "lig": "gre.1",
+      "tarih": "2026-12-20T15:30:00+00:00",
+      "ev_sahibi": "Panathinaikos",
+      "deplasman": "Iraklis",
+      "hesaplama_zamani": "2026-12-14T03:53:45.544610+00:00",
+      "kilit_zamani": "2026-12-14T03:53:45.700813+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.181,
+          "lig_ortalama": 2.7191011235955056,
+          "takim_ortalama": 3
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 77.95,
+          "2.5": 52.22,
+          "3.5": 29.19,
+          "4.5": 14.04,
+          "5.5": 5.34,
+          "6.5": 2.32
+        }
+      }
+    },
+    {
+      "id": "por.1|401885361",
+      "lig": "por.1",
+      "tarih": "2026-12-20T15:30:00+00:00",
+      "ev_sahibi": "C.D. Nacional",
+      "deplasman": "Moreirense",
+      "hesaplama_zamani": "2026-12-14T03:53:45.544610+00:00",
+      "kilit_zamani": "2026-12-14T03:53:45.700813+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": {
+          "1.5": 77.21,
+          "2.5": 53.5,
+          "3.5": 31.22,
+          "4.5": 15.53,
+          "5.5": 6.68,
+          "6.5": 2.52
+        },
+        "RADAR X": {
+          "sapma": 0.1917,
+          "lig_ortalama": 2.71,
+          "takim_ortalama": 3
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 75.51,
+          "2.5": 53.79,
+          "3.5": 31.01,
+          "4.5": 13.79,
+          "5.5": 4.81,
+          "6.5": 1.54
+        }
+      }
+    },
+    {
+      "id": "ned.1|401875507",
+      "lig": "ned.1",
+      "tarih": "2026-12-20T15:45:00+00:00",
+      "ev_sahibi": "Go Ahead Eagles",
+      "deplasman": "Ajax Amsterdam",
+      "hesaplama_zamani": "2026-12-14T03:53:45.544610+00:00",
+      "kilit_zamani": "2026-12-14T03:53:45.700813+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.1852,
+          "lig_ortalama": 3.7203389830508473,
+          "takim_ortalama": 4.1
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 87.14,
+          "2.5": 70.85,
+          "3.5": 52.94,
+          "4.5": 32.78,
+          "5.5": 18.16,
+          "6.5": 10.05
         }
       }
     }
