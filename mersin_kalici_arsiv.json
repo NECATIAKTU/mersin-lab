@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V06",
-  "guncelleme": "2026-12-14T15:16:34.762052+00:00",
-  "mac_sayisi": 4243,
+  "guncelleme": "2026-12-15T11:36:00.088267+00:00",
+  "mac_sayisi": 4255,
   "lig_sayisi": 47,
   "maclar": [
     {
@@ -46676,6 +46676,138 @@
       "dep_id": "7259",
       "ev_gol": 2,
       "dep_gol": 1
+    },
+    {
+      "id": "401925388",
+      "lig": "ind.1",
+      "tarih": "2026-12-14T14:00Z",
+      "ev": "Kerala Blasters FC",
+      "dep": "Punjab FC",
+      "ev_id": "17997",
+      "dep_id": "18894",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401896711",
+      "lig": "gre.1",
+      "tarih": "2026-12-14T17:00Z",
+      "ev": "Kifisia",
+      "dep": "OFI Crete",
+      "ev_id": "21969",
+      "dep_id": "1010",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401888228",
+      "lig": "tur.1",
+      "tarih": "2026-12-14T17:00Z",
+      "ev": "Gaziantep FK",
+      "dep": "Besiktas",
+      "ev_id": "20070",
+      "dep_id": "1895",
+      "ev_gol": 1,
+      "dep_gol": 3
+    },
+    {
+      "id": "401875032",
+      "lig": "ita.1",
+      "tarih": "2026-12-14T17:30Z",
+      "ev": "Atalanta",
+      "dep": "Genoa",
+      "ev_id": "105",
+      "dep_id": "3263",
+      "ev_gol": 3,
+      "dep_gol": 0
+    },
+    {
+      "id": "401875828",
+      "lig": "ned.2",
+      "tarih": "2026-12-14T19:00Z",
+      "ev": "FC Emmen",
+      "dep": "Helmond Sport",
+      "ev_id": "3707",
+      "dep_id": "3775",
+      "ev_gol": 2,
+      "dep_gol": 3
+    },
+    {
+      "id": "401876062",
+      "lig": "ned.2",
+      "tarih": "2026-12-14T19:00Z",
+      "ev": "FC Volendam",
+      "dep": "FC Eindhoven",
+      "ev_id": "2727",
+      "dep_id": "3732",
+      "ev_gol": 4,
+      "dep_gol": 0
+    },
+    {
+      "id": "401882289",
+      "lig": "esp.2",
+      "tarih": "2026-12-14T19:30Z",
+      "ev": "Eldense",
+      "dep": "FC Andorra",
+      "ev_id": "7320",
+      "dep_id": "20179",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401876665",
+      "lig": "fra.2",
+      "tarih": "2026-12-14T19:45Z",
+      "ev": "Sochaux",
+      "dep": "Montpellier",
+      "ev_id": "272",
+      "dep_id": "274",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401874783",
+      "lig": "ita.1",
+      "tarih": "2026-12-14T19:45Z",
+      "ev": "Juventus",
+      "dep": "Monza",
+      "ev_id": "111",
+      "dep_id": "4007",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401879205",
+      "lig": "eng.1",
+      "tarih": "2026-12-14T20:00Z",
+      "ev": "Hull City",
+      "dep": "Tottenham Hotspur",
+      "ev_id": "306",
+      "dep_id": "367",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401882772",
+      "lig": "esp.1",
+      "tarih": "2026-12-14T20:00Z",
+      "ev": "Espanyol",
+      "dep": "Celta Vigo",
+      "ev_id": "88",
+      "dep_id": "85",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401885368",
+      "lig": "por.1",
+      "tarih": "2026-12-14T20:15Z",
+      "ev": "Benfica",
+      "dep": "Braga",
+      "ev_id": "1929",
+      "dep_id": "2994",
+      "ev_gol": 3,
+      "dep_gol": 2
     }
   ]
 }
