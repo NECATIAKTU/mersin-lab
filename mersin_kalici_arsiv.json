@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V06",
-  "guncelleme": "2026-12-15T11:36:00.088267+00:00",
-  "mac_sayisi": 4255,
+  "guncelleme": "2026-12-16T04:12:49.479597+00:00",
+  "mac_sayisi": 4268,
   "lig_sayisi": 47,
   "maclar": [
     {
@@ -46808,6 +46808,149 @@
       "dep_id": "2994",
       "ev_gol": 3,
       "dep_gol": 2
+    },
+    {
+      "id": "401892157",
+      "lig": "aus.1",
+      "tarih": "2026-12-15T08:30Z",
+      "ev": "Adelaide United FC",
+      "dep": "Brisbane Roar FC",
+      "ev_id": "5321",
+      "dep_id": "5326",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401900851",
+      "lig": "ksa.1",
+      "tarih": "2026-12-15T14:50Z",
+      "ev": "Al Hazem",
+      "dep": "Al Qadsiah",
+      "ev_id": "21964",
+      "dep_id": "22022",
+      "ev_gol": 1,
+      "dep_gol": 6
+    },
+    {
+      "id": "401900854",
+      "lig": "ksa.1",
+      "tarih": "2026-12-15T17:00Z",
+      "ev": "Al Ahli",
+      "dep": "Al Ettifaq",
+      "ev_id": "8346",
+      "dep_id": "8363",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "401901987",
+      "lig": "rsa.1",
+      "tarih": "2026-12-15T17:30Z",
+      "ev": "Kaizer Chiefs",
+      "dep": "TS Galaxy FC",
+      "ev_id": "7081",
+      "dep_id": "19298",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401901988",
+      "lig": "rsa.1",
+      "tarih": "2026-12-15T17:30Z",
+      "ev": "Durban City",
+      "dep": "Marumo Gallants",
+      "ev_id": "22348",
+      "dep_id": "13317",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
+      "id": "401901989",
+      "lig": "rsa.1",
+      "tarih": "2026-12-15T17:30Z",
+      "ev": "Stellenbosch",
+      "dep": "Milford FC",
+      "ev_id": "18615",
+      "dep_id": "21990",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401901991",
+      "lig": "rsa.1",
+      "tarih": "2026-12-15T17:30Z",
+      "ev": "Kruger United",
+      "dep": "Siwelele",
+      "ev_id": "22350",
+      "dep_id": "131361",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401901992",
+      "lig": "rsa.1",
+      "tarih": "2026-12-15T17:30Z",
+      "ev": "Chippa United",
+      "dep": "AmaZulu",
+      "ev_id": "11913",
+      "dep_id": "7079",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401880818",
+      "lig": "eng.3",
+      "tarih": "2026-12-15T19:45Z",
+      "ev": "Peterborough United",
+      "dep": "Notts County",
+      "ev_id": "342",
+      "dep_id": "340",
+      "ev_gol": 1,
+      "dep_gol": 4
+    },
+    {
+      "id": "401880825",
+      "lig": "eng.3",
+      "tarih": "2026-12-15T19:45Z",
+      "ev": "Barnsley",
+      "dep": "Milton Keynes Dons",
+      "ev_id": "397",
+      "dep_id": "390",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401880836",
+      "lig": "eng.3",
+      "tarih": "2026-12-15T19:45Z",
+      "ev": "Doncaster Rovers",
+      "dep": "Oxford United",
+      "ev_id": "279",
+      "dep_id": "311",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401881345",
+      "lig": "eng.4",
+      "tarih": "2026-12-15T19:45Z",
+      "ev": "Colchester United",
+      "dep": "Port Vale",
+      "ev_id": "339",
+      "dep_id": "348",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401878520",
+      "lig": "sco.2",
+      "tarih": "2026-12-15T19:45Z",
+      "ev": "Dunfermline Athletic",
+      "dep": "Greenock Morton",
+      "ev_id": "265",
+      "dep_id": "411",
+      "ev_gol": 1,
+      "dep_gol": 0
     }
   ]
 }

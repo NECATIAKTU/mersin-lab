@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V17",
-  "guncelleme": "2026-12-15T11:36:00.520093+00:00",
-  "toplam_mac": 988,
+  "guncelleme": "2026-12-16T04:12:49.948931+00:00",
+  "toplam_mac": 996,
   "maclar": [
     {
       "id": "eng.3|401880728",
@@ -51785,6 +51785,271 @@
           "4.5": 10.36,
           "5.5": 4.6,
           "6.5": 2.68
+        }
+      }
+    },
+    {
+      "id": "ksa.1|401900903",
+      "lig": "ksa.1",
+      "tarih": "2026-12-21T17:00:00+00:00",
+      "ev_sahibi": "Al Ittihad",
+      "deplasman": "Al Shabab",
+      "hesaplama_zamani": "2026-12-16T04:12:49.838449+00:00",
+      "kilit_zamani": "2026-12-16T04:12:49.948931+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": null,
+        "MATRIX X": null,
+        "TEMPO X": {
+          "1.5": 77.71,
+          "2.5": 54.97,
+          "3.5": 33.36,
+          "4.5": 17.59,
+          "5.5": 8.19,
+          "6.5": 3.41
+        },
+        "MERSIN": {
+          "1.5": 77.09,
+          "2.5": 56.9,
+          "3.5": 35.8,
+          "4.5": 13.21,
+          "5.5": 7.03,
+          "6.5": 4.65
+        }
+      }
+    },
+    {
+      "id": "tur.1|401888220",
+      "lig": "tur.1",
+      "tarih": "2026-12-21T17:00:00+00:00",
+      "ev_sahibi": "Trabzonspor",
+      "deplasman": "Kocaelispor",
+      "hesaplama_zamani": "2026-12-16T04:12:49.838449+00:00",
+      "kilit_zamani": "2026-12-16T04:12:49.948931+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": -0.3547,
+          "lig_ortalama": 3.1367521367521367,
+          "takim_ortalama": 2.5
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 80.64,
+          "2.5": 60.21,
+          "3.5": 36.28,
+          "4.5": 19.07,
+          "5.5": 9.37,
+          "6.5": 4.16
+        }
+      }
+    },
+    {
+      "id": "por.1|401885360",
+      "lig": "por.1",
+      "tarih": "2026-12-21T18:45:00+00:00",
+      "ev_sahibi": "Rio Ave",
+      "deplasman": "Benfica",
+      "hesaplama_zamani": "2026-12-16T04:12:49.838449+00:00",
+      "kilit_zamani": "2026-12-16T04:12:49.948931+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": {
+          "1.5": 82.57,
+          "2.5": 61.52,
+          "3.5": 39.23,
+          "4.5": 21.52,
+          "5.5": 10.28,
+          "6.5": 4.32
+        },
+        "RADAR X": {
+          "sapma": 0.8324,
+          "lig_ortalama": 2.732673267326733,
+          "takim_ortalama": 4
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 77.52,
+          "2.5": 56.79,
+          "3.5": 34.07,
+          "4.5": 16.2,
+          "5.5": 6.07,
+          "6.5": 2.17
+        }
+      }
+    },
+    {
+      "id": "esp.2|401883300",
+      "lig": "esp.2",
+      "tarih": "2026-12-21T19:30:00+00:00",
+      "ev_sahibi": "RC Celta Fortuna",
+      "deplasman": "Eldense",
+      "hesaplama_zamani": "2026-12-16T04:12:49.838449+00:00",
+      "kilit_zamani": "2026-12-16T04:12:49.948931+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": {
+          "1.5": 73.29,
+          "2.5": 48.2,
+          "3.5": 26.44,
+          "4.5": 12.28,
+          "5.5": 4.92,
+          "6.5": 1.72
+        },
+        "RADAR X": {
+          "sapma": -0.0201,
+          "lig_ortalama": 2.7329545454545454,
+          "takim_ortalama": 2.7
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 75.05,
+          "2.5": 50.07,
+          "3.5": 29.38,
+          "4.5": 14.13,
+          "5.5": 5.13,
+          "6.5": 1.87
+        }
+      }
+    },
+    {
+      "id": "eng.1|401879202",
+      "lig": "eng.1",
+      "tarih": "2026-12-21T20:00:00+00:00",
+      "ev_sahibi": "Chelsea",
+      "deplasman": "Aston Villa",
+      "hesaplama_zamani": "2026-12-16T04:12:49.838449+00:00",
+      "kilit_zamani": "2026-12-16T04:12:49.948931+00:00",
+      "motorlar": {
+        "PUSULA X": {
+          "1.5": 78.57,
+          "2.5": 48.57,
+          "3.5": 32.14,
+          "4.5": 15.71,
+          "5.5": 5.71,
+          "6.5": 2.86
+        },
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.6593,
+          "lig_ortalama": 2.7785714285714285,
+          "takim_ortalama": 3.9
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 79.45,
+          "2.5": 54.79,
+          "3.5": 34.69,
+          "4.5": 18.12,
+          "5.5": 7.96,
+          "6.5": 3.48
+        }
+      }
+    },
+    {
+      "id": "esp.1|401882765",
+      "lig": "esp.1",
+      "tarih": "2026-12-21T20:00:00+00:00",
+      "ev_sahibi": "Athletic Club",
+      "deplasman": "Real Betis",
+      "hesaplama_zamani": "2026-12-16T04:12:49.838449+00:00",
+      "kilit_zamani": "2026-12-16T04:12:49.948931+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": {
+          "1.5": 81.16,
+          "2.5": 59.31,
+          "3.5": 36.92,
+          "4.5": 19.72,
+          "5.5": 9.15,
+          "6.5": 3.74
+        },
+        "RADAR X": {
+          "sapma": -0.2089,
+          "lig_ortalama": 3.125,
+          "takim_ortalama": 2.7
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 79.3,
+          "2.5": 58.23,
+          "3.5": 36.87,
+          "4.5": 21.94,
+          "5.5": 11.13,
+          "6.5": 5.93
+        }
+      }
+    },
+    {
+      "id": "por.1|401885362",
+      "lig": "por.1",
+      "tarih": "2026-12-21T20:45:00+00:00",
+      "ev_sahibi": "FC Famalicao",
+      "deplasman": "FC Porto",
+      "hesaplama_zamani": "2026-12-16T04:12:49.838449+00:00",
+      "kilit_zamani": "2026-12-16T04:12:49.948931+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": {
+          "1.5": 76.18,
+          "2.5": 52.06,
+          "3.5": 29.89,
+          "4.5": 14.59,
+          "5.5": 6.16,
+          "6.5": 2.28
+        },
+        "RADAR X": {
+          "sapma": 0.0442,
+          "lig_ortalama": 2.732673267326733,
+          "takim_ortalama": 2.8
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 75.39,
+          "2.5": 53.64,
+          "3.5": 30.95,
+          "4.5": 13.89,
+          "5.5": 4.69,
+          "6.5": 1.48
+        }
+      }
+    },
+    {
+      "id": "ind.1|401925379",
+      "lig": "ind.1",
+      "tarih": "2026-12-22T11:30:00+00:00",
+      "ev_sahibi": "Bengaluru FC",
+      "deplasman": "Punjab FC",
+      "hesaplama_zamani": "2026-12-16T04:12:49.838449+00:00",
+      "kilit_zamani": "2026-12-16T04:12:49.948931+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": null,
+        "MATRIX X": {
+          "1.5": 78.42,
+          "2.5": 55.8,
+          "3.5": 35.26,
+          "4.5": 18.72,
+          "5.5": 7.74,
+          "6.5": 5.28
+        },
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 78.4,
+          "2.5": 55.8,
+          "3.5": 35.26,
+          "4.5": 18.74,
+          "5.5": 8.0,
+          "6.5": 5.31
         }
       }
     }
