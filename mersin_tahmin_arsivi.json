@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V17",
-  "guncelleme": "2026-12-16T22:45:20.295638+00:00",
-  "toplam_mac": 1000,
+  "guncelleme": "2026-12-18T13:17:06.126539+00:00",
+  "toplam_mac": 1004,
   "maclar": [
     {
       "id": "eng.3|401880728",
@@ -51727,6 +51727,30 @@
       }
     },
     {
+      "id": "gua.1|401942453",
+      "lig": "gua.1",
+      "tarih": "2026-12-21T00:00:00+00:00",
+      "ev_sahibi": "Municipal",
+      "deplasman": "Xelajú MC",
+      "hesaplama_zamani": "2026-12-18T13:17:05.995970+00:00",
+      "kilit_zamani": "2026-12-18T13:17:06.126539+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": null,
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 71.79,
+          "2.5": 36.86,
+          "3.5": 20.03,
+          "4.5": 7.52,
+          "5.5": 1.5,
+          "6.5": 0.47
+        }
+      }
+    },
+    {
       "id": "ind.1|401925381",
       "lig": "ind.1",
       "tarih": "2026-12-21T14:00:00+00:00",
@@ -52186,6 +52210,90 @@
           "4.5": 14.39,
           "5.5": 4.97,
           "6.5": 1.62
+        }
+      }
+    },
+    {
+      "id": "gre.1|401896717",
+      "lig": "gre.1",
+      "tarih": "2026-12-23T18:00:00+00:00",
+      "ev_sahibi": "Olympiacos",
+      "deplasman": "AEK Athens",
+      "hesaplama_zamani": "2026-12-18T13:17:05.995970+00:00",
+      "kilit_zamani": "2026-12-18T13:17:06.126539+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.0414,
+          "lig_ortalama": 2.7362637362637363,
+          "takim_ortalama": 2.8
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 77.65,
+          "2.5": 51.96,
+          "3.5": 28.78,
+          "4.5": 13.55,
+          "5.5": 5.09,
+          "6.5": 2.2
+        }
+      }
+    },
+    {
+      "id": "sco.2|401878501",
+      "lig": "sco.2",
+      "tarih": "2026-12-23T19:30:00+00:00",
+      "ev_sahibi": "Arbroath",
+      "deplasman": "Inverness Caledonian Thistle",
+      "hesaplama_zamani": "2026-12-18T13:17:05.995970+00:00",
+      "kilit_zamani": "2026-12-18T13:17:06.126539+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.8463,
+          "lig_ortalama": 2.5405405405405403,
+          "takim_ortalama": 3.9
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 74.49,
+          "2.5": 49.12,
+          "3.5": 28.67,
+          "4.5": 14.95,
+          "5.5": 5.67,
+          "6.5": 2.1
+        }
+      }
+    },
+    {
+      "id": "sco.2|401878500",
+      "lig": "sco.2",
+      "tarih": "2026-12-23T19:45:00+00:00",
+      "ev_sahibi": "Ayr United",
+      "deplasman": "Greenock Morton",
+      "hesaplama_zamani": "2026-12-18T13:17:05.995970+00:00",
+      "kilit_zamani": "2026-12-18T13:17:06.126539+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.286,
+          "lig_ortalama": 2.5405405405405403,
+          "takim_ortalama": 3
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 72.46,
+          "2.5": 46.26,
+          "3.5": 26.0,
+          "4.5": 13.06,
+          "5.5": 4.61,
+          "6.5": 1.6
         }
       }
     }

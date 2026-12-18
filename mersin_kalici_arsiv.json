@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V06",
-  "guncelleme": "2026-12-16T22:45:19.951604+00:00",
-  "mac_sayisi": 4268,
+  "guncelleme": "2026-12-18T13:17:05.686076+00:00",
+  "mac_sayisi": 4285,
   "lig_sayisi": 47,
   "maclar": [
     {
@@ -46951,6 +46951,193 @@
       "dep_id": "411",
       "ev_gol": 1,
       "dep_gol": 0
+    },
+    {
+      "id": "401877526",
+      "lig": "jpn.1",
+      "tarih": "2026-12-16T10:00Z",
+      "ev": "Gamba Osaka",
+      "dep": "Kashiwa Reysol",
+      "ev_id": "7102",
+      "dep_id": "7476",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401877544",
+      "lig": "jpn.1",
+      "tarih": "2026-12-16T10:00Z",
+      "ev": "Kashima Antlers",
+      "dep": "Machida Zelvia",
+      "ev_id": "7115",
+      "dep_id": "22167",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401925387",
+      "lig": "ind.1",
+      "tarih": "2026-12-16T11:30Z",
+      "ev": "Chennaiyin FC",
+      "dep": "Inter Kashi",
+      "ev_id": "18000",
+      "dep_id": "22069",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401901986",
+      "lig": "rsa.1",
+      "tarih": "2026-12-16T13:30Z",
+      "ev": "Richards Bay FC",
+      "dep": "Orlando Pirates",
+      "ev_id": "18825",
+      "dep_id": "7085",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401925386",
+      "lig": "ind.1",
+      "tarih": "2026-12-16T14:00Z",
+      "ev": "Odisha FC",
+      "dep": "Sporting Club Delhi",
+      "ev_id": "17998",
+      "dep_id": "131703",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401900853",
+      "lig": "ksa.1",
+      "tarih": "2026-12-16T14:30Z",
+      "ev": "Al Fateh",
+      "dep": "Al Kholood",
+      "ev_id": "13033",
+      "dep_id": "22028",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401900847",
+      "lig": "ksa.1",
+      "tarih": "2026-12-16T14:45Z",
+      "ev": "Al Shabab",
+      "dep": "Neom SC",
+      "ev_id": "793",
+      "dep_id": "130899",
+      "ev_gol": 4,
+      "dep_gol": 2
+    },
+    {
+      "id": "401900852",
+      "lig": "ksa.1",
+      "tarih": "2026-12-16T16:00Z",
+      "ev": "Al Fayha",
+      "dep": "Al Nassr",
+      "ev_id": "21827",
+      "dep_id": "817",
+      "ev_gol": 2,
+      "dep_gol": 4
+    },
+    {
+      "id": "401901985",
+      "lig": "rsa.1",
+      "tarih": "2026-12-16T16:00Z",
+      "ev": "Polokwane City FC",
+      "dep": "Golden Arrows",
+      "ev_id": "7099",
+      "dep_id": "7077",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401896749",
+      "lig": "gre.1",
+      "tarih": "2026-12-16T17:00Z",
+      "ev": "Atromitos",
+      "dep": "AEK Athens",
+      "ev_id": "6790",
+      "dep_id": "887",
+      "ev_gol": 0,
+      "dep_gol": 3
+    },
+    {
+      "id": "401942479",
+      "lig": "hon.1",
+      "tarih": "2026-12-17T02:00Z",
+      "ev": "Club Deportivo Marathón",
+      "dep": "Club Deportivo Olimpia",
+      "ev_id": "7249",
+      "dep_id": "884",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401925385",
+      "lig": "ind.1",
+      "tarih": "2026-12-17T11:30Z",
+      "ev": "Mumbai City FC",
+      "dep": "Mohun Bagan Super Giant",
+      "ev_id": "18002",
+      "dep_id": "20774",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401925384",
+      "lig": "ind.1",
+      "tarih": "2026-12-17T14:00Z",
+      "ev": "Bengaluru FC",
+      "dep": "East Bengal FC",
+      "ev_id": "18851",
+      "dep_id": "8897",
+      "ev_gol": 3,
+      "dep_gol": 3
+    },
+    {
+      "id": "401900848",
+      "lig": "ksa.1",
+      "tarih": "2026-12-17T14:45Z",
+      "ev": "Al Riyadh",
+      "dep": "Al Ittihad",
+      "ev_id": "21965",
+      "dep_id": "2276",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
+      "id": "401900850",
+      "lig": "ksa.1",
+      "tarih": "2026-12-17T16:00Z",
+      "ev": "Al Hilal",
+      "dep": "Abha",
+      "ev_id": "929",
+      "dep_id": "21833",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401881214",
+      "lig": "eng.4",
+      "tarih": "2026-12-17T20:00Z",
+      "ev": "Crewe Alexandra",
+      "dep": "Salford City",
+      "ev_id": "396",
+      "dep_id": "4703",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401942454",
+      "lig": "gua.1",
+      "tarih": "2026-12-17T21:00Z",
+      "ev": "Xelajú MC",
+      "dep": "Municipal",
+      "ev_id": "7259",
+      "dep_id": "7258",
+      "ev_gol": 2,
+      "dep_gol": 1
     }
   ]
 }
