@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V06",
-  "guncelleme": "2026-12-18T13:17:05.686076+00:00",
-  "mac_sayisi": 4285,
+  "guncelleme": "2026-12-19T07:03:44.934747+00:00",
+  "mac_sayisi": 4314,
   "lig_sayisi": 47,
   "maclar": [
     {
@@ -47138,6 +47138,325 @@
       "dep_id": "7258",
       "ev_gol": 2,
       "dep_gol": 1
+    },
+    {
+      "id": "401892122",
+      "lig": "aus.1",
+      "tarih": "2026-12-18T08:40Z",
+      "ev": "Sydney FC",
+      "dep": "Perth Glory FC",
+      "ev_id": "5327",
+      "dep_id": "5322",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401900849",
+      "lig": "ksa.1",
+      "tarih": "2026-12-18T13:00Z",
+      "ev": "Al Khaleej",
+      "dep": "Al Diriyah",
+      "ev_id": "21829",
+      "dep_id": "131746",
+      "ev_gol": 1,
+      "dep_gol": 5
+    },
+    {
+      "id": "401900846",
+      "lig": "ksa.1",
+      "tarih": "2026-12-18T14:45Z",
+      "ev": "Al Taawoun",
+      "dep": "Al Faisaly",
+      "ev_id": "18459",
+      "dep_id": "21446",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401888219",
+      "lig": "tur.1",
+      "tarih": "2026-12-18T17:00Z",
+      "ev": "Kasimpasa",
+      "dep": "Fenerbahce",
+      "ev_id": "6870",
+      "dep_id": "436",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401888363",
+      "lig": "tur.1",
+      "tarih": "2026-12-18T17:00Z",
+      "ev": "Amed SFK",
+      "dep": "Goztepe",
+      "ev_id": "132335",
+      "dep_id": "789",
+      "ev_gol": 3,
+      "dep_gol": 0
+    },
+    {
+      "id": "401885012",
+      "lig": "ger.2",
+      "tarih": "2026-12-18T17:30Z",
+      "ev": "Energie Cottbus",
+      "dep": "Holstein Kiel",
+      "ev_id": "123",
+      "dep_id": "7884",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401885015",
+      "lig": "ger.2",
+      "tarih": "2026-12-18T17:30Z",
+      "ev": "1. FC Nürnberg",
+      "dep": "VfL Osnabruck",
+      "ev_id": "269",
+      "dep_id": "7013",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401875016",
+      "lig": "ita.1",
+      "tarih": "2026-12-18T17:30Z",
+      "ev": "Frosinone",
+      "dep": "Lazio",
+      "ev_id": "4057",
+      "dep_id": "112",
+      "ev_gol": 2,
+      "dep_gol": 6
+    },
+    {
+      "id": "401875503",
+      "lig": "ned.1",
+      "tarih": "2026-12-18T19:00Z",
+      "ev": "Telstar",
+      "dep": "Willem II",
+      "ev_id": "3735",
+      "dep_id": "156",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401875478",
+      "lig": "ned.2",
+      "tarih": "2026-12-18T19:00Z",
+      "ev": "Helmond Sport",
+      "dep": "Jong AZ",
+      "ev_id": "3775",
+      "dep_id": "18748",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401875479",
+      "lig": "ned.2",
+      "tarih": "2026-12-18T19:00Z",
+      "ev": "FC Dordrecht",
+      "dep": "FC Den Bosch",
+      "ev_id": "4426",
+      "dep_id": "271",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401875480",
+      "lig": "ned.2",
+      "tarih": "2026-12-18T19:00Z",
+      "ev": "De Graafschap",
+      "dep": "Heracles Almelo",
+      "ev_id": "144",
+      "dep_id": "3708",
+      "ev_gol": 0,
+      "dep_gol": 3
+    },
+    {
+      "id": "401876073",
+      "lig": "ned.2",
+      "tarih": "2026-12-18T19:00Z",
+      "ev": "FC Volendam",
+      "dep": "FC Emmen",
+      "ev_id": "2727",
+      "dep_id": "3707",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401876074",
+      "lig": "ned.2",
+      "tarih": "2026-12-18T19:00Z",
+      "ev": "MVV Maastricht",
+      "dep": "TOP Oss",
+      "ev_id": "3730",
+      "dep_id": "3728",
+      "ev_gol": 1,
+      "dep_gol": 6
+    },
+    {
+      "id": "401876075",
+      "lig": "ned.2",
+      "tarih": "2026-12-18T19:00Z",
+      "ev": "NAC Breda",
+      "dep": "Roda JC Kerkrade",
+      "ev_id": "141",
+      "dep_id": "149",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401876076",
+      "lig": "ned.2",
+      "tarih": "2026-12-18T19:00Z",
+      "ev": "RKC Waalwijk",
+      "dep": "Jong Ajax",
+      "ev_id": "155",
+      "dep_id": "10597",
+      "ev_gol": 6,
+      "dep_gol": 1
+    },
+    {
+      "id": "401876078",
+      "lig": "ned.2",
+      "tarih": "2026-12-18T19:00Z",
+      "ev": "Jong PSV",
+      "dep": "FC Eindhoven",
+      "ev_id": "9983",
+      "dep_id": "3732",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401884700",
+      "lig": "ger.1",
+      "tarih": "2026-12-18T19:30Z",
+      "ev": "Bayern Munich",
+      "dep": "Werder Bremen",
+      "ev_id": "132",
+      "dep_id": "137",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401899484",
+      "lig": "ita.2",
+      "tarih": "2026-12-18T19:30Z",
+      "ev": "Hellas Verona",
+      "dep": "Cremonese",
+      "ev_id": "119",
+      "dep_id": "4050",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401878503",
+      "lig": "sco.2",
+      "tarih": "2026-12-18T19:30Z",
+      "ev": "Queen's Park",
+      "dep": "Raith Rovers",
+      "ev_id": "422",
+      "dep_id": "249",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401878914",
+      "lig": "bel.1",
+      "tarih": "2026-12-18T19:45Z",
+      "ev": "Antwerp",
+      "dep": "OH Leuven",
+      "ev_id": "17544",
+      "dep_id": "5579",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401880057",
+      "lig": "eng.3",
+      "tarih": "2026-12-18T19:45Z",
+      "ev": "Cambridge United",
+      "dep": "Stevenage",
+      "ev_id": "351",
+      "dep_id": "285",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401889146",
+      "lig": "eng.5",
+      "tarih": "2026-12-18T19:45Z",
+      "ev": "AFC Fylde",
+      "dep": "Southend United",
+      "ev_id": "13884",
+      "dep_id": "310",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401874996",
+      "lig": "ita.1",
+      "tarih": "2026-12-18T19:45Z",
+      "ev": "Lecce",
+      "dep": "Internazionale",
+      "ev_id": "113",
+      "dep_id": "110",
+      "ev_gol": 1,
+      "dep_gol": 5
+    },
+    {
+      "id": "401880078",
+      "lig": "eng.2",
+      "tarih": "2026-12-18T20:00Z",
+      "ev": "West Bromwich Albion",
+      "dep": "Sheffield United",
+      "ev_id": "383",
+      "dep_id": "398",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401938809",
+      "lig": "usa.1",
+      "tarih": "2026-12-19T02:00Z",
+      "ev": "Vancouver Whitecaps",
+      "dep": "New England Revolution",
+      "ev_id": "9727",
+      "dep_id": "189",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401892121",
+      "lig": "aus.1",
+      "tarih": "2026-12-19T04:00Z",
+      "ev": "Wellington Phoenix",
+      "dep": "Auckland FC",
+      "ev_id": "8352",
+      "dep_id": "22344",
+      "ev_gol": 1,
+      "dep_gol": 3
+    },
+    {
+      "id": "401877498",
+      "lig": "jpn.1",
+      "tarih": "2026-12-19T04:00Z",
+      "ev": "Kyoto Sanga",
+      "dep": "Fagiano Okayama",
+      "ev_id": "21361",
+      "dep_id": "22522",
+      "ev_gol": 5,
+      "dep_gol": 1
+    },
+    {
+      "id": "401877501",
+      "lig": "jpn.1",
+      "tarih": "2026-12-19T04:00Z",
+      "ev": "JEF United Ichihara-Chiba",
+      "dep": "Cerezo Osaka",
+      "ev_id": "7111",
+      "dep_id": "7109",
+      "ev_gol": 1,
+      "dep_gol": 0
     }
   ]
 }

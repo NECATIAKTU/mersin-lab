@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V17",
-  "guncelleme": "2026-12-18T13:17:06.126539+00:00",
-  "toplam_mac": 1004,
+  "guncelleme": "2026-12-19T07:03:45.245094+00:00",
+  "toplam_mac": 1007,
   "maclar": [
     {
       "id": "eng.3|401880728",
@@ -44431,6 +44431,30 @@
       }
     },
     {
+      "id": "aus.1|401892119",
+      "lig": "aus.1",
+      "tarih": "2026-12-19T08:40:00+00:00",
+      "ev_sahibi": "Melbourne City FC",
+      "deplasman": "Melbourne Victory",
+      "hesaplama_zamani": "2026-12-19T07:03:45.133295+00:00",
+      "kilit_zamani": "2026-12-19T07:03:45.245094+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": null,
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 68.13,
+          "2.5": 51.53,
+          "3.5": 26.96,
+          "4.5": 13.87,
+          "5.5": 6.82,
+          "6.5": 3.24
+        }
+      }
+    },
+    {
       "id": "tur.1|401888217",
       "lig": "tur.1",
       "tarih": "2026-12-19T10:30:00+00:00",
@@ -49943,6 +49967,30 @@
       }
     },
     {
+      "id": "aus.1|401892118",
+      "lig": "aus.1",
+      "tarih": "2026-12-20T06:00:00+00:00",
+      "ev_sahibi": "Adelaide United FC",
+      "deplasman": "Newcastle Jets",
+      "hesaplama_zamani": "2026-12-19T07:03:45.133295+00:00",
+      "kilit_zamani": "2026-12-19T07:03:45.245094+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": null,
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 68.13,
+          "2.5": 51.53,
+          "3.5": 26.96,
+          "4.5": 13.87,
+          "5.5": 6.82,
+          "6.5": 3.24
+        }
+      }
+    },
+    {
       "id": "tur.1|401888362",
       "lig": "tur.1",
       "tarih": "2026-12-20T10:30:00+00:00",
@@ -51747,6 +51795,30 @@
           "4.5": 7.52,
           "5.5": 1.5,
           "6.5": 0.47
+        }
+      }
+    },
+    {
+      "id": "aus.1|401892117",
+      "lig": "aus.1",
+      "tarih": "2026-12-21T08:00:00+00:00",
+      "ev_sahibi": "Macarthur FC",
+      "deplasman": "Central Coast Mariners FC",
+      "hesaplama_zamani": "2026-12-19T07:03:45.133295+00:00",
+      "kilit_zamani": "2026-12-19T07:03:45.245094+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": null,
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 68.13,
+          "2.5": 51.53,
+          "3.5": 26.96,
+          "4.5": 13.87,
+          "5.5": 6.82,
+          "6.5": 3.24
         }
       }
     },
