@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V17",
-  "guncelleme": "2026-12-20T09:14:53.308478+00:00",
-  "toplam_mac": 1081,
+  "guncelleme": "2026-12-21T01:23:02.724506+00:00",
+  "toplam_mac": 1083,
   "maclar": [
     {
       "id": "eng.3|401880728",
@@ -54845,6 +54845,54 @@
           "4.5": 15.4,
           "5.5": 6.17,
           "6.5": 2.55
+        }
+      }
+    },
+    {
+      "id": "aus.1|401892115",
+      "lig": "aus.1",
+      "tarih": "2026-12-27T07:00:00+00:00",
+      "ev_sahibi": "Melbourne City FC",
+      "deplasman": "Auckland FC",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
+      "kilit_zamani": "2026-12-21T01:23:02.724506+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": null,
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 67.25,
+          "2.5": 49.48,
+          "3.5": 24.93,
+          "4.5": 12.72,
+          "5.5": 6.21,
+          "6.5": 2.93
+        }
+      }
+    },
+    {
+      "id": "aus.1|401892114",
+      "lig": "aus.1",
+      "tarih": "2026-12-27T09:00:00+00:00",
+      "ev_sahibi": "Adelaide United FC",
+      "deplasman": "Central Coast Mariners FC",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
+      "kilit_zamani": "2026-12-21T01:23:02.724506+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": null,
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 67.25,
+          "2.5": 49.48,
+          "3.5": 24.93,
+          "4.5": 12.72,
+          "5.5": 6.21,
+          "6.5": 2.93
         }
       }
     }

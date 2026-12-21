@@ -1,2603 +1,22 @@
 {
   "sistem": "MERSIN LAB V15",
   "mod": "DENEYSEL ARASTIRMA",
-  "guncelleme": "2026-12-20T09:14:53.206437+00:00",
-  "gecmis_mac": 4426,
+  "guncelleme": "2026-12-21T01:23:02.642696+00:00",
+  "gecmis_mac": 4484,
   "toplam_lig": 47,
-  "toplam_fikstur": 150,
-  "aktif_mac": 147,
-  "yetersiz_veri": 3,
+  "toplam_fikstur": 92,
+  "aktif_mac": 90,
+  "yetersiz_veri": 2,
   "maclar": [
-    {
-      "id": "bel.1|401878910",
-      "lig": "bel.1",
-      "tarih": "2026-12-20T12:30:00+00:00",
-      "ev_sahibi": "Standard Liege",
-      "deplasman": "Anderlecht",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 107,
-      "ev_gecmis_mac": 5,
-      "dep_gecmis_mac": 6,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.5416,
-          "lig_ortalama": 3.1588785046728973,
-          "takim_ortalama": 2.2
-        },
-        "TEMPO X": null,
-        "MATRIX X": {
-          "1.5": 79.57,
-          "2.5": 59.34,
-          "3.5": 36.85,
-          "4.5": 19.12,
-          "5.5": 9.48,
-          "6.5": 3.46
-        },
-        "MERSIN": {
-          "1.5": 79.49,
-          "2.5": 59.29,
-          "3.5": 36.94,
-          "4.5": 19.23,
-          "5.5": 9.71,
-          "6.5": 3.53
-        }
-      },
-      "olasiliklar": {
-        "1.5": 79.49,
-        "2.5": 59.29,
-        "3.5": 36.94,
-        "4.5": 19.23,
-        "5.5": 9.71,
-        "6.5": 3.53
-      }
-    },
-    {
-      "id": "eng.1|401878739",
-      "lig": "eng.1",
-      "tarih": "2026-12-20T14:00:00+00:00",
-      "ev_sahibi": "Brighton & Hove Albion",
-      "deplasman": "Ipswich Town",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 145,
-      "ev_gecmis_mac": 6,
-      "dep_gecmis_mac": 8,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 79.31,
-          "2.5": 49.66,
-          "3.5": 31.72,
-          "4.5": 15.86,
-          "5.5": 5.52,
-          "6.5": 2.76
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.1229,
-          "lig_ortalama": 2.793103448275862,
-          "takim_ortalama": 3
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 78.42,
-          "2.5": 53.02,
-          "3.5": 32.22,
-          "4.5": 16.28,
-          "5.5": 6.68,
-          "6.5": 2.8
-        }
-      },
-      "olasiliklar": {
-        "1.5": 78.42,
-        "2.5": 53.02,
-        "3.5": 32.22,
-        "4.5": 16.28,
-        "5.5": 6.68,
-        "6.5": 2.8
-      }
-    },
-    {
-      "id": "eng.1|401879198",
-      "lig": "eng.1",
-      "tarih": "2026-12-20T14:00:00+00:00",
-      "ev_sahibi": "Nottingham Forest",
-      "deplasman": "Everton",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 145,
-      "ev_gecmis_mac": 6,
-      "dep_gecmis_mac": 8,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 79.31,
-          "2.5": 49.66,
-          "3.5": 31.72,
-          "4.5": 15.86,
-          "5.5": 5.52,
-          "6.5": 2.76
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.2336,
-          "lig_ortalama": 2.793103448275862,
-          "takim_ortalama": 2.4
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 75.85,
-          "2.5": 49.52,
-          "3.5": 29.03,
-          "4.5": 14.09,
-          "5.5": 5.48,
-          "6.5": 2.25
-        }
-      },
-      "olasiliklar": {
-        "1.5": 75.85,
-        "2.5": 49.52,
-        "3.5": 29.03,
-        "4.5": 14.09,
-        "5.5": 5.48,
-        "6.5": 2.25
-      }
-    },
-    {
-      "id": "eng.1|401878738",
-      "lig": "eng.1",
-      "tarih": "2026-12-20T14:00:00+00:00",
-      "ev_sahibi": "Sunderland",
-      "deplasman": "Crystal Palace",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 145,
-      "ev_gecmis_mac": 7,
-      "dep_gecmis_mac": 7,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 79.31,
-          "2.5": 49.66,
-          "3.5": 31.72,
-          "4.5": 15.86,
-          "5.5": 5.52,
-          "6.5": 2.76
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.1229,
-          "lig_ortalama": 2.793103448275862,
-          "takim_ortalama": 3
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 77.36,
-          "2.5": 51.51,
-          "3.5": 30.78,
-          "4.5": 15.25,
-          "5.5": 6.09,
-          "6.5": 2.52
-        }
-      },
-      "olasiliklar": {
-        "1.5": 77.36,
-        "2.5": 51.51,
-        "3.5": 30.78,
-        "4.5": 15.25,
-        "5.5": 6.09,
-        "6.5": 2.52
-      }
-    },
-    {
-      "id": "eng.4|401881215",
-      "lig": "eng.4",
-      "tarih": "2026-12-20T13:00:00+00:00",
-      "ev_sahibi": "Colchester United",
-      "deplasman": "Fleetwood Town",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 213,
-      "ev_gecmis_mac": 8,
-      "dep_gecmis_mac": 8,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 77.46,
-          "2.5": 49.3,
-          "3.5": 31.92,
-          "4.5": 15.96,
-          "5.5": 5.63,
-          "6.5": 0.47
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.0852,
-          "lig_ortalama": 2.7370892018779345,
-          "takim_ortalama": 2.6
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 75.88,
-          "2.5": 50.16,
-          "3.5": 29.68,
-          "4.5": 14.45,
-          "5.5": 5.65,
-          "6.5": 1.53
-        }
-      },
-      "olasiliklar": {
-        "1.5": 75.88,
-        "2.5": 50.16,
-        "3.5": 29.68,
-        "4.5": 14.45,
-        "5.5": 5.65,
-        "6.5": 1.53
-      }
-    },
-    {
-      "id": "eng.5|401889138",
-      "lig": "eng.5",
-      "tarih": "2026-12-20T12:00:00+00:00",
-      "ev_sahibi": "FC Halifax Town",
-      "deplasman": "Solihull Moors",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 228,
-      "ev_gecmis_mac": 8,
-      "dep_gecmis_mac": 9,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 84.65,
-          "2.5": 63.16,
-          "3.5": 38.16,
-          "4.5": 19.74,
-          "5.5": 8.77,
-          "6.5": 2.63
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.1478,
-          "lig_ortalama": 3.162280701754386,
-          "takim_ortalama": 3.4
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 83.51,
-          "2.5": 62.45,
-          "3.5": 39.29,
-          "4.5": 21.26,
-          "5.5": 9.99,
-          "6.5": 3.87
-        }
-      },
-      "olasiliklar": {
-        "1.5": 83.51,
-        "2.5": 62.45,
-        "3.5": 39.29,
-        "4.5": 21.26,
-        "5.5": 9.99,
-        "6.5": 3.87
-      }
-    },
-    {
-      "id": "eng.5|401889137",
-      "lig": "eng.5",
-      "tarih": "2026-12-20T14:00:00+00:00",
-      "ev_sahibi": "Wealdstone",
-      "deplasman": "Barrow",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 228,
-      "ev_gecmis_mac": 9,
-      "dep_gecmis_mac": 9,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 84.65,
-          "2.5": 63.16,
-          "3.5": 38.16,
-          "4.5": 19.74,
-          "5.5": 8.77,
-          "6.5": 2.63
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.3966,
-          "lig_ortalama": 3.162280701754386,
-          "takim_ortalama": 3.8
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 83.81,
-          "2.5": 62.96,
-          "3.5": 39.84,
-          "4.5": 21.72,
-          "5.5": 10.29,
-          "6.5": 4.04
-        }
-      },
-      "olasiliklar": {
-        "1.5": 83.81,
-        "2.5": 62.96,
-        "3.5": 39.84,
-        "4.5": 21.72,
-        "5.5": 10.29,
-        "6.5": 4.04
-      }
-    },
-    {
-      "id": "esp.1|401882759",
-      "lig": "esp.1",
-      "tarih": "2026-12-20T13:00:00+00:00",
-      "ev_sahibi": "Rayo Vallecano",
-      "deplasman": "Málaga",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 148,
-      "ev_gecmis_mac": 7,
-      "dep_gecmis_mac": 7,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": {
-          "1.5": 81.6,
-          "2.5": 59.99,
-          "3.5": 37.63,
-          "4.5": 20.27,
-          "5.5": 9.49,
-          "6.5": 3.91
-        },
-        "RADAR X": {
-          "sapma": -0.1136,
-          "lig_ortalama": 3.1283783783783785,
-          "takim_ortalama": 2.9
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 79.78,
-          "2.5": 58.73,
-          "3.5": 37.27,
-          "4.5": 21.88,
-          "5.5": 11.07,
-          "6.5": 5.85
-        }
-      },
-      "olasiliklar": {
-        "1.5": 79.78,
-        "2.5": 58.73,
-        "3.5": 37.27,
-        "4.5": 21.88,
-        "5.5": 11.07,
-        "6.5": 5.85
-      }
-    },
-    {
-      "id": "esp.2|401882287",
-      "lig": "esp.2",
-      "tarih": "2026-12-20T13:00:00+00:00",
-      "ev_sahibi": "Albacete",
-      "deplasman": "Mallorca",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 181,
-      "ev_gecmis_mac": 7,
-      "dep_gecmis_mac": 8,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": {
-          "1.5": 66.85,
-          "2.5": 40.33,
-          "3.5": 20.01,
-          "4.5": 8.34,
-          "5.5": 2.98,
-          "6.5": 0.93
-        },
-        "RADAR X": {
-          "sapma": -0.4612,
-          "lig_ortalama": 2.751381215469613,
-          "takim_ortalama": 2
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 73.23,
-          "2.5": 47.86,
-          "3.5": 27.63,
-          "4.5": 12.77,
-          "5.5": 4.5,
-          "6.5": 1.61
-        }
-      },
-      "olasiliklar": {
-        "1.5": 73.23,
-        "2.5": 47.86,
-        "3.5": 27.63,
-        "4.5": 12.77,
-        "5.5": 4.5,
-        "6.5": 1.61
-      }
-    },
-    {
-      "id": "ger.1|401884697",
-      "lig": "ger.1",
-      "tarih": "2026-12-20T14:30:00+00:00",
-      "ev_sahibi": "SC Freiburg",
-      "deplasman": "VfB Stuttgart",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 123,
-      "ev_gecmis_mac": 7,
-      "dep_gecmis_mac": 7,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.2022,
-          "lig_ortalama": 3.4878048780487805,
-          "takim_ortalama": 3.1
-        },
-        "TEMPO X": {
-          "1.5": 85.57,
-          "2.5": 66.95,
-          "3.5": 45.79,
-          "4.5": 27.47,
-          "5.5": 14.6,
-          "6.5": 6.95
-        },
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 84.78,
-          "2.5": 68.4,
-          "3.5": 48.21,
-          "4.5": 28.21,
-          "5.5": 14.05,
-          "6.5": 6.99
-        }
-      },
-      "olasiliklar": {
-        "1.5": 84.78,
-        "2.5": 68.4,
-        "3.5": 48.21,
-        "4.5": 28.21,
-        "5.5": 14.05,
-        "6.5": 6.99
-      }
-    },
-    {
-      "id": "ger.2|401885018",
-      "lig": "ger.2",
-      "tarih": "2026-12-20T12:30:00+00:00",
-      "ev_sahibi": "1. FC Heidenheim 1846",
-      "deplasman": "TSV Eintracht Braunschweig",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 123,
-      "ev_gecmis_mac": 6,
-      "dep_gecmis_mac": 6,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.4314,
-          "lig_ortalama": 2.991869918699187,
-          "takim_ortalama": 2.2
-        },
-        "TEMPO X": {
-          "1.5": 78.16,
-          "2.5": 56.18,
-          "3.5": 35.08,
-          "4.5": 19.29,
-          "5.5": 9.49,
-          "6.5": 4.23
-        },
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 78.96,
-          "2.5": 57.23,
-          "3.5": 33.79,
-          "4.5": 17.09,
-          "5.5": 8.99,
-          "6.5": 4.59
-        }
-      },
-      "olasiliklar": {
-        "1.5": 78.96,
-        "2.5": 57.23,
-        "3.5": 33.79,
-        "4.5": 17.09,
-        "5.5": 8.99,
-        "6.5": 4.59
-      }
-    },
-    {
-      "id": "ger.2|401885017",
-      "lig": "ger.2",
-      "tarih": "2026-12-20T12:30:00+00:00",
-      "ev_sahibi": "Hannover 96",
-      "deplasman": "Kaiserslautern",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 123,
-      "ev_gecmis_mac": 6,
-      "dep_gecmis_mac": 7,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.2135,
-          "lig_ortalama": 2.991869918699187,
-          "takim_ortalama": 2.6
-        },
-        "TEMPO X": {
-          "1.5": 78.16,
-          "2.5": 56.18,
-          "3.5": 35.08,
-          "4.5": 19.29,
-          "5.5": 9.49,
-          "6.5": 4.23
-        },
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 78.86,
-          "2.5": 57.07,
-          "3.5": 33.64,
-          "4.5": 16.98,
-          "5.5": 8.93,
-          "6.5": 4.55
-        }
-      },
-      "olasiliklar": {
-        "1.5": 78.86,
-        "2.5": 57.07,
-        "3.5": 33.64,
-        "4.5": 16.98,
-        "5.5": 8.93,
-        "6.5": 4.55
-      }
-    },
-    {
-      "id": "ger.2|401885016",
-      "lig": "ger.2",
-      "tarih": "2026-12-20T12:30:00+00:00",
-      "ev_sahibi": "SV Darmstadt 98",
-      "deplasman": "SpVgg Greuther Fürth",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 123,
-      "ev_gecmis_mac": 7,
-      "dep_gecmis_mac": 7,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.1045,
-          "lig_ortalama": 2.991869918699187,
-          "takim_ortalama": 2.8
-        },
-        "TEMPO X": {
-          "1.5": 78.16,
-          "2.5": 56.18,
-          "3.5": 35.08,
-          "4.5": 19.29,
-          "5.5": 9.49,
-          "6.5": 4.23
-        },
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 79.13,
-          "2.5": 57.48,
-          "3.5": 34.04,
-          "4.5": 17.28,
-          "5.5": 9.1,
-          "6.5": 4.64
-        }
-      },
-      "olasiliklar": {
-        "1.5": 79.13,
-        "2.5": 57.48,
-        "3.5": 34.04,
-        "4.5": 17.28,
-        "5.5": 9.1,
-        "6.5": 4.64
-      }
-    },
-    {
-      "id": "ger.3|dvm-ol-84922",
-      "lig": "ger.3",
-      "tarih": "2026-12-20T12:30:00+00:00",
-      "ev_sahibi": "VfB Stuttgart II",
-      "deplasman": "1. FC Saarbrücken",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "YETERSIZ_VERI",
-      "lig_gecmis_mac": 0,
-      "ev_gecmis_mac": 0,
-      "dep_gecmis_mac": 0,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": null,
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": null
-      },
-      "olasiliklar": null
-    },
-    {
-      "id": "ind.1|401925383",
-      "lig": "ind.1",
-      "tarih": "2026-12-20T11:30:00+00:00",
-      "ev_sahibi": "Sporting Club Delhi",
-      "deplasman": "Churchill Brothers",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 38,
-      "ev_gecmis_mac": 0,
-      "dep_gecmis_mac": 3,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": null,
-        "TEMPO X": null,
-        "MATRIX X": {
-          "1.5": 78.4,
-          "2.5": 55.79,
-          "3.5": 36.3,
-          "4.5": 19.31,
-          "5.5": 9.05,
-          "6.5": 5.06
-        },
-        "MERSIN": {
-          "1.5": 78.4,
-          "2.5": 55.79,
-          "3.5": 36.3,
-          "4.5": 19.33,
-          "5.5": 9.13,
-          "6.5": 5.06
-        }
-      },
-      "olasiliklar": {
-        "1.5": 78.4,
-        "2.5": 55.79,
-        "3.5": 36.3,
-        "4.5": 19.33,
-        "5.5": 9.13,
-        "6.5": 5.06
-      }
-    },
-    {
-      "id": "ind.1|401925382",
-      "lig": "ind.1",
-      "tarih": "2026-12-20T14:00:00+00:00",
-      "ev_sahibi": "Odisha FC",
-      "deplasman": "Kerala Blasters FC",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 38,
-      "ev_gecmis_mac": 3,
-      "dep_gecmis_mac": 2,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": null,
-        "TEMPO X": null,
-        "MATRIX X": {
-          "1.5": 78.4,
-          "2.5": 55.79,
-          "3.5": 36.3,
-          "4.5": 19.31,
-          "5.5": 9.05,
-          "6.5": 5.06
-        },
-        "MERSIN": {
-          "1.5": 78.4,
-          "2.5": 55.79,
-          "3.5": 36.3,
-          "4.5": 19.33,
-          "5.5": 9.13,
-          "6.5": 5.06
-        }
-      },
-      "olasiliklar": {
-        "1.5": 78.4,
-        "2.5": 55.79,
-        "3.5": 36.3,
-        "4.5": 19.33,
-        "5.5": 9.13,
-        "6.5": 5.06
-      }
-    },
-    {
-      "id": "ita.1|401874836",
-      "lig": "ita.1",
-      "tarih": "2026-12-20T11:30:00+00:00",
-      "ev_sahibi": "Fiorentina",
-      "deplasman": "Bologna",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 145,
-      "ev_gecmis_mac": 7,
-      "dep_gecmis_mac": 8,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.0152,
-          "lig_ortalama": 3.1724137931034484,
-          "takim_ortalama": 3.2
-        },
-        "TEMPO X": null,
-        "MATRIX X": {
-          "1.5": 82.07,
-          "2.5": 60.58,
-          "3.5": 36.37,
-          "4.5": 20.33,
-          "5.5": 10.57,
-          "6.5": 4.33
-        },
-        "MERSIN": {
-          "1.5": 82.05,
-          "2.5": 60.57,
-          "3.5": 36.4,
-          "4.5": 20.35,
-          "5.5": 10.65,
-          "6.5": 4.36
-        }
-      },
-      "olasiliklar": {
-        "1.5": 82.05,
-        "2.5": 60.57,
-        "3.5": 36.4,
-        "4.5": 20.35,
-        "5.5": 10.65,
-        "6.5": 4.36
-      }
-    },
-    {
-      "id": "ita.1|401874785",
-      "lig": "ita.1",
-      "tarih": "2026-12-20T14:00:00+00:00",
-      "ev_sahibi": "Torino",
-      "deplasman": "Cagliari",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 145,
-      "ev_gecmis_mac": 6,
-      "dep_gecmis_mac": 7,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.235,
-          "lig_ortalama": 3.1724137931034484,
-          "takim_ortalama": 3.6
-        },
-        "TEMPO X": null,
-        "MATRIX X": {
-          "1.5": 82.73,
-          "2.5": 61.63,
-          "3.5": 37.45,
-          "4.5": 21.19,
-          "5.5": 11.16,
-          "6.5": 4.63
-        },
-        "MERSIN": {
-          "1.5": 82.72,
-          "2.5": 61.62,
-          "3.5": 37.49,
-          "4.5": 21.2,
-          "5.5": 11.19,
-          "6.5": 4.64
-        }
-      },
-      "olasiliklar": {
-        "1.5": 82.72,
-        "2.5": 61.62,
-        "3.5": 37.49,
-        "4.5": 21.2,
-        "5.5": 11.19,
-        "6.5": 4.64
-      }
-    },
-    {
-      "id": "ita.1|401875118",
-      "lig": "ita.1",
-      "tarih": "2026-12-20T14:00:00+00:00",
-      "ev_sahibi": "Venezia",
-      "deplasman": "Monza",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 145,
-      "ev_gecmis_mac": 7,
-      "dep_gecmis_mac": 7,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.2047,
-          "lig_ortalama": 3.1724137931034484,
-          "takim_ortalama": 2.8
-        },
-        "TEMPO X": null,
-        "MATRIX X": {
-          "1.5": 82.45,
-          "2.5": 61.18,
-          "3.5": 36.98,
-          "4.5": 20.81,
-          "5.5": 10.9,
-          "6.5": 4.5
-        },
-        "MERSIN": {
-          "1.5": 82.43,
-          "2.5": 61.17,
-          "3.5": 37.02,
-          "4.5": 20.82,
-          "5.5": 10.95,
-          "6.5": 4.51
-        }
-      },
-      "olasiliklar": {
-        "1.5": 82.43,
-        "2.5": 61.17,
-        "3.5": 37.02,
-        "4.5": 20.82,
-        "5.5": 10.95,
-        "6.5": 4.51
-      }
-    },
-    {
-      "id": "ita.2|401899486",
-      "lig": "ita.2",
-      "tarih": "2026-12-20T14:00:00+00:00",
-      "ev_sahibi": "Catanzaro",
-      "deplasman": "Arezzo",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 168,
-      "ev_gecmis_mac": 7,
-      "dep_gecmis_mac": 8,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.2799,
-          "lig_ortalama": 2.7023809523809526,
-          "takim_ortalama": 3.1
-        },
-        "TEMPO X": null,
-        "MATRIX X": {
-          "1.5": 77.97,
-          "2.5": 51.14,
-          "3.5": 29.39,
-          "4.5": 13.28,
-          "5.5": 5.19,
-          "6.5": 1.86
-        },
-        "MERSIN": {
-          "1.5": 77.88,
-          "2.5": 51.14,
-          "3.5": 29.41,
-          "4.5": 13.42,
-          "5.5": 5.37,
-          "6.5": 1.95
-        }
-      },
-      "olasiliklar": {
-        "1.5": 77.88,
-        "2.5": 51.14,
-        "3.5": 29.41,
-        "4.5": 13.42,
-        "5.5": 5.37,
-        "6.5": 1.95
-      }
-    },
-    {
-      "id": "ned.1|401875506",
-      "lig": "ned.1",
-      "tarih": "2026-12-20T11:15:00+00:00",
-      "ev_sahibi": "NEC Nijmegen",
-      "deplasman": "ADO Den Haag",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 122,
-      "ev_gecmis_mac": 7,
-      "dep_gecmis_mac": 6,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.5228,
-          "lig_ortalama": 3.6721311475409837,
-          "takim_ortalama": 2.6
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 85.26,
-          "2.5": 67.51,
-          "3.5": 48.89,
-          "4.5": 29.1,
-          "5.5": 15.6,
-          "6.5": 8.51
-        }
-      },
-      "olasiliklar": {
-        "1.5": 85.26,
-        "2.5": 67.51,
-        "3.5": 48.89,
-        "4.5": 29.1,
-        "5.5": 15.6,
-        "6.5": 8.51
-      }
-    },
-    {
-      "id": "ned.1|401875509",
-      "lig": "ned.1",
-      "tarih": "2026-12-20T13:30:00+00:00",
-      "ev_sahibi": "Feyenoord Rotterdam",
-      "deplasman": "FC Twente",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 122,
-      "ev_gecmis_mac": 6,
-      "dep_gecmis_mac": 7,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.0839,
-          "lig_ortalama": 3.6721311475409837,
-          "takim_ortalama": 3.5
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 86.31,
-          "2.5": 69.37,
-          "3.5": 51.08,
-          "4.5": 31.03,
-          "5.5": 16.95,
-          "6.5": 9.31
-        }
-      },
-      "olasiliklar": {
-        "1.5": 86.31,
-        "2.5": 69.37,
-        "3.5": 51.08,
-        "4.5": 31.03,
-        "5.5": 16.95,
-        "6.5": 9.31
-      }
-    },
-    {
-      "id": "ned.1|401875504",
-      "lig": "ned.1",
-      "tarih": "2026-12-20T13:30:00+00:00",
-      "ev_sahibi": "SC Cambuur",
-      "deplasman": "FC Groningen",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 122,
-      "ev_gecmis_mac": 6,
-      "dep_gecmis_mac": 5,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.3062,
-          "lig_ortalama": 3.6721311475409837,
-          "takim_ortalama": 4.3
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 87.0,
-          "2.5": 70.66,
-          "3.5": 52.71,
-          "4.5": 32.58,
-          "5.5": 18.13,
-          "6.5": 10.05
-        }
-      },
-      "olasiliklar": {
-        "1.5": 87.0,
-        "2.5": 70.66,
-        "3.5": 52.71,
-        "4.5": 32.58,
-        "5.5": 18.13,
-        "6.5": 10.05
-      }
-    },
-    {
-      "id": "rsa.1|401901979",
-      "lig": "rsa.1",
-      "tarih": "2026-12-20T13:30:00+00:00",
-      "ev_sahibi": "Richards Bay FC",
-      "deplasman": "Siwelele",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 31,
-      "ev_gecmis_mac": 1,
-      "dep_gecmis_mac": 2,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": null,
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 54.35,
-          "2.5": 27.43,
-          "3.5": 13.16,
-          "4.5": 5.96,
-          "5.5": 2.62,
-          "6.5": 0.34
-        }
-      },
-      "olasiliklar": {
-        "1.5": 54.35,
-        "2.5": 27.43,
-        "3.5": 13.16,
-        "4.5": 5.96,
-        "5.5": 2.62,
-        "6.5": 0.34
-      }
-    },
-    {
-      "id": "rsa.1|401901984",
-      "lig": "rsa.1",
-      "tarih": "2026-12-20T13:30:00+00:00",
-      "ev_sahibi": "Stellenbosch",
-      "deplasman": "Mamelodi Sundowns",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 31,
-      "ev_gecmis_mac": 3,
-      "dep_gecmis_mac": 1,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": null,
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 54.35,
-          "2.5": 27.43,
-          "3.5": 13.16,
-          "4.5": 5.96,
-          "5.5": 2.62,
-          "6.5": 0.34
-        }
-      },
-      "olasiliklar": {
-        "1.5": 54.35,
-        "2.5": 27.43,
-        "3.5": 13.16,
-        "4.5": 5.96,
-        "5.5": 2.62,
-        "6.5": 0.34
-      }
-    },
-    {
-      "id": "rsa.1|401901978",
-      "lig": "rsa.1",
-      "tarih": "2026-12-20T13:30:00+00:00",
-      "ev_sahibi": "TS Galaxy FC",
-      "deplasman": "Milford FC",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 31,
-      "ev_gecmis_mac": 1,
-      "dep_gecmis_mac": 2,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": null,
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 54.35,
-          "2.5": 27.43,
-          "3.5": 13.16,
-          "4.5": 5.96,
-          "5.5": 2.62,
-          "6.5": 0.34
-        }
-      },
-      "olasiliklar": {
-        "1.5": 54.35,
-        "2.5": 27.43,
-        "3.5": 13.16,
-        "4.5": 5.96,
-        "5.5": 2.62,
-        "6.5": 0.34
-      }
-    },
-    {
-      "id": "sco.1|401878308",
-      "lig": "sco.1",
-      "tarih": "2026-12-20T12:00:00+00:00",
-      "ev_sahibi": "Aberdeen",
-      "deplasman": "Celtic",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 96,
-      "ev_gecmis_mac": 8,
-      "dep_gecmis_mac": 7,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.1442,
-          "lig_ortalama": 3.1458333333333335,
-          "takim_ortalama": 2.9
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 80.46,
-          "2.5": 59.87,
-          "3.5": 35.29,
-          "4.5": 17.64,
-          "5.5": 7.92,
-          "6.5": 3.59
-        }
-      },
-      "olasiliklar": {
-        "1.5": 80.46,
-        "2.5": 59.87,
-        "3.5": 35.29,
-        "4.5": 17.64,
-        "5.5": 7.92,
-        "6.5": 3.59
-      }
-    },
-    {
-      "id": "sco.1|401878304",
-      "lig": "sco.1",
-      "tarih": "2026-12-20T14:30:00+00:00",
-      "ev_sahibi": "Rangers",
-      "deplasman": "Heart of Midlothian",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 96,
-      "ev_gecmis_mac": 7,
-      "dep_gecmis_mac": 7,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.7359,
-          "lig_ortalama": 3.1458333333333335,
-          "takim_ortalama": 4.4
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 83.29,
-          "2.5": 64.23,
-          "3.5": 39.79,
-          "4.5": 21.13,
-          "5.5": 10.1,
-          "6.5": 4.72
-        }
-      },
-      "olasiliklar": {
-        "1.5": 83.29,
-        "2.5": 64.23,
-        "3.5": 39.79,
-        "4.5": 21.13,
-        "5.5": 10.1,
-        "6.5": 4.72
-      }
-    },
-    {
-      "id": "tur.1|401888362",
-      "lig": "tur.1",
-      "tarih": "2026-12-20T10:30:00+00:00",
-      "ev_sahibi": "Genclerbirligi",
-      "deplasman": "Çorum FK",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 122,
-      "ev_gecmis_mac": 7,
-      "dep_gecmis_mac": 7,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.0967,
-          "lig_ortalama": 3.0737704918032787,
-          "takim_ortalama": 2.9
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 81.3,
-          "2.5": 61.16,
-          "3.5": 37.44,
-          "4.5": 20.14,
-          "5.5": 10.08,
-          "6.5": 4.54
-        }
-      },
-      "olasiliklar": {
-        "1.5": 81.3,
-        "2.5": 61.16,
-        "3.5": 37.44,
-        "4.5": 20.14,
-        "5.5": 10.08,
-        "6.5": 4.54
-      }
-    },
-    {
-      "id": "tur.1|401888214",
-      "lig": "tur.1",
-      "tarih": "2026-12-20T13:00:00+00:00",
-      "ev_sahibi": "Samsunspor",
-      "deplasman": "Gaziantep FK",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 122,
-      "ev_gecmis_mac": 6,
-      "dep_gecmis_mac": 6,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.2081,
-          "lig_ortalama": 3.0737704918032787,
-          "takim_ortalama": 2.7
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 80.36,
-          "2.5": 59.69,
-          "3.5": 35.91,
-          "4.5": 18.95,
-          "5.5": 9.34,
-          "6.5": 4.16
-        }
-      },
-      "olasiliklar": {
-        "1.5": 80.36,
-        "2.5": 59.69,
-        "3.5": 35.91,
-        "4.5": 18.95,
-        "5.5": 9.34,
-        "6.5": 4.16
-      }
-    },
-    {
-      "id": "bel.1|401878909",
-      "lig": "bel.1",
-      "tarih": "2026-12-20T15:00:00+00:00",
-      "ev_sahibi": "Sint-Truidense",
-      "deplasman": "KV Kortrijk",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 107,
-      "ev_gecmis_mac": 6,
-      "dep_gecmis_mac": 6,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.0797,
-          "lig_ortalama": 3.1588785046728973,
-          "takim_ortalama": 3.3
-        },
-        "TEMPO X": null,
-        "MATRIX X": {
-          "1.5": 80.99,
-          "2.5": 61.44,
-          "3.5": 39.07,
-          "4.5": 20.83,
-          "5.5": 10.62,
-          "6.5": 4.0
-        },
-        "MERSIN": {
-          "1.5": 80.93,
-          "2.5": 61.43,
-          "3.5": 39.07,
-          "4.5": 20.83,
-          "5.5": 10.66,
-          "6.5": 4.0
-        }
-      },
-      "olasiliklar": {
-        "1.5": 80.93,
-        "2.5": 61.43,
-        "3.5": 39.07,
-        "4.5": 20.83,
-        "5.5": 10.66,
-        "6.5": 4.0
-      }
-    },
-    {
-      "id": "esp.1|401882764",
-      "lig": "esp.1",
-      "tarih": "2026-12-20T15:15:00+00:00",
-      "ev_sahibi": "Celta Vigo",
-      "deplasman": "Atlético Madrid",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 148,
-      "ev_gecmis_mac": 8,
-      "dep_gecmis_mac": 9,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": {
-          "1.5": 78.59,
-          "2.5": 55.47,
-          "3.5": 33.1,
-          "4.5": 16.87,
-          "5.5": 7.44,
-          "6.5": 2.88
-        },
-        "RADAR X": {
-          "sapma": -0.3125,
-          "lig_ortalama": 3.1283783783783785,
-          "takim_ortalama": 2.5
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 78.77,
-          "2.5": 57.22,
-          "3.5": 35.76,
-          "4.5": 20.75,
-          "5.5": 10.39,
-          "6.5": 5.51
-        }
-      },
-      "olasiliklar": {
-        "1.5": 78.77,
-        "2.5": 57.22,
-        "3.5": 35.76,
-        "4.5": 20.75,
-        "5.5": 10.39,
-        "6.5": 5.51
-      }
-    },
-    {
-      "id": "esp.2|401883080",
-      "lig": "esp.2",
-      "tarih": "2026-12-20T15:15:00+00:00",
-      "ev_sahibi": "Tenerife",
-      "deplasman": "Real Oviedo",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 181,
-      "ev_gecmis_mac": 8,
-      "dep_gecmis_mac": 9,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": {
-          "1.5": 73.56,
-          "2.5": 48.55,
-          "3.5": 26.74,
-          "4.5": 12.48,
-          "5.5": 5.02,
-          "6.5": 1.77
-        },
-        "RADAR X": {
-          "sapma": -0.2157,
-          "lig_ortalama": 2.751381215469613,
-          "takim_ortalama": 2.4
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 75.47,
-          "2.5": 50.6,
-          "3.5": 29.87,
-          "4.5": 14.14,
-          "5.5": 5.18,
-          "6.5": 1.89
-        }
-      },
-      "olasiliklar": {
-        "1.5": 75.47,
-        "2.5": 50.6,
-        "3.5": 29.87,
-        "4.5": 14.14,
-        "5.5": 5.18,
-        "6.5": 1.89
-      }
-    },
-    {
-      "id": "ger.3|dvm-ol-84919",
-      "lig": "ger.3",
-      "tarih": "2026-12-20T15:30:00+00:00",
-      "ev_sahibi": "SC Verl",
-      "deplasman": "TSV Havelse",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "YETERSIZ_VERI",
-      "lig_gecmis_mac": 0,
-      "ev_gecmis_mac": 0,
-      "dep_gecmis_mac": 0,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": null,
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": null
-      },
-      "olasiliklar": null
-    },
-    {
-      "id": "gre.1|401896704",
-      "lig": "gre.1",
-      "tarih": "2026-12-20T15:00:00+00:00",
-      "ev_sahibi": "Olympiacos",
-      "deplasman": "Panetolikos",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 94,
-      "ev_gecmis_mac": 5,
-      "dep_gecmis_mac": 7,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.3579,
-          "lig_ortalama": 2.75531914893617,
-          "takim_ortalama": 3.3
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 78.93,
-          "2.5": 53.98,
-          "3.5": 30.27,
-          "4.5": 14.43,
-          "5.5": 5.62,
-          "6.5": 2.44
-        }
-      },
-      "olasiliklar": {
-        "1.5": 78.93,
-        "2.5": 53.98,
-        "3.5": 30.27,
-        "4.5": 14.43,
-        "5.5": 5.62,
-        "6.5": 2.44
-      }
-    },
-    {
-      "id": "gre.1|401896801",
-      "lig": "gre.1",
-      "tarih": "2026-12-20T15:30:00+00:00",
-      "ev_sahibi": "Panathinaikos",
-      "deplasman": "Iraklis",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 94,
-      "ev_gecmis_mac": 7,
-      "dep_gecmis_mac": 7,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.1608,
-          "lig_ortalama": 2.75531914893617,
-          "takim_ortalama": 3
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 78.62,
-          "2.5": 53.54,
-          "3.5": 29.84,
-          "4.5": 14.12,
-          "5.5": 5.44,
-          "6.5": 2.36
-        }
-      },
-      "olasiliklar": {
-        "1.5": 78.62,
-        "2.5": 53.54,
-        "3.5": 29.84,
-        "4.5": 14.12,
-        "5.5": 5.44,
-        "6.5": 2.36
-      }
-    },
-    {
-      "id": "ned.1|401875507",
-      "lig": "ned.1",
-      "tarih": "2026-12-20T15:45:00+00:00",
-      "ev_sahibi": "Go Ahead Eagles",
-      "deplasman": "Ajax Amsterdam",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 122,
-      "ev_gecmis_mac": 5,
-      "dep_gecmis_mac": 6,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.2086,
-          "lig_ortalama": 3.6721311475409837,
-          "takim_ortalama": 4.1
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 86.73,
-          "2.5": 70.15,
-          "3.5": 52.05,
-          "4.5": 31.94,
-          "5.5": 17.64,
-          "6.5": 9.73
-        }
-      },
-      "olasiliklar": {
-        "1.5": 86.73,
-        "2.5": 70.15,
-        "3.5": 52.05,
-        "4.5": 31.94,
-        "5.5": 17.64,
-        "6.5": 9.73
-      }
-    },
-    {
-      "id": "por.1|401885361",
-      "lig": "por.1",
-      "tarih": "2026-12-20T15:30:00+00:00",
-      "ev_sahibi": "C.D. Nacional",
-      "deplasman": "Moreirense",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 103,
-      "ev_gecmis_mac": 6,
-      "dep_gecmis_mac": 6,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": {
-          "1.5": 77.2,
-          "2.5": 53.48,
-          "3.5": 31.21,
-          "4.5": 15.51,
-          "5.5": 6.67,
-          "6.5": 2.51
-        },
-        "RADAR X": {
-          "sapma": 0.1918,
-          "lig_ortalama": 2.70873786407767,
-          "takim_ortalama": 3
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 75.42,
-          "2.5": 53.55,
-          "3.5": 31.0,
-          "4.5": 13.99,
-          "5.5": 4.78,
-          "6.5": 1.53
-        }
-      },
-      "olasiliklar": {
-        "1.5": 75.42,
-        "2.5": 53.55,
-        "3.5": 31.0,
-        "4.5": 13.99,
-        "5.5": 4.78,
-        "6.5": 1.53
-      }
-    },
-    {
-      "id": "bel.1|401878908",
-      "lig": "bel.1",
-      "tarih": "2026-12-20T17:30:00+00:00",
-      "ev_sahibi": "Union St.-Gilloise",
-      "deplasman": "Club Brugge",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 107,
-      "ev_gecmis_mac": 6,
-      "dep_gecmis_mac": 6,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.5315,
-          "lig_ortalama": 3.1588785046728973,
-          "takim_ortalama": 4.1
-        },
-        "TEMPO X": null,
-        "MATRIX X": {
-          "1.5": 82.41,
-          "2.5": 63.57,
-          "3.5": 41.35,
-          "4.5": 22.62,
-          "5.5": 11.83,
-          "6.5": 4.59
-        },
-        "MERSIN": {
-          "1.5": 82.21,
-          "2.5": 63.54,
-          "3.5": 41.37,
-          "4.5": 22.72,
-          "5.5": 11.91,
-          "6.5": 4.68
-        }
-      },
-      "olasiliklar": {
-        "1.5": 82.21,
-        "2.5": 63.54,
-        "3.5": 41.37,
-        "4.5": 22.72,
-        "5.5": 11.91,
-        "6.5": 4.68
-      }
-    },
-    {
-      "id": "bel.1|401878907",
-      "lig": "bel.1",
-      "tarih": "2026-12-20T18:15:00+00:00",
-      "ev_sahibi": "KVC Westerlo",
-      "deplasman": "KAA Gent",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 107,
-      "ev_gecmis_mac": 6,
-      "dep_gecmis_mac": 6,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.4186,
-          "lig_ortalama": 3.1588785046728973,
-          "takim_ortalama": 3.9
-        },
-        "TEMPO X": null,
-        "MATRIX X": {
-          "1.5": 82.27,
-          "2.5": 63.37,
-          "3.5": 41.13,
-          "4.5": 22.44,
-          "5.5": 11.71,
-          "6.5": 4.53
-        },
-        "MERSIN": {
-          "1.5": 82.1,
-          "2.5": 63.34,
-          "3.5": 41.15,
-          "4.5": 22.52,
-          "5.5": 11.77,
-          "6.5": 4.61
-        }
-      },
-      "olasiliklar": {
-        "1.5": 82.1,
-        "2.5": 63.34,
-        "3.5": 41.15,
-        "4.5": 22.52,
-        "5.5": 11.77,
-        "6.5": 4.61
-      }
-    },
-    {
-      "id": "eng.1|401879204",
-      "lig": "eng.1",
-      "tarih": "2026-12-20T16:30:00+00:00",
-      "ev_sahibi": "Arsenal",
-      "deplasman": "Manchester United",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 145,
-      "ev_gecmis_mac": 6,
-      "dep_gecmis_mac": 7,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 79.31,
-          "2.5": 49.66,
-          "3.5": 31.72,
-          "4.5": 15.86,
-          "5.5": 5.52,
-          "6.5": 2.76
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.0635,
-          "lig_ortalama": 2.793103448275862,
-          "takim_ortalama": 2.9
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 77.84,
-          "2.5": 52.18,
-          "3.5": 31.41,
-          "4.5": 15.69,
-          "5.5": 6.34,
-          "6.5": 2.63
-        }
-      },
-      "olasiliklar": {
-        "1.5": 77.84,
-        "2.5": 52.18,
-        "3.5": 31.41,
-        "4.5": 15.69,
-        "5.5": 6.34,
-        "6.5": 2.63
-      }
-    },
-    {
-      "id": "eng.5|401889136",
-      "lig": "eng.5",
-      "tarih": "2026-12-20T16:00:00+00:00",
-      "ev_sahibi": "Carlisle United",
-      "deplasman": "Aldershot Town",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 228,
-      "ev_gecmis_mac": 9,
-      "dep_gecmis_mac": 9,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 84.65,
-          "2.5": 63.16,
-          "3.5": 38.16,
-          "4.5": 19.74,
-          "5.5": 8.77,
-          "6.5": 2.63
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.3497,
-          "lig_ortalama": 3.162280701754386,
-          "takim_ortalama": 2.6
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 82.79,
-          "2.5": 61.31,
-          "3.5": 38.08,
-          "4.5": 20.31,
-          "5.5": 9.39,
-          "6.5": 3.56
-        }
-      },
-      "olasiliklar": {
-        "1.5": 82.79,
-        "2.5": 61.31,
-        "3.5": 38.08,
-        "4.5": 20.31,
-        "5.5": 9.39,
-        "6.5": 3.56
-      }
-    },
-    {
-      "id": "esp.1|401882766",
-      "lig": "esp.1",
-      "tarih": "2026-12-20T17:30:00+00:00",
-      "ev_sahibi": "Alavés",
-      "deplasman": "Elche",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 148,
-      "ev_gecmis_mac": 7,
-      "dep_gecmis_mac": 7,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": {
-          "1.5": 80.33,
-          "2.5": 58.05,
-          "3.5": 35.65,
-          "4.5": 18.75,
-          "5.5": 8.56,
-          "6.5": 3.44
-        },
-        "RADAR X": {
-          "sapma": -0.3125,
-          "lig_ortalama": 3.1283783783783785,
-          "takim_ortalama": 2.5
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 79.35,
-          "2.5": 58.08,
-          "3.5": 36.61,
-          "4.5": 21.38,
-          "5.5": 10.76,
-          "6.5": 5.7
-        }
-      },
-      "olasiliklar": {
-        "1.5": 79.35,
-        "2.5": 58.08,
-        "3.5": 36.61,
-        "4.5": 21.38,
-        "5.5": 10.76,
-        "6.5": 5.7
-      }
-    },
-    {
-      "id": "esp.1|401882761",
-      "lig": "esp.1",
-      "tarih": "2026-12-20T17:30:00+00:00",
-      "ev_sahibi": "Getafe",
-      "deplasman": "Levante",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 148,
-      "ev_gecmis_mac": 7,
-      "dep_gecmis_mac": 6,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": {
-          "1.5": 76.42,
-          "2.5": 52.4,
-          "3.5": 30.2,
-          "4.5": 14.81,
-          "5.5": 6.28,
-          "6.5": 2.33
-        },
-        "RADAR X": {
-          "sapma": -0.3125,
-          "lig_ortalama": 3.1283783783783785,
-          "takim_ortalama": 2.5
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 78.05,
-          "2.5": 56.2,
-          "3.5": 34.79,
-          "4.5": 20.06,
-          "5.5": 10.0,
-          "6.5": 5.33
-        }
-      },
-      "olasiliklar": {
-        "1.5": 78.05,
-        "2.5": 56.2,
-        "3.5": 34.79,
-        "4.5": 20.06,
-        "5.5": 10.0,
-        "6.5": 5.33
-      }
-    },
-    {
-      "id": "esp.1|401882763",
-      "lig": "esp.1",
-      "tarih": "2026-12-20T20:00:00+00:00",
-      "ev_sahibi": "Deportivo",
-      "deplasman": "Real Madrid",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 148,
-      "ev_gecmis_mac": 7,
-      "dep_gecmis_mac": 8,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": {
-          "1.5": 80.73,
-          "2.5": 58.66,
-          "3.5": 36.26,
-          "4.5": 19.22,
-          "5.5": 8.84,
-          "6.5": 3.58
-        },
-        "RADAR X": {
-          "sapma": -0.0638,
-          "lig_ortalama": 3.1283783783783785,
-          "takim_ortalama": 3
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 79.49,
-          "2.5": 58.28,
-          "3.5": 36.81,
-          "4.5": 21.53,
-          "5.5": 10.86,
-          "6.5": 5.74
-        }
-      },
-      "olasiliklar": {
-        "1.5": 79.49,
-        "2.5": 58.28,
-        "3.5": 36.81,
-        "4.5": 21.53,
-        "5.5": 10.86,
-        "6.5": 5.74
-      }
-    },
-    {
-      "id": "esp.2|401883085",
-      "lig": "esp.2",
-      "tarih": "2026-12-20T17:30:00+00:00",
-      "ev_sahibi": "FC Andorra",
-      "deplasman": "Cádiz",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 181,
-      "ev_gecmis_mac": 8,
-      "dep_gecmis_mac": 7,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": {
-          "1.5": 77.94,
-          "2.5": 54.54,
-          "3.5": 32.2,
-          "4.5": 16.22,
-          "5.5": 7.07,
-          "6.5": 2.71
-        },
-        "RADAR X": {
-          "sapma": 0.0912,
-          "lig_ortalama": 2.751381215469613,
-          "takim_ortalama": 2.9
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 76.93,
-          "2.5": 52.6,
-          "3.5": 31.69,
-          "4.5": 15.39,
-          "5.5": 5.86,
-          "6.5": 2.2
-        }
-      },
-      "olasiliklar": {
-        "1.5": 76.93,
-        "2.5": 52.6,
-        "3.5": 31.69,
-        "4.5": 15.39,
-        "5.5": 5.86,
-        "6.5": 2.2
-      }
-    },
-    {
-      "id": "esp.2|401883081",
-      "lig": "esp.2",
-      "tarih": "2026-12-20T17:30:00+00:00",
-      "ev_sahibi": "Sporting Gijón",
-      "deplasman": "Leganés",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 181,
-      "ev_gecmis_mac": 7,
-      "dep_gecmis_mac": 7,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": {
-          "1.5": 75.78,
-          "2.5": 51.52,
-          "3.5": 29.39,
-          "4.5": 14.25,
-          "5.5": 5.97,
-          "6.5": 2.19
-        },
-        "RADAR X": {
-          "sapma": 0.3367,
-          "lig_ortalama": 2.751381215469613,
-          "takim_ortalama": 3.3
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 76.21,
-          "2.5": 51.6,
-          "3.5": 30.75,
-          "4.5": 14.73,
-          "5.5": 5.49,
-          "6.5": 2.03
-        }
-      },
-      "olasiliklar": {
-        "1.5": 76.21,
-        "2.5": 51.6,
-        "3.5": 30.75,
-        "4.5": 14.73,
-        "5.5": 5.49,
-        "6.5": 2.03
-      }
-    },
-    {
-      "id": "esp.2|401882286",
-      "lig": "esp.2",
-      "tarih": "2026-12-20T20:00:00+00:00",
-      "ev_sahibi": "Castellón",
-      "deplasman": "Granada",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 181,
-      "ev_gecmis_mac": 7,
-      "dep_gecmis_mac": 8,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": {
-          "1.5": 75.91,
-          "2.5": 51.7,
-          "3.5": 29.55,
-          "4.5": 14.36,
-          "5.5": 6.03,
-          "6.5": 2.22
-        },
-        "RADAR X": {
-          "sapma": -0.3384,
-          "lig_ortalama": 2.751381215469613,
-          "takim_ortalama": 2.2
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 76.25,
-          "2.5": 51.65,
-          "3.5": 30.81,
-          "4.5": 14.77,
-          "5.5": 5.51,
-          "6.5": 2.04
-        }
-      },
-      "olasiliklar": {
-        "1.5": 76.25,
-        "2.5": 51.65,
-        "3.5": 30.81,
-        "4.5": 14.77,
-        "5.5": 5.51,
-        "6.5": 2.04
-      }
-    },
-    {
-      "id": "ger.1|401884694",
-      "lig": "ger.1",
-      "tarih": "2026-12-20T16:30:00+00:00",
-      "ev_sahibi": "1. FC Union Berlin",
-      "deplasman": "TSG Hoffenheim",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 123,
-      "ev_gecmis_mac": 7,
-      "dep_gecmis_mac": 6,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.5672,
-          "lig_ortalama": 3.4878048780487805,
-          "takim_ortalama": 2.4
-        },
-        "TEMPO X": {
-          "1.5": 85.57,
-          "2.5": 66.95,
-          "3.5": 45.79,
-          "4.5": 27.47,
-          "5.5": 14.6,
-          "6.5": 6.95
-        },
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 83.92,
-          "2.5": 66.94,
-          "3.5": 46.55,
-          "4.5": 26.79,
-          "5.5": 13.08,
-          "6.5": 6.44
-        }
-      },
-      "olasiliklar": {
-        "1.5": 83.92,
-        "2.5": 66.94,
-        "3.5": 46.55,
-        "4.5": 26.79,
-        "5.5": 13.08,
-        "6.5": 6.44
-      }
-    },
-    {
-      "id": "ger.1|401884693",
-      "lig": "ger.1",
-      "tarih": "2026-12-20T18:30:00+00:00",
-      "ev_sahibi": "Schalke 04",
-      "deplasman": "Borussia Mönchengladbach",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 123,
-      "ev_gecmis_mac": 6,
-      "dep_gecmis_mac": 7,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.4629,
-          "lig_ortalama": 3.4878048780487805,
-          "takim_ortalama": 2.6
-        },
-        "TEMPO X": {
-          "1.5": 85.57,
-          "2.5": 66.95,
-          "3.5": 45.79,
-          "4.5": 27.47,
-          "5.5": 14.6,
-          "6.5": 6.95
-        },
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 83.18,
-          "2.5": 65.75,
-          "3.5": 45.29,
-          "4.5": 25.77,
-          "5.5": 12.43,
-          "6.5": 6.09
-        }
-      },
-      "olasiliklar": {
-        "1.5": 83.18,
-        "2.5": 65.75,
-        "3.5": 45.29,
-        "4.5": 25.77,
-        "5.5": 12.43,
-        "6.5": 6.09
-      }
-    },
-    {
-      "id": "ger.3|dvm-ol-84916",
-      "lig": "ger.3",
-      "tarih": "2026-12-20T18:30:00+00:00",
-      "ev_sahibi": "Fortuna Düsseldorf",
-      "deplasman": "Rot-Weiss Essen",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "YETERSIZ_VERI",
-      "lig_gecmis_mac": 0,
-      "ev_gecmis_mac": 0,
-      "dep_gecmis_mac": 0,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": null,
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": null
-      },
-      "olasiliklar": null
-    },
-    {
-      "id": "gre.1|401896802",
-      "lig": "gre.1",
-      "tarih": "2026-12-20T16:30:00+00:00",
-      "ev_sahibi": "OFI Crete",
-      "deplasman": "Kalamata",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 94,
-      "ev_gecmis_mac": 6,
-      "dep_gecmis_mac": 6,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.0364,
-          "lig_ortalama": 2.75531914893617,
-          "takim_ortalama": 2.7
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 77.67,
-          "2.5": 52.22,
-          "3.5": 28.62,
-          "4.5": 13.27,
-          "5.5": 4.97,
-          "6.5": 2.14
-        }
-      },
-      "olasiliklar": {
-        "1.5": 77.67,
-        "2.5": 52.22,
-        "3.5": 28.62,
-        "4.5": 13.27,
-        "5.5": 4.97,
-        "6.5": 2.14
-      }
-    },
-    {
-      "id": "gre.1|401896707",
-      "lig": "gre.1",
-      "tarih": "2026-12-20T17:30:00+00:00",
-      "ev_sahibi": "Aris",
-      "deplasman": "AEK Athens",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 94,
-      "ev_gecmis_mac": 6,
-      "dep_gecmis_mac": 6,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.1678,
-          "lig_ortalama": 2.75531914893617,
-          "takim_ortalama": 2.5
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 77.48,
-          "2.5": 51.96,
-          "3.5": 28.39,
-          "4.5": 13.12,
-          "5.5": 4.89,
-          "6.5": 2.1
-        }
-      },
-      "olasiliklar": {
-        "1.5": 77.48,
-        "2.5": 51.96,
-        "3.5": 28.39,
-        "4.5": 13.12,
-        "5.5": 4.89,
-        "6.5": 2.1
-      }
-    },
-    {
-      "id": "ita.1|401875045",
-      "lig": "ita.1",
-      "tarih": "2026-12-20T17:00:00+00:00",
-      "ev_sahibi": "Genoa",
-      "deplasman": "Udinese",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 145,
-      "ev_gecmis_mac": 7,
-      "dep_gecmis_mac": 7,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.3696,
-          "lig_ortalama": 3.1724137931034484,
-          "takim_ortalama": 2.5
-        },
-        "TEMPO X": null,
-        "MATRIX X": {
-          "1.5": 82.71,
-          "2.5": 61.59,
-          "3.5": 37.41,
-          "4.5": 21.16,
-          "5.5": 11.14,
-          "6.5": 4.62
-        },
-        "MERSIN": {
-          "1.5": 82.7,
-          "2.5": 61.59,
-          "3.5": 37.45,
-          "4.5": 21.17,
-          "5.5": 11.17,
-          "6.5": 4.63
-        }
-      },
-      "olasiliklar": {
-        "1.5": 82.7,
-        "2.5": 61.59,
-        "3.5": 37.45,
-        "4.5": 21.17,
-        "5.5": 11.17,
-        "6.5": 4.63
-      }
-    },
-    {
-      "id": "ita.1|401874777",
-      "lig": "ita.1",
-      "tarih": "2026-12-20T19:45:00+00:00",
-      "ev_sahibi": "Atalanta",
-      "deplasman": "Napoli",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 145,
-      "ev_gecmis_mac": 7,
-      "dep_gecmis_mac": 6,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.235,
-          "lig_ortalama": 3.1724137931034484,
-          "takim_ortalama": 3.6
-        },
-        "TEMPO X": null,
-        "MATRIX X": {
-          "1.5": 83.08,
-          "2.5": 62.19,
-          "3.5": 38.04,
-          "4.5": 21.65,
-          "5.5": 11.48,
-          "6.5": 4.81
-        },
-        "MERSIN": {
-          "1.5": 83.06,
-          "2.5": 62.18,
-          "3.5": 38.09,
-          "4.5": 21.68,
-          "5.5": 11.5,
-          "6.5": 4.81
-        }
-      },
-      "olasiliklar": {
-        "1.5": 83.06,
-        "2.5": 62.18,
-        "3.5": 38.09,
-        "4.5": 21.68,
-        "5.5": 11.5,
-        "6.5": 4.81
-      }
-    },
-    {
-      "id": "ita.2|401899480",
-      "lig": "ita.2",
-      "tarih": "2026-12-20T16:15:00+00:00",
-      "ev_sahibi": "Palermo",
-      "deplasman": "Virtus Entella",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 168,
-      "ev_gecmis_mac": 7,
-      "dep_gecmis_mac": 7,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.2799,
-          "lig_ortalama": 2.7023809523809526,
-          "takim_ortalama": 3.1
-        },
-        "TEMPO X": null,
-        "MATRIX X": {
-          "1.5": 78.07,
-          "2.5": 51.29,
-          "3.5": 29.52,
-          "4.5": 13.36,
-          "5.5": 5.23,
-          "6.5": 1.87
-        },
-        "MERSIN": {
-          "1.5": 77.98,
-          "2.5": 51.28,
-          "3.5": 29.55,
-          "4.5": 13.52,
-          "5.5": 5.42,
-          "6.5": 1.98
-        }
-      },
-      "olasiliklar": {
-        "1.5": 77.98,
-        "2.5": 51.28,
-        "3.5": 29.55,
-        "4.5": 13.52,
-        "5.5": 5.42,
-        "6.5": 1.98
-      }
-    },
-    {
-      "id": "ned.1|401875505",
-      "lig": "ned.1",
-      "tarih": "2026-12-20T19:00:00+00:00",
-      "ev_sahibi": "PSV Eindhoven",
-      "deplasman": "PEC Zwolle",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 122,
-      "ev_gecmis_mac": 6,
-      "dep_gecmis_mac": 6,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.279,
-          "lig_ortalama": 3.6721311475409837,
-          "takim_ortalama": 3.1
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 85.89,
-          "2.5": 68.6,
-          "3.5": 50.15,
-          "4.5": 30.19,
-          "5.5": 16.35,
-          "6.5": 8.94
-        }
-      },
-      "olasiliklar": {
-        "1.5": 85.89,
-        "2.5": 68.6,
-        "3.5": 50.15,
-        "4.5": 30.19,
-        "5.5": 16.35,
-        "6.5": 8.94
-      }
-    },
-    {
-      "id": "por.1|401885365",
-      "lig": "por.1",
-      "tarih": "2026-12-20T18:00:00+00:00",
-      "ev_sahibi": "Estrela",
-      "deplasman": "Maritimo",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 103,
-      "ev_gecmis_mac": 6,
-      "dep_gecmis_mac": 5,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": {
-          "1.5": 78.76,
-          "2.5": 55.73,
-          "3.5": 33.35,
-          "4.5": 17.05,
-          "5.5": 7.55,
-          "6.5": 2.94
-        },
-        "RADAR X": {
-          "sapma": 0.3235,
-          "lig_ortalama": 2.70873786407767,
-          "takim_ortalama": 3.2
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 75.95,
-          "2.5": 54.3,
-          "3.5": 31.71,
-          "4.5": 14.5,
-          "5.5": 5.08,
-          "6.5": 1.67
-        }
-      },
-      "olasiliklar": {
-        "1.5": 75.95,
-        "2.5": 54.3,
-        "3.5": 31.71,
-        "4.5": 14.5,
-        "5.5": 5.08,
-        "6.5": 1.67
-      }
-    },
-    {
-      "id": "por.1|401885359",
-      "lig": "por.1",
-      "tarih": "2026-12-20T20:30:00+00:00",
-      "ev_sahibi": "Santa Clara",
-      "deplasman": "Vitória de Guimaraes",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 103,
-      "ev_gecmis_mac": 5,
-      "dep_gecmis_mac": 5,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": {
-          "1.5": 70.7,
-          "2.5": 44.91,
-          "3.5": 23.66,
-          "4.5": 10.52,
-          "5.5": 4.02,
-          "6.5": 1.34
-        },
-        "RADAR X": {
-          "sapma": -0.4667,
-          "lig_ortalama": 2.70873786407767,
-          "takim_ortalama": 2
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 73.26,
-          "2.5": 50.69,
-          "3.5": 28.48,
-          "4.5": 12.33,
-          "5.5": 3.9,
-          "6.5": 1.14
-        }
-      },
-      "olasiliklar": {
-        "1.5": 73.26,
-        "2.5": 50.69,
-        "3.5": 28.48,
-        "4.5": 12.33,
-        "5.5": 3.9,
-        "6.5": 1.14
-      }
-    },
-    {
-      "id": "rsa.1|401901977",
-      "lig": "rsa.1",
-      "tarih": "2026-12-20T16:00:00+00:00",
-      "ev_sahibi": "Durban City",
-      "deplasman": "Chippa United",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 31,
-      "ev_gecmis_mac": 2,
-      "dep_gecmis_mac": 2,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": null,
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 54.35,
-          "2.5": 27.43,
-          "3.5": 13.16,
-          "4.5": 5.96,
-          "5.5": 2.62,
-          "6.5": 0.34
-        }
-      },
-      "olasiliklar": {
-        "1.5": 54.35,
-        "2.5": 27.43,
-        "3.5": 13.16,
-        "4.5": 5.96,
-        "5.5": 2.62,
-        "6.5": 0.34
-      }
-    },
-    {
-      "id": "tur.1|401888215",
-      "lig": "tur.1",
-      "tarih": "2026-12-20T16:00:00+00:00",
-      "ev_sahibi": "Besiktas",
-      "deplasman": "Caykur Rizespor",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 122,
-      "ev_gecmis_mac": 7,
-      "dep_gecmis_mac": 7,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.0703,
-          "lig_ortalama": 3.0737704918032787,
-          "takim_ortalama": 3.2
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 81.3,
-          "2.5": 61.16,
-          "3.5": 37.44,
-          "4.5": 20.14,
-          "5.5": 10.08,
-          "6.5": 4.54
-        }
-      },
-      "olasiliklar": {
-        "1.5": 81.3,
-        "2.5": 61.16,
-        "3.5": 37.44,
-        "4.5": 20.14,
-        "5.5": 10.08,
-        "6.5": 4.54
-      }
-    },
     {
       "id": "aus.1|401892117",
       "lig": "aus.1",
       "tarih": "2026-12-21T08:00:00+00:00",
       "ev_sahibi": "Macarthur FC",
       "deplasman": "Central Coast Mariners FC",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 32,
+      "lig_gecmis_mac": 33,
       "ev_gecmis_mac": 3,
       "dep_gecmis_mac": 2,
       "motorlar": {
@@ -2607,56 +26,21 @@
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 66.71,
-          "2.5": 50.43,
-          "3.5": 25.5,
-          "4.5": 13.11,
-          "5.5": 6.47,
-          "6.5": 3.08
+          "1.5": 67.25,
+          "2.5": 49.48,
+          "3.5": 24.93,
+          "4.5": 12.72,
+          "5.5": 6.21,
+          "6.5": 2.93
         }
       },
       "olasiliklar": {
-        "1.5": 66.71,
-        "2.5": 50.43,
-        "3.5": 25.5,
-        "4.5": 13.11,
-        "5.5": 6.47,
-        "6.5": 3.08
-      }
-    },
-    {
-      "id": "gua.1|401942453",
-      "lig": "gua.1",
-      "tarih": "2026-12-21T00:00:00+00:00",
-      "ev_sahibi": "Municipal",
-      "deplasman": "Xelajú MC",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 30,
-      "ev_gecmis_mac": 3,
-      "dep_gecmis_mac": 4,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": null,
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 71.79,
-          "2.5": 36.86,
-          "3.5": 20.03,
-          "4.5": 7.52,
-          "5.5": 1.5,
-          "6.5": 0.47
-        }
-      },
-      "olasiliklar": {
-        "1.5": 71.79,
-        "2.5": 36.86,
-        "3.5": 20.03,
-        "4.5": 7.52,
-        "5.5": 1.5,
-        "6.5": 0.47
+        "1.5": 67.25,
+        "2.5": 49.48,
+        "3.5": 24.93,
+        "4.5": 12.72,
+        "5.5": 6.21,
+        "6.5": 2.93
       }
     },
     {
@@ -2665,9 +49,9 @@
       "tarih": "2026-12-21T14:00:00+00:00",
       "ev_sahibi": "Mumbai City FC",
       "deplasman": "Inter Kashi",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 38,
+      "lig_gecmis_mac": 40,
       "ev_gecmis_mac": 3,
       "dep_gecmis_mac": 1,
       "motorlar": {
@@ -2676,29 +60,29 @@
         "RADAR X": null,
         "TEMPO X": null,
         "MATRIX X": {
-          "1.5": 78.4,
-          "2.5": 55.79,
-          "3.5": 36.3,
-          "4.5": 19.31,
-          "5.5": 9.05,
-          "6.5": 5.06
+          "1.5": 76.79,
+          "2.5": 54.65,
+          "3.5": 34.59,
+          "4.5": 18.39,
+          "5.5": 8.64,
+          "6.5": 4.86
         },
         "MERSIN": {
-          "1.5": 78.4,
-          "2.5": 55.79,
-          "3.5": 36.3,
-          "4.5": 19.33,
-          "5.5": 9.13,
-          "6.5": 5.06
+          "1.5": 76.79,
+          "2.5": 54.65,
+          "3.5": 34.59,
+          "4.5": 18.4,
+          "5.5": 8.72,
+          "6.5": 4.86
         }
       },
       "olasiliklar": {
-        "1.5": 78.4,
-        "2.5": 55.79,
-        "3.5": 36.3,
-        "4.5": 19.33,
-        "5.5": 9.13,
-        "6.5": 5.06
+        "1.5": 76.79,
+        "2.5": 54.65,
+        "3.5": 34.59,
+        "4.5": 18.4,
+        "5.5": 8.72,
+        "6.5": 4.86
       }
     },
     {
@@ -2707,7 +91,7 @@
       "tarih": "2026-12-21T14:45:00+00:00",
       "ev_sahibi": "Al Riyadh",
       "deplasman": "Al Hilal",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 41,
       "ev_gecmis_mac": 2,
@@ -2749,44 +133,44 @@
       "tarih": "2026-12-21T20:00:00+00:00",
       "ev_sahibi": "Chelsea",
       "deplasman": "Aston Villa",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 145,
+      "lig_gecmis_mac": 149,
       "ev_gecmis_mac": 8,
       "dep_gecmis_mac": 6,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 79.31,
-          "2.5": 49.66,
-          "3.5": 31.72,
-          "4.5": 15.86,
-          "5.5": 5.52,
-          "6.5": 2.76
+          "1.5": 79.87,
+          "2.5": 51.01,
+          "3.5": 32.89,
+          "4.5": 16.11,
+          "5.5": 5.37,
+          "6.5": 2.68
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.6578,
-          "lig_ortalama": 2.793103448275862,
+          "sapma": 0.6413,
+          "lig_ortalama": 2.825503355704698,
           "takim_ortalama": 3.9
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 79.95,
-          "2.5": 55.41,
-          "3.5": 34.7,
-          "4.5": 18.21,
-          "5.5": 7.89,
-          "6.5": 3.43
+          "1.5": 80.47,
+          "2.5": 56.29,
+          "3.5": 35.46,
+          "4.5": 18.53,
+          "5.5": 7.97,
+          "6.5": 3.46
         }
       },
       "olasiliklar": {
-        "1.5": 79.95,
-        "2.5": 55.41,
-        "3.5": 34.7,
-        "4.5": 18.21,
-        "5.5": 7.89,
-        "6.5": 3.43
+        "1.5": 80.47,
+        "2.5": 56.29,
+        "3.5": 35.46,
+        "4.5": 18.53,
+        "5.5": 7.97,
+        "6.5": 3.46
       }
     },
     {
@@ -2795,44 +179,44 @@
       "tarih": "2026-12-21T20:00:00+00:00",
       "ev_sahibi": "Athletic Club",
       "deplasman": "Real Betis",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 148,
+      "lig_gecmis_mac": 153,
       "ev_gecmis_mac": 7,
       "dep_gecmis_mac": 7,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": {
-          "1.5": 81.19,
-          "2.5": 59.35,
-          "3.5": 36.97,
-          "4.5": 19.76,
-          "5.5": 9.17,
-          "6.5": 3.75
+          "1.5": 81.04,
+          "2.5": 59.13,
+          "3.5": 36.74,
+          "4.5": 19.58,
+          "5.5": 9.07,
+          "6.5": 3.69
         },
         "RADAR X": {
-          "sapma": -0.213,
-          "lig_ortalama": 3.1283783783783785,
+          "sapma": -0.206,
+          "lig_ortalama": 3.111111111111111,
           "takim_ortalama": 2.7
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 79.64,
-          "2.5": 58.51,
-          "3.5": 37.05,
-          "4.5": 21.71,
-          "5.5": 10.97,
-          "6.5": 5.8
+          "1.5": 79.57,
+          "2.5": 58.16,
+          "3.5": 36.68,
+          "4.5": 21.51,
+          "5.5": 10.71,
+          "6.5": 5.63
         }
       },
       "olasiliklar": {
-        "1.5": 79.64,
-        "2.5": 58.51,
-        "3.5": 37.05,
-        "4.5": 21.71,
-        "5.5": 10.97,
-        "6.5": 5.8
+        "1.5": 79.57,
+        "2.5": 58.16,
+        "3.5": 36.68,
+        "4.5": 21.51,
+        "5.5": 10.71,
+        "6.5": 5.63
       }
     },
     {
@@ -2841,44 +225,44 @@
       "tarih": "2026-12-21T19:30:00+00:00",
       "ev_sahibi": "RC Celta Fortuna",
       "deplasman": "Eldense",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 181,
+      "lig_gecmis_mac": 186,
       "ev_gecmis_mac": 8,
       "dep_gecmis_mac": 8,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": {
-          "1.5": 73.49,
-          "2.5": 48.45,
-          "3.5": 26.66,
-          "4.5": 12.43,
-          "5.5": 4.99,
-          "6.5": 1.76
+          "1.5": 73.1,
+          "2.5": 47.95,
+          "3.5": 26.22,
+          "4.5": 12.14,
+          "5.5": 4.84,
+          "6.5": 1.69
         },
         "RADAR X": {
-          "sapma": -0.0315,
-          "lig_ortalama": 2.751381215469613,
+          "sapma": -0.0092,
+          "lig_ortalama": 2.71505376344086,
           "takim_ortalama": 2.7
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 75.45,
-          "2.5": 50.57,
-          "3.5": 29.84,
-          "4.5": 14.13,
-          "5.5": 5.17,
-          "6.5": 1.89
+          "1.5": 74.77,
+          "2.5": 49.83,
+          "3.5": 29.13,
+          "4.5": 13.71,
+          "5.5": 4.98,
+          "6.5": 1.81
         }
       },
       "olasiliklar": {
-        "1.5": 75.45,
-        "2.5": 50.57,
-        "3.5": 29.84,
-        "4.5": 14.13,
-        "5.5": 5.17,
-        "6.5": 1.89
+        "1.5": 74.77,
+        "2.5": 49.83,
+        "3.5": 29.13,
+        "4.5": 13.71,
+        "5.5": 4.98,
+        "6.5": 1.81
       }
     },
     {
@@ -2887,9 +271,9 @@
       "tarih": "2026-12-22T11:30:00+00:00",
       "ev_sahibi": "Bengaluru FC",
       "deplasman": "Punjab FC",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 38,
+      "lig_gecmis_mac": 40,
       "ev_gecmis_mac": 2,
       "dep_gecmis_mac": 5,
       "motorlar": {
@@ -2898,29 +282,29 @@
         "RADAR X": null,
         "TEMPO X": null,
         "MATRIX X": {
-          "1.5": 78.4,
-          "2.5": 55.79,
-          "3.5": 36.3,
-          "4.5": 19.31,
-          "5.5": 9.05,
-          "6.5": 5.06
+          "1.5": 76.79,
+          "2.5": 54.65,
+          "3.5": 34.59,
+          "4.5": 18.39,
+          "5.5": 8.64,
+          "6.5": 4.86
         },
         "MERSIN": {
-          "1.5": 78.4,
-          "2.5": 55.79,
-          "3.5": 36.3,
-          "4.5": 19.33,
-          "5.5": 9.13,
-          "6.5": 5.06
+          "1.5": 76.79,
+          "2.5": 54.65,
+          "3.5": 34.59,
+          "4.5": 18.4,
+          "5.5": 8.72,
+          "6.5": 4.86
         }
       },
       "olasiliklar": {
-        "1.5": 78.4,
-        "2.5": 55.79,
-        "3.5": 36.3,
-        "4.5": 19.33,
-        "5.5": 9.13,
-        "6.5": 5.06
+        "1.5": 76.79,
+        "2.5": 54.65,
+        "3.5": 34.59,
+        "4.5": 18.4,
+        "5.5": 8.72,
+        "6.5": 4.86
       }
     },
     {
@@ -2929,7 +313,7 @@
       "tarih": "2026-12-21T17:00:00+00:00",
       "ev_sahibi": "Al Ittihad",
       "deplasman": "Al Shabab",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 41,
       "ev_gecmis_mac": 2,
@@ -2971,44 +355,44 @@
       "tarih": "2026-12-21T18:45:00+00:00",
       "ev_sahibi": "Rio Ave",
       "deplasman": "Benfica",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 103,
+      "lig_gecmis_mac": 106,
       "ev_gecmis_mac": 6,
       "dep_gecmis_mac": 6,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": {
-          "1.5": 82.37,
-          "2.5": 61.2,
-          "3.5": 38.89,
-          "4.5": 21.26,
-          "5.5": 10.11,
-          "6.5": 4.23
+          "1.5": 82.21,
+          "2.5": 60.94,
+          "3.5": 38.61,
+          "4.5": 21.04,
+          "5.5": 9.97,
+          "6.5": 4.16
         },
         "RADAR X": {
-          "sapma": 0.8502,
-          "lig_ortalama": 2.70873786407767,
+          "sapma": 0.8733,
+          "lig_ortalama": 2.688679245283019,
           "takim_ortalama": 4
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 77.15,
-          "2.5": 56.12,
-          "3.5": 33.56,
-          "4.5": 15.91,
-          "5.5": 5.93,
-          "6.5": 2.11
+          "1.5": 77.22,
+          "2.5": 55.34,
+          "3.5": 33.01,
+          "4.5": 15.61,
+          "5.5": 5.81,
+          "6.5": 2.06
         }
       },
       "olasiliklar": {
-        "1.5": 77.15,
-        "2.5": 56.12,
-        "3.5": 33.56,
-        "4.5": 15.91,
-        "5.5": 5.93,
-        "6.5": 2.11
+        "1.5": 77.22,
+        "2.5": 55.34,
+        "3.5": 33.01,
+        "4.5": 15.61,
+        "5.5": 5.81,
+        "6.5": 2.06
       }
     },
     {
@@ -3017,44 +401,44 @@
       "tarih": "2026-12-21T20:45:00+00:00",
       "ev_sahibi": "FC Famalicao",
       "deplasman": "FC Porto",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 103,
+      "lig_gecmis_mac": 106,
       "ev_gecmis_mac": 5,
       "dep_gecmis_mac": 6,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": {
-          "1.5": 75.91,
-          "2.5": 51.69,
-          "3.5": 29.54,
-          "4.5": 14.36,
-          "5.5": 6.03,
-          "6.5": 2.22
+          "1.5": 75.68,
+          "2.5": 51.37,
+          "3.5": 29.26,
+          "4.5": 14.16,
+          "5.5": 5.92,
+          "6.5": 2.17
         },
         "RADAR X": {
-          "sapma": 0.0601,
-          "lig_ortalama": 2.70873786407767,
+          "sapma": 0.0741,
+          "lig_ortalama": 2.688679245283019,
           "takim_ortalama": 2.8
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 74.99,
-          "2.5": 52.95,
-          "3.5": 30.45,
-          "4.5": 13.61,
-          "5.5": 4.57,
-          "6.5": 1.44
+          "1.5": 75.04,
+          "2.5": 52.15,
+          "3.5": 29.89,
+          "4.5": 13.32,
+          "5.5": 4.46,
+          "6.5": 1.39
         }
       },
       "olasiliklar": {
-        "1.5": 74.99,
-        "2.5": 52.95,
-        "3.5": 30.45,
-        "4.5": 13.61,
-        "5.5": 4.57,
-        "6.5": 1.44
+        "1.5": 75.04,
+        "2.5": 52.15,
+        "3.5": 29.89,
+        "4.5": 13.32,
+        "5.5": 4.46,
+        "6.5": 1.39
       }
     },
     {
@@ -3063,37 +447,37 @@
       "tarih": "2026-12-21T17:00:00+00:00",
       "ev_sahibi": "Trabzonspor",
       "deplasman": "Kocaelispor",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 122,
+      "lig_gecmis_mac": 125,
       "ev_gecmis_mac": 6,
       "dep_gecmis_mac": 7,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.3195,
-          "lig_ortalama": 3.0737704918032787,
+          "sapma": -0.3174,
+          "lig_ortalama": 3.064,
           "takim_ortalama": 2.5
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 79.75,
-          "2.5": 58.78,
-          "3.5": 35.03,
-          "4.5": 18.3,
-          "5.5": 8.95,
-          "6.5": 3.96
+          "1.5": 79.92,
+          "2.5": 58.77,
+          "3.5": 34.63,
+          "4.5": 18.02,
+          "5.5": 8.76,
+          "6.5": 3.85
         }
       },
       "olasiliklar": {
-        "1.5": 79.75,
-        "2.5": 58.78,
-        "3.5": 35.03,
-        "4.5": 18.3,
-        "5.5": 8.95,
-        "6.5": 3.96
+        "1.5": 79.92,
+        "2.5": 58.77,
+        "3.5": 34.63,
+        "4.5": 18.02,
+        "5.5": 8.76,
+        "6.5": 3.85
       }
     },
     {
@@ -3102,7 +486,7 @@
       "tarih": "2026-12-22T19:45:00+00:00",
       "ev_sahibi": "Mansfield Town",
       "deplasman": "Leyton Orient",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 207,
       "ev_gecmis_mac": 8,
@@ -3148,9 +532,9 @@
       "tarih": "2026-12-22T14:00:00+00:00",
       "ev_sahibi": "FC GOA",
       "deplasman": "Mohun Bagan Super Giant",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 38,
+      "lig_gecmis_mac": 40,
       "ev_gecmis_mac": 3,
       "dep_gecmis_mac": 4,
       "motorlar": {
@@ -3159,29 +543,29 @@
         "RADAR X": null,
         "TEMPO X": null,
         "MATRIX X": {
-          "1.5": 78.4,
-          "2.5": 55.79,
-          "3.5": 36.3,
-          "4.5": 19.31,
-          "5.5": 9.05,
-          "6.5": 5.06
+          "1.5": 76.79,
+          "2.5": 54.65,
+          "3.5": 34.59,
+          "4.5": 18.39,
+          "5.5": 8.64,
+          "6.5": 4.86
         },
         "MERSIN": {
-          "1.5": 78.4,
-          "2.5": 55.79,
-          "3.5": 36.3,
-          "4.5": 19.33,
-          "5.5": 9.13,
-          "6.5": 5.06
+          "1.5": 76.79,
+          "2.5": 54.65,
+          "3.5": 34.59,
+          "4.5": 18.4,
+          "5.5": 8.72,
+          "6.5": 4.86
         }
       },
       "olasiliklar": {
-        "1.5": 78.4,
-        "2.5": 55.79,
-        "3.5": 36.3,
-        "4.5": 19.33,
-        "5.5": 9.13,
-        "6.5": 5.06
+        "1.5": 76.79,
+        "2.5": 54.65,
+        "3.5": 34.59,
+        "4.5": 18.4,
+        "5.5": 8.72,
+        "6.5": 4.86
       }
     },
     {
@@ -3190,44 +574,44 @@
       "tarih": "2026-12-22T18:45:00+00:00",
       "ev_sahibi": "Braga",
       "deplasman": "Académico de Viseu",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 103,
+      "lig_gecmis_mac": 106,
       "ev_gecmis_mac": 6,
       "dep_gecmis_mac": 5,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": {
-          "1.5": 74.16,
-          "2.5": 49.34,
-          "3.5": 27.43,
-          "4.5": 12.94,
-          "5.5": 5.26,
-          "6.5": 1.87
+          "1.5": 73.92,
+          "2.5": 49.02,
+          "3.5": 27.15,
+          "4.5": 12.75,
+          "5.5": 5.16,
+          "6.5": 1.83
         },
         "RADAR X": {
-          "sapma": -0.0058,
-          "lig_ortalama": 2.70873786407767,
+          "sapma": 0.0075,
+          "lig_ortalama": 2.688679245283019,
           "takim_ortalama": 2.7
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 74.41,
-          "2.5": 52.17,
-          "3.5": 29.74,
-          "4.5": 13.13,
-          "5.5": 4.31,
-          "6.5": 1.32
+          "1.5": 74.46,
+          "2.5": 51.36,
+          "3.5": 29.19,
+          "4.5": 12.85,
+          "5.5": 4.21,
+          "6.5": 1.28
         }
       },
       "olasiliklar": {
-        "1.5": 74.41,
-        "2.5": 52.17,
-        "3.5": 29.74,
-        "4.5": 13.13,
-        "5.5": 4.31,
-        "6.5": 1.32
+        "1.5": 74.46,
+        "2.5": 51.36,
+        "3.5": 29.19,
+        "4.5": 12.85,
+        "5.5": 4.21,
+        "6.5": 1.28
       }
     },
     {
@@ -3236,44 +620,44 @@
       "tarih": "2026-12-22T20:45:00+00:00",
       "ev_sahibi": "Sporting CP",
       "deplasman": "Estoril",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 103,
+      "lig_gecmis_mac": 106,
       "ev_gecmis_mac": 5,
       "dep_gecmis_mac": 5,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": {
-          "1.5": 77.55,
-          "2.5": 53.98,
-          "3.5": 31.68,
-          "4.5": 15.85,
-          "5.5": 6.86,
-          "6.5": 2.6
+          "1.5": 77.33,
+          "2.5": 53.67,
+          "3.5": 31.38,
+          "4.5": 15.64,
+          "5.5": 6.74,
+          "6.5": 2.55
         },
         "RADAR X": {
-          "sapma": 0.2576,
-          "lig_ortalama": 2.70873786407767,
+          "sapma": 0.2739,
+          "lig_ortalama": 2.688679245283019,
           "takim_ortalama": 3.1
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 75.54,
-          "2.5": 53.71,
-          "3.5": 31.16,
-          "4.5": 14.1,
-          "5.5": 4.85,
-          "6.5": 1.56
+          "1.5": 75.59,
+          "2.5": 52.91,
+          "3.5": 30.6,
+          "4.5": 13.81,
+          "5.5": 4.74,
+          "6.5": 1.52
         }
       },
       "olasiliklar": {
-        "1.5": 75.54,
-        "2.5": 53.71,
-        "3.5": 31.16,
-        "4.5": 14.1,
-        "5.5": 4.85,
-        "6.5": 1.56
+        "1.5": 75.59,
+        "2.5": 52.91,
+        "3.5": 30.6,
+        "4.5": 13.81,
+        "5.5": 4.74,
+        "6.5": 1.52
       }
     },
     {
@@ -3282,37 +666,37 @@
       "tarih": "2026-12-23T18:00:00+00:00",
       "ev_sahibi": "Olympiacos",
       "deplasman": "AEK Athens",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 94,
-      "ev_gecmis_mac": 5,
-      "dep_gecmis_mac": 6,
+      "lig_gecmis_mac": 98,
+      "ev_gecmis_mac": 6,
+      "dep_gecmis_mac": 7,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.0294,
-          "lig_ortalama": 2.75531914893617,
-          "takim_ortalama": 2.8
+          "sapma": 0.1076,
+          "lig_ortalama": 2.7346938775510203,
+          "takim_ortalama": 2.9
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 78.03,
-          "2.5": 52.72,
-          "3.5": 29.07,
-          "4.5": 13.58,
-          "5.5": 5.14,
-          "6.5": 2.21
+          "1.5": 77.15,
+          "2.5": 52.05,
+          "3.5": 28.82,
+          "4.5": 13.04,
+          "5.5": 4.89,
+          "6.5": 2.09
         }
       },
       "olasiliklar": {
-        "1.5": 78.03,
-        "2.5": 52.72,
-        "3.5": 29.07,
-        "4.5": 13.58,
-        "5.5": 5.14,
-        "6.5": 2.21
+        "1.5": 77.15,
+        "2.5": 52.05,
+        "3.5": 28.82,
+        "4.5": 13.04,
+        "5.5": 4.89,
+        "6.5": 2.09
       }
     },
     {
@@ -3321,7 +705,7 @@
       "tarih": "2026-12-23T19:30:00+00:00",
       "ev_sahibi": "Arbroath",
       "deplasman": "Inverness Caledonian Thistle",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 79,
       "ev_gecmis_mac": 8,
@@ -3360,7 +744,7 @@
       "tarih": "2026-12-23T19:45:00+00:00",
       "ev_sahibi": "Ayr United",
       "deplasman": "Greenock Morton",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 79,
       "ev_gecmis_mac": 8,
@@ -3399,11 +783,11 @@
       "tarih": "2026-12-26T08:40:00+00:00",
       "ev_sahibi": "Western Sydney Wanderers FC",
       "deplasman": "Newcastle Jets",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 32,
+      "lig_gecmis_mac": 33,
       "ev_gecmis_mac": 3,
-      "dep_gecmis_mac": 2,
+      "dep_gecmis_mac": 3,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": null,
@@ -3411,21 +795,21 @@
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 66.71,
-          "2.5": 50.43,
-          "3.5": 25.5,
-          "4.5": 13.11,
-          "5.5": 6.47,
-          "6.5": 3.08
+          "1.5": 67.25,
+          "2.5": 49.48,
+          "3.5": 24.93,
+          "4.5": 12.72,
+          "5.5": 6.21,
+          "6.5": 2.93
         }
       },
       "olasiliklar": {
-        "1.5": 66.71,
-        "2.5": 50.43,
-        "3.5": 25.5,
-        "4.5": 13.11,
-        "5.5": 6.47,
-        "6.5": 3.08
+        "1.5": 67.25,
+        "2.5": 49.48,
+        "3.5": 24.93,
+        "4.5": 12.72,
+        "5.5": 6.21,
+        "6.5": 2.93
       }
     },
     {
@@ -3434,44 +818,44 @@
       "tarih": "2026-12-26T12:30:00+00:00",
       "ev_sahibi": "Club Brugge",
       "deplasman": "Royal Charleroi SC",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 107,
+      "lig_gecmis_mac": 111,
       "ev_gecmis_mac": 5,
       "dep_gecmis_mac": 6,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.0333,
-          "lig_ortalama": 3.1588785046728973,
+          "sapma": -0.0554,
+          "lig_ortalama": 3.1981981981981984,
           "takim_ortalama": 3.1
         },
         "TEMPO X": null,
         "MATRIX X": {
-          "1.5": 81.17,
-          "2.5": 61.71,
-          "3.5": 39.36,
-          "4.5": 21.05,
-          "5.5": 10.77,
-          "6.5": 4.07
+          "1.5": 81.71,
+          "2.5": 62.31,
+          "3.5": 40.26,
+          "4.5": 21.79,
+          "5.5": 11.17,
+          "6.5": 4.14
         },
         "MERSIN": {
-          "1.5": 81.11,
-          "2.5": 61.71,
-          "3.5": 39.36,
-          "4.5": 21.05,
-          "5.5": 10.81,
-          "6.5": 4.08
+          "1.5": 81.65,
+          "2.5": 62.31,
+          "3.5": 40.26,
+          "4.5": 21.79,
+          "5.5": 11.2,
+          "6.5": 4.16
         }
       },
       "olasiliklar": {
-        "1.5": 81.11,
-        "2.5": 61.71,
-        "3.5": 39.36,
-        "4.5": 21.05,
-        "5.5": 10.81,
-        "6.5": 4.08
+        "1.5": 81.65,
+        "2.5": 62.31,
+        "3.5": 40.26,
+        "4.5": 21.79,
+        "5.5": 11.2,
+        "6.5": 4.16
       }
     },
     {
@@ -3480,44 +864,44 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "KV Kortrijk",
       "deplasman": "Cercle Brugge KSV",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 107,
+      "lig_gecmis_mac": 111,
       "ev_gecmis_mac": 6,
       "dep_gecmis_mac": 5,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.2027,
-          "lig_ortalama": 3.1588785046728973,
+          "sapma": -0.2246,
+          "lig_ortalama": 3.1981981981981984,
           "takim_ortalama": 2.8
         },
         "TEMPO X": null,
         "MATRIX X": {
-          "1.5": 80.73,
-          "2.5": 61.06,
-          "3.5": 38.67,
-          "4.5": 20.52,
-          "5.5": 10.41,
-          "6.5": 3.9
+          "1.5": 81.28,
+          "2.5": 61.67,
+          "3.5": 39.57,
+          "4.5": 21.24,
+          "5.5": 10.8,
+          "6.5": 3.97
         },
         "MERSIN": {
-          "1.5": 80.69,
-          "2.5": 61.05,
-          "3.5": 38.68,
-          "4.5": 20.52,
-          "5.5": 10.47,
-          "6.5": 3.9
+          "1.5": 81.24,
+          "2.5": 61.66,
+          "3.5": 39.58,
+          "4.5": 21.25,
+          "5.5": 10.87,
+          "6.5": 3.98
         }
       },
       "olasiliklar": {
-        "1.5": 80.69,
-        "2.5": 61.05,
-        "3.5": 38.68,
-        "4.5": 20.52,
-        "5.5": 10.47,
-        "6.5": 3.9
+        "1.5": 81.24,
+        "2.5": 61.66,
+        "3.5": 39.58,
+        "4.5": 21.25,
+        "5.5": 10.87,
+        "6.5": 3.98
       }
     },
     {
@@ -3526,44 +910,44 @@
       "tarih": "2026-12-26T17:15:00+00:00",
       "ev_sahibi": "OH Leuven",
       "deplasman": "KVC Westerlo",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 107,
+      "lig_gecmis_mac": 111,
       "ev_gecmis_mac": 6,
       "dep_gecmis_mac": 5,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.1462,
-          "lig_ortalama": 3.1588785046728973,
+          "sapma": -0.1682,
+          "lig_ortalama": 3.1981981981981984,
           "takim_ortalama": 2.9
         },
         "TEMPO X": null,
         "MATRIX X": {
-          "1.5": 80.7,
-          "2.5": 61.02,
-          "3.5": 38.62,
-          "4.5": 20.48,
-          "5.5": 10.39,
-          "6.5": 3.89
+          "1.5": 81.25,
+          "2.5": 61.62,
+          "3.5": 39.52,
+          "4.5": 21.21,
+          "5.5": 10.77,
+          "6.5": 3.96
         },
         "MERSIN": {
-          "1.5": 80.66,
-          "2.5": 61.01,
-          "3.5": 38.63,
-          "4.5": 20.49,
-          "5.5": 10.45,
-          "6.5": 3.89
+          "1.5": 81.21,
+          "2.5": 61.62,
+          "3.5": 39.53,
+          "4.5": 21.22,
+          "5.5": 10.84,
+          "6.5": 3.97
         }
       },
       "olasiliklar": {
-        "1.5": 80.66,
-        "2.5": 61.01,
-        "3.5": 38.63,
-        "4.5": 20.49,
-        "5.5": 10.45,
-        "6.5": 3.89
+        "1.5": 81.21,
+        "2.5": 61.62,
+        "3.5": 39.53,
+        "4.5": 21.22,
+        "5.5": 10.84,
+        "6.5": 3.97
       }
     },
     {
@@ -3572,44 +956,44 @@
       "tarih": "2026-12-26T19:45:00+00:00",
       "ev_sahibi": "RAAL La Louvière",
       "deplasman": "Waasland-Beveren",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 107,
+      "lig_gecmis_mac": 111,
       "ev_gecmis_mac": 6,
       "dep_gecmis_mac": 5,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.0232,
-          "lig_ortalama": 3.1588785046728973,
+          "sapma": 0.001,
+          "lig_ortalama": 3.1981981981981984,
           "takim_ortalama": 3.2
         },
         "TEMPO X": null,
         "MATRIX X": {
-          "1.5": 81.31,
-          "2.5": 61.91,
-          "3.5": 39.58,
-          "4.5": 21.22,
-          "5.5": 10.89,
-          "6.5": 4.13
+          "1.5": 81.84,
+          "2.5": 62.51,
+          "3.5": 40.47,
+          "4.5": 21.96,
+          "5.5": 11.28,
+          "6.5": 4.2
         },
         "MERSIN": {
-          "1.5": 81.23,
-          "2.5": 61.91,
-          "3.5": 39.58,
-          "4.5": 21.23,
-          "5.5": 10.92,
-          "6.5": 4.14
+          "1.5": 81.77,
+          "2.5": 62.51,
+          "3.5": 40.48,
+          "4.5": 21.96,
+          "5.5": 11.32,
+          "6.5": 4.22
         }
       },
       "olasiliklar": {
-        "1.5": 81.23,
-        "2.5": 61.91,
-        "3.5": 39.58,
-        "4.5": 21.23,
-        "5.5": 10.92,
-        "6.5": 4.14
+        "1.5": 81.77,
+        "2.5": 62.51,
+        "3.5": 40.48,
+        "4.5": 21.96,
+        "5.5": 11.32,
+        "6.5": 4.22
       }
     },
     {
@@ -3618,44 +1002,44 @@
       "tarih": "2026-12-26T19:45:00+00:00",
       "ev_sahibi": "Standard Liege",
       "deplasman": "Union St.-Gilloise",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 107,
-      "ev_gecmis_mac": 5,
+      "lig_gecmis_mac": 111,
+      "ev_gecmis_mac": 6,
       "dep_gecmis_mac": 6,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.3156,
-          "lig_ortalama": 3.1588785046728973,
-          "takim_ortalama": 2.6
+          "sapma": -0.2811,
+          "lig_ortalama": 3.1981981981981984,
+          "takim_ortalama": 2.7
         },
         "TEMPO X": null,
         "MATRIX X": {
-          "1.5": 80.2,
-          "2.5": 60.27,
-          "3.5": 37.84,
-          "4.5": 19.87,
-          "5.5": 9.98,
-          "6.5": 3.7
+          "1.5": 80.63,
+          "2.5": 60.69,
+          "3.5": 38.52,
+          "4.5": 20.42,
+          "5.5": 10.25,
+          "6.5": 3.71
         },
         "MERSIN": {
-          "1.5": 80.15,
-          "2.5": 60.25,
-          "3.5": 37.87,
-          "4.5": 19.91,
-          "5.5": 10.1,
-          "6.5": 3.72
+          "1.5": 80.58,
+          "2.5": 60.66,
+          "3.5": 38.57,
+          "4.5": 20.49,
+          "5.5": 10.4,
+          "6.5": 3.75
         }
       },
       "olasiliklar": {
-        "1.5": 80.15,
-        "2.5": 60.25,
-        "3.5": 37.87,
-        "4.5": 19.91,
-        "5.5": 10.1,
-        "6.5": 3.72
+        "1.5": 80.58,
+        "2.5": 60.66,
+        "3.5": 38.57,
+        "4.5": 20.49,
+        "5.5": 10.4,
+        "6.5": 3.75
       }
     },
     {
@@ -3664,44 +1048,44 @@
       "tarih": "2026-12-26T12:30:00+00:00",
       "ev_sahibi": "Aston Villa",
       "deplasman": "Leeds United",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 145,
+      "lig_gecmis_mac": 149,
       "ev_gecmis_mac": 8,
       "dep_gecmis_mac": 7,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 79.31,
-          "2.5": 49.66,
-          "3.5": 31.72,
-          "4.5": 15.86,
-          "5.5": 5.52,
-          "6.5": 2.76
+          "1.5": 79.87,
+          "2.5": 51.01,
+          "3.5": 32.89,
+          "4.5": 16.11,
+          "5.5": 5.37,
+          "6.5": 2.68
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.293,
-          "lig_ortalama": 2.793103448275862,
+          "sapma": -0.3136,
+          "lig_ortalama": 2.825503355704698,
           "takim_ortalama": 2.3
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 76.51,
-          "2.5": 50.36,
-          "3.5": 29.75,
-          "4.5": 14.55,
-          "5.5": 5.72,
-          "6.5": 2.35
+          "1.5": 77.06,
+          "2.5": 51.26,
+          "3.5": 30.5,
+          "4.5": 14.85,
+          "5.5": 5.77,
+          "6.5": 2.36
         }
       },
       "olasiliklar": {
-        "1.5": 76.51,
-        "2.5": 50.36,
-        "3.5": 29.75,
-        "4.5": 14.55,
-        "5.5": 5.72,
-        "6.5": 2.35
+        "1.5": 77.06,
+        "2.5": 51.26,
+        "3.5": 30.5,
+        "4.5": 14.85,
+        "5.5": 5.77,
+        "6.5": 2.36
       }
     },
     {
@@ -3710,44 +1094,44 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Everton",
       "deplasman": "Sunderland",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 145,
+      "lig_gecmis_mac": 149,
       "ev_gecmis_mac": 6,
       "dep_gecmis_mac": 7,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 79.31,
-          "2.5": 49.66,
-          "3.5": 31.72,
-          "4.5": 15.86,
-          "5.5": 5.52,
-          "6.5": 2.76
+          "1.5": 79.87,
+          "2.5": 51.01,
+          "3.5": 32.89,
+          "4.5": 16.11,
+          "5.5": 5.37,
+          "6.5": 2.68
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.293,
-          "lig_ortalama": 2.793103448275862,
+          "sapma": -0.3136,
+          "lig_ortalama": 2.825503355704698,
           "takim_ortalama": 2.3
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 77.67,
-          "2.5": 51.93,
-          "3.5": 31.17,
-          "4.5": 15.52,
-          "5.5": 6.24,
-          "6.5": 2.59
+          "1.5": 78.21,
+          "2.5": 52.84,
+          "3.5": 31.94,
+          "4.5": 15.83,
+          "5.5": 6.3,
+          "6.5": 2.6
         }
       },
       "olasiliklar": {
-        "1.5": 77.67,
-        "2.5": 51.93,
-        "3.5": 31.17,
-        "4.5": 15.52,
-        "5.5": 6.24,
-        "6.5": 2.59
+        "1.5": 78.21,
+        "2.5": 52.84,
+        "3.5": 31.94,
+        "4.5": 15.83,
+        "5.5": 6.3,
+        "6.5": 2.6
       }
     },
     {
@@ -3756,44 +1140,44 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Fulham",
       "deplasman": "Brighton & Hove Albion",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 145,
+      "lig_gecmis_mac": 149,
       "ev_gecmis_mac": 6,
       "dep_gecmis_mac": 8,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 79.31,
-          "2.5": 49.66,
-          "3.5": 31.72,
-          "4.5": 15.86,
-          "5.5": 5.52,
-          "6.5": 2.76
+          "1.5": 79.87,
+          "2.5": 51.01,
+          "3.5": 32.89,
+          "4.5": 16.11,
+          "5.5": 5.37,
+          "6.5": 2.68
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.7684,
-          "lig_ortalama": 2.793103448275862,
+          "sapma": -0.7911,
+          "lig_ortalama": 2.825503355704698,
           "takim_ortalama": 1.5
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 76.67,
-          "2.5": 50.57,
-          "3.5": 29.93,
-          "4.5": 14.67,
-          "5.5": 5.78,
-          "6.5": 2.38
+          "1.5": 77.22,
+          "2.5": 51.48,
+          "3.5": 30.69,
+          "4.5": 14.97,
+          "5.5": 5.83,
+          "6.5": 2.39
         }
       },
       "olasiliklar": {
-        "1.5": 76.67,
-        "2.5": 50.57,
-        "3.5": 29.93,
-        "4.5": 14.67,
-        "5.5": 5.78,
-        "6.5": 2.38
+        "1.5": 77.22,
+        "2.5": 51.48,
+        "3.5": 30.69,
+        "4.5": 14.97,
+        "5.5": 5.83,
+        "6.5": 2.39
       }
     },
     {
@@ -3802,44 +1186,44 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Ipswich Town",
       "deplasman": "Brentford",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 145,
+      "lig_gecmis_mac": 149,
       "ev_gecmis_mac": 6,
       "dep_gecmis_mac": 7,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 79.31,
-          "2.5": 49.66,
-          "3.5": 31.72,
-          "4.5": 15.86,
-          "5.5": 5.52,
-          "6.5": 2.76
+          "1.5": 79.87,
+          "2.5": 51.01,
+          "3.5": 32.89,
+          "4.5": 16.11,
+          "5.5": 5.37,
+          "6.5": 2.68
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.0635,
-          "lig_ortalama": 2.793103448275862,
+          "sapma": 0.0445,
+          "lig_ortalama": 2.825503355704698,
           "takim_ortalama": 2.9
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 77.67,
-          "2.5": 51.93,
-          "3.5": 31.17,
-          "4.5": 15.52,
-          "5.5": 6.24,
-          "6.5": 2.59
+          "1.5": 78.21,
+          "2.5": 52.84,
+          "3.5": 31.94,
+          "4.5": 15.83,
+          "5.5": 6.3,
+          "6.5": 2.6
         }
       },
       "olasiliklar": {
-        "1.5": 77.67,
-        "2.5": 51.93,
-        "3.5": 31.17,
-        "4.5": 15.52,
-        "5.5": 6.24,
-        "6.5": 2.59
+        "1.5": 78.21,
+        "2.5": 52.84,
+        "3.5": 31.94,
+        "4.5": 15.83,
+        "5.5": 6.3,
+        "6.5": 2.6
       }
     },
     {
@@ -3848,44 +1232,44 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Tottenham Hotspur",
       "deplasman": "AFC Bournemouth",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 145,
+      "lig_gecmis_mac": 149,
       "ev_gecmis_mac": 8,
       "dep_gecmis_mac": 6,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 79.31,
-          "2.5": 49.66,
-          "3.5": 31.72,
-          "4.5": 15.86,
-          "5.5": 5.52,
-          "6.5": 2.76
+          "1.5": 79.87,
+          "2.5": 51.01,
+          "3.5": 32.89,
+          "4.5": 16.11,
+          "5.5": 5.37,
+          "6.5": 2.68
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.2418,
-          "lig_ortalama": 2.793103448275862,
+          "sapma": 0.2235,
+          "lig_ortalama": 2.825503355704698,
           "takim_ortalama": 3.2
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 78.28,
-          "2.5": 52.81,
-          "3.5": 32.01,
-          "4.5": 16.12,
-          "5.5": 6.59,
-          "6.5": 2.75
+          "1.5": 78.82,
+          "2.5": 53.71,
+          "3.5": 32.77,
+          "4.5": 16.44,
+          "5.5": 6.65,
+          "6.5": 2.77
         }
       },
       "olasiliklar": {
-        "1.5": 78.28,
-        "2.5": 52.81,
-        "3.5": 32.01,
-        "4.5": 16.12,
-        "5.5": 6.59,
-        "6.5": 2.75
+        "1.5": 78.82,
+        "2.5": 53.71,
+        "3.5": 32.77,
+        "4.5": 16.44,
+        "5.5": 6.65,
+        "6.5": 2.77
       }
     },
     {
@@ -3894,44 +1278,44 @@
       "tarih": "2026-12-26T17:30:00+00:00",
       "ev_sahibi": "Hull City",
       "deplasman": "Liverpool",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 145,
+      "lig_gecmis_mac": 149,
       "ev_gecmis_mac": 7,
       "dep_gecmis_mac": 6,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 79.31,
-          "2.5": 49.66,
-          "3.5": 31.72,
-          "4.5": 15.86,
-          "5.5": 5.52,
-          "6.5": 2.76
+          "1.5": 79.87,
+          "2.5": 51.01,
+          "3.5": 32.89,
+          "4.5": 16.11,
+          "5.5": 5.37,
+          "6.5": 2.68
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.1742,
-          "lig_ortalama": 2.793103448275862,
+          "sapma": -0.1943,
+          "lig_ortalama": 2.825503355704698,
           "takim_ortalama": 2.5
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 76.59,
-          "2.5": 50.47,
-          "3.5": 29.85,
-          "4.5": 14.62,
-          "5.5": 5.75,
-          "6.5": 2.36
+          "1.5": 77.15,
+          "2.5": 51.38,
+          "3.5": 30.61,
+          "4.5": 14.92,
+          "5.5": 5.8,
+          "6.5": 2.37
         }
       },
       "olasiliklar": {
-        "1.5": 76.59,
-        "2.5": 50.47,
-        "3.5": 29.85,
-        "4.5": 14.62,
-        "5.5": 5.75,
-        "6.5": 2.36
+        "1.5": 77.15,
+        "2.5": 51.38,
+        "3.5": 30.61,
+        "4.5": 14.92,
+        "5.5": 5.8,
+        "6.5": 2.37
       }
     },
     {
@@ -3940,44 +1324,44 @@
       "tarih": "2026-12-26T20:00:00+00:00",
       "ev_sahibi": "Newcastle United",
       "deplasman": "Manchester City",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 145,
+      "lig_gecmis_mac": 149,
       "ev_gecmis_mac": 7,
       "dep_gecmis_mac": 7,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 79.31,
-          "2.5": 49.66,
-          "3.5": 31.72,
-          "4.5": 15.86,
-          "5.5": 5.52,
-          "6.5": 2.76
+          "1.5": 79.87,
+          "2.5": 51.01,
+          "3.5": 32.89,
+          "4.5": 16.11,
+          "5.5": 5.37,
+          "6.5": 2.68
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.1147,
-          "lig_ortalama": 2.793103448275862,
+          "sapma": -0.1346,
+          "lig_ortalama": 2.825503355704698,
           "takim_ortalama": 2.6
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 77.53,
-          "2.5": 51.74,
-          "3.5": 31.0,
-          "4.5": 15.4,
-          "5.5": 6.17,
-          "6.5": 2.55
+          "1.5": 78.08,
+          "2.5": 52.65,
+          "3.5": 31.76,
+          "4.5": 15.7,
+          "5.5": 6.23,
+          "6.5": 2.57
         }
       },
       "olasiliklar": {
-        "1.5": 77.53,
-        "2.5": 51.74,
-        "3.5": 31.0,
-        "4.5": 15.4,
-        "5.5": 6.17,
-        "6.5": 2.55
+        "1.5": 78.08,
+        "2.5": 52.65,
+        "3.5": 31.76,
+        "4.5": 15.7,
+        "5.5": 6.23,
+        "6.5": 2.57
       }
     },
     {
@@ -3986,7 +1370,7 @@
       "tarih": "2026-12-26T12:30:00+00:00",
       "ev_sahibi": "Bolton Wanderers",
       "deplasman": "Burnley",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 240,
       "ev_gecmis_mac": 10,
@@ -4032,7 +1416,7 @@
       "tarih": "2026-12-26T12:30:00+00:00",
       "ev_sahibi": "Sheffield United",
       "deplasman": "Middlesbrough",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 240,
       "ev_gecmis_mac": 10,
@@ -4078,7 +1462,7 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Blackburn Rovers",
       "deplasman": "Birmingham City",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 240,
       "ev_gecmis_mac": 10,
@@ -4124,7 +1508,7 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Cardiff City",
       "deplasman": "Millwall",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 240,
       "ev_gecmis_mac": 10,
@@ -4170,7 +1554,7 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Charlton Athletic",
       "deplasman": "Southampton",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 240,
       "ev_gecmis_mac": 10,
@@ -4216,7 +1600,7 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Lincoln City",
       "deplasman": "West Bromwich Albion",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 240,
       "ev_gecmis_mac": 10,
@@ -4262,7 +1646,7 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Portsmouth",
       "deplasman": "Watford",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 240,
       "ev_gecmis_mac": 10,
@@ -4308,7 +1692,7 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Preston North End",
       "deplasman": "Derby County",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 240,
       "ev_gecmis_mac": 10,
@@ -4354,7 +1738,7 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Queens Park Rangers",
       "deplasman": "Bristol City",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 240,
       "ev_gecmis_mac": 10,
@@ -4400,7 +1784,7 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Stoke City",
       "deplasman": "Wrexham",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 240,
       "ev_gecmis_mac": 10,
@@ -4446,7 +1830,7 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "West Ham United",
       "deplasman": "Norwich City",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 240,
       "ev_gecmis_mac": 10,
@@ -4492,7 +1876,7 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Wolverhampton Wanderers",
       "deplasman": "Swansea City",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 240,
       "ev_gecmis_mac": 10,
@@ -4538,7 +1922,7 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Bradford City",
       "deplasman": "Stockport County",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 207,
       "ev_gecmis_mac": 9,
@@ -4584,7 +1968,7 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Burton Albion",
       "deplasman": "Sheffield Wednesday",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 207,
       "ev_gecmis_mac": 9,
@@ -4630,7 +2014,7 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Doncaster Rovers",
       "deplasman": "Wigan Athletic",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 207,
       "ev_gecmis_mac": 8,
@@ -4676,7 +2060,7 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Huddersfield Town",
       "deplasman": "Blackpool",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 207,
       "ev_gecmis_mac": 9,
@@ -4722,7 +2106,7 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Leicester City",
       "deplasman": "AFC Wimbledon",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 207,
       "ev_gecmis_mac": 8,
@@ -4768,7 +2152,7 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Luton Town",
       "deplasman": "Bromley",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 207,
       "ev_gecmis_mac": 8,
@@ -4814,7 +2198,7 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Mansfield Town",
       "deplasman": "Barnsley",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 207,
       "ev_gecmis_mac": 8,
@@ -4860,7 +2244,7 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Milton Keynes Dons",
       "deplasman": "Leyton Orient",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 207,
       "ev_gecmis_mac": 9,
@@ -4906,7 +2290,7 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Notts County",
       "deplasman": "Cambridge United",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 207,
       "ev_gecmis_mac": 8,
@@ -4952,7 +2336,7 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Oxford United",
       "deplasman": "Plymouth Argyle",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 207,
       "ev_gecmis_mac": 9,
@@ -4998,7 +2382,7 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Peterborough United",
       "deplasman": "Wycombe Wanderers",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 207,
       "ev_gecmis_mac": 9,
@@ -5044,7 +2428,7 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Stevenage",
       "deplasman": "Reading",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 207,
       "ev_gecmis_mac": 8,
@@ -5090,44 +2474,44 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Barnet",
       "deplasman": "Colchester United",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 213,
+      "lig_gecmis_mac": 214,
       "ev_gecmis_mac": 9,
       "dep_gecmis_mac": 9,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 77.46,
-          "2.5": 49.3,
-          "3.5": 31.92,
-          "4.5": 15.96,
-          "5.5": 5.63,
+          "1.5": 77.1,
+          "2.5": 49.07,
+          "3.5": 31.78,
+          "4.5": 15.89,
+          "5.5": 5.61,
           "6.5": 0.47
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.2094,
-          "lig_ortalama": 2.7370892018779345,
+          "sapma": -0.2043,
+          "lig_ortalama": 2.7289719626168223,
           "takim_ortalama": 2.4
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 76.47,
-          "2.5": 50.95,
-          "3.5": 30.39,
-          "4.5": 14.93,
-          "5.5": 5.92,
-          "6.5": 1.64
+          "1.5": 76.27,
+          "2.5": 50.77,
+          "3.5": 30.25,
+          "4.5": 14.84,
+          "5.5": 5.87,
+          "6.5": 1.63
         }
       },
       "olasiliklar": {
-        "1.5": 76.47,
-        "2.5": 50.95,
-        "3.5": 30.39,
-        "4.5": 14.93,
-        "5.5": 5.92,
-        "6.5": 1.64
+        "1.5": 76.27,
+        "2.5": 50.77,
+        "3.5": 30.25,
+        "4.5": 14.84,
+        "5.5": 5.87,
+        "6.5": 1.63
       }
     },
     {
@@ -5136,44 +2520,44 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Bristol Rovers",
       "deplasman": "Walsall",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 213,
+      "lig_gecmis_mac": 214,
       "ev_gecmis_mac": 9,
       "dep_gecmis_mac": 9,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 77.46,
-          "2.5": 49.3,
-          "3.5": 31.92,
-          "4.5": 15.96,
-          "5.5": 5.63,
+          "1.5": 77.1,
+          "2.5": 49.07,
+          "3.5": 31.78,
+          "4.5": 15.89,
+          "5.5": 5.61,
           "6.5": 0.47
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.2715,
-          "lig_ortalama": 2.7370892018779345,
+          "sapma": -0.2664,
+          "lig_ortalama": 2.7289719626168223,
           "takim_ortalama": 2.3
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 74.62,
-          "2.5": 48.53,
-          "3.5": 28.29,
-          "4.5": 13.56,
-          "5.5": 5.2,
-          "6.5": 1.33
+          "1.5": 74.42,
+          "2.5": 48.36,
+          "3.5": 28.15,
+          "4.5": 13.47,
+          "5.5": 5.16,
+          "6.5": 1.32
         }
       },
       "olasiliklar": {
-        "1.5": 74.62,
-        "2.5": 48.53,
-        "3.5": 28.29,
-        "4.5": 13.56,
-        "5.5": 5.2,
-        "6.5": 1.33
+        "1.5": 74.42,
+        "2.5": 48.36,
+        "3.5": 28.15,
+        "4.5": 13.47,
+        "5.5": 5.16,
+        "6.5": 1.32
       }
     },
     {
@@ -5182,44 +2566,44 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Cheltenham Town",
       "deplasman": "Port Vale",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 213,
+      "lig_gecmis_mac": 214,
       "ev_gecmis_mac": 9,
       "dep_gecmis_mac": 9,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 77.46,
-          "2.5": 49.3,
-          "3.5": 31.92,
-          "4.5": 15.96,
-          "5.5": 5.63,
+          "1.5": 77.1,
+          "2.5": 49.07,
+          "3.5": 31.78,
+          "4.5": 15.89,
+          "5.5": 5.61,
           "6.5": 0.47
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.474,
-          "lig_ortalama": 2.7370892018779345,
+          "sapma": 0.4788,
+          "lig_ortalama": 2.7289719626168223,
           "takim_ortalama": 3.5
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 77.62,
-          "2.5": 52.59,
-          "3.5": 31.96,
-          "4.5": 16.05,
-          "5.5": 6.56,
-          "6.5": 1.95
+          "1.5": 77.43,
+          "2.5": 52.42,
+          "3.5": 31.82,
+          "4.5": 15.96,
+          "5.5": 6.51,
+          "6.5": 1.93
         }
       },
       "olasiliklar": {
-        "1.5": 77.62,
-        "2.5": 52.59,
-        "3.5": 31.96,
-        "4.5": 16.05,
-        "5.5": 6.56,
-        "6.5": 1.95
+        "1.5": 77.43,
+        "2.5": 52.42,
+        "3.5": 31.82,
+        "4.5": 15.96,
+        "5.5": 6.51,
+        "6.5": 1.93
       }
     },
     {
@@ -5228,44 +2612,44 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Chesterfield",
       "deplasman": "Northampton Town",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 213,
+      "lig_gecmis_mac": 214,
       "ev_gecmis_mac": 9,
       "dep_gecmis_mac": 9,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 77.46,
-          "2.5": 49.3,
-          "3.5": 31.92,
-          "4.5": 15.96,
-          "5.5": 5.63,
+          "1.5": 77.1,
+          "2.5": 49.07,
+          "3.5": 31.78,
+          "4.5": 15.89,
+          "5.5": 5.61,
           "6.5": 0.47
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.1473,
-          "lig_ortalama": 2.7370892018779345,
+          "sapma": -0.1422,
+          "lig_ortalama": 2.7289719626168223,
           "takim_ortalama": 2.5
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 76.31,
-          "2.5": 50.74,
-          "3.5": 30.2,
-          "4.5": 14.8,
-          "5.5": 5.84,
-          "6.5": 1.61
+          "1.5": 76.12,
+          "2.5": 50.56,
+          "3.5": 30.06,
+          "4.5": 14.71,
+          "5.5": 5.8,
+          "6.5": 1.59
         }
       },
       "olasiliklar": {
-        "1.5": 76.31,
-        "2.5": 50.74,
-        "3.5": 30.2,
-        "4.5": 14.8,
-        "5.5": 5.84,
-        "6.5": 1.61
+        "1.5": 76.12,
+        "2.5": 50.56,
+        "3.5": 30.06,
+        "4.5": 14.71,
+        "5.5": 5.8,
+        "6.5": 1.59
       }
     },
     {
@@ -5274,44 +2658,44 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Crawley Town",
       "deplasman": "Gillingham",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 213,
+      "lig_gecmis_mac": 214,
       "ev_gecmis_mac": 9,
       "dep_gecmis_mac": 9,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 77.46,
-          "2.5": 49.3,
-          "3.5": 31.92,
-          "4.5": 15.96,
-          "5.5": 5.63,
+          "1.5": 77.1,
+          "2.5": 49.07,
+          "3.5": 31.78,
+          "4.5": 15.89,
+          "5.5": 5.61,
           "6.5": 0.47
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.0391,
-          "lig_ortalama": 2.7370892018779345,
+          "sapma": 0.0441,
+          "lig_ortalama": 2.7289719626168223,
           "takim_ortalama": 2.8
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 77.62,
-          "2.5": 52.59,
-          "3.5": 31.96,
-          "4.5": 16.05,
-          "5.5": 6.56,
-          "6.5": 1.95
+          "1.5": 77.43,
+          "2.5": 52.42,
+          "3.5": 31.82,
+          "4.5": 15.96,
+          "5.5": 6.51,
+          "6.5": 1.93
         }
       },
       "olasiliklar": {
-        "1.5": 77.62,
-        "2.5": 52.59,
-        "3.5": 31.96,
-        "4.5": 16.05,
-        "5.5": 6.56,
-        "6.5": 1.95
+        "1.5": 77.43,
+        "2.5": 52.42,
+        "3.5": 31.82,
+        "4.5": 15.96,
+        "5.5": 6.51,
+        "6.5": 1.93
       }
     },
     {
@@ -5320,44 +2704,44 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Exeter City",
       "deplasman": "Newport County",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 213,
+      "lig_gecmis_mac": 214,
       "ev_gecmis_mac": 9,
       "dep_gecmis_mac": 9,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 77.46,
-          "2.5": 49.3,
-          "3.5": 31.92,
-          "4.5": 15.96,
-          "5.5": 5.63,
+          "1.5": 77.1,
+          "2.5": 49.07,
+          "3.5": 31.78,
+          "4.5": 15.89,
+          "5.5": 5.61,
           "6.5": 0.47
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.1012,
-          "lig_ortalama": 2.7370892018779345,
+          "sapma": 0.1062,
+          "lig_ortalama": 2.7289719626168223,
           "takim_ortalama": 2.9
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 74.05,
-          "2.5": 47.85,
-          "3.5": 27.74,
-          "4.5": 13.22,
-          "5.5": 5.03,
-          "6.5": 1.26
+          "1.5": 73.85,
+          "2.5": 47.67,
+          "3.5": 27.6,
+          "4.5": 13.14,
+          "5.5": 5.0,
+          "6.5": 1.25
         }
       },
       "olasiliklar": {
-        "1.5": 74.05,
-        "2.5": 47.85,
-        "3.5": 27.74,
-        "4.5": 13.22,
-        "5.5": 5.03,
-        "6.5": 1.26
+        "1.5": 73.85,
+        "2.5": 47.67,
+        "3.5": 27.6,
+        "4.5": 13.14,
+        "5.5": 5.0,
+        "6.5": 1.25
       }
     },
     {
@@ -5366,44 +2750,44 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Fleetwood Town",
       "deplasman": "Crewe Alexandra",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 213,
+      "lig_gecmis_mac": 214,
       "ev_gecmis_mac": 9,
       "dep_gecmis_mac": 9,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 77.46,
-          "2.5": 49.3,
-          "3.5": 31.92,
-          "4.5": 15.96,
-          "5.5": 5.63,
+          "1.5": 77.1,
+          "2.5": 49.07,
+          "3.5": 31.78,
+          "4.5": 15.89,
+          "5.5": 5.61,
           "6.5": 0.47
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.3497,
-          "lig_ortalama": 2.7370892018779345,
+          "sapma": 0.3546,
+          "lig_ortalama": 2.7289719626168223,
           "takim_ortalama": 3.3
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 76.0,
-          "2.5": 50.31,
-          "3.5": 29.81,
-          "4.5": 14.53,
-          "5.5": 5.7,
-          "6.5": 1.55
+          "1.5": 75.8,
+          "2.5": 50.13,
+          "3.5": 29.67,
+          "4.5": 14.45,
+          "5.5": 5.66,
+          "6.5": 1.53
         }
       },
       "olasiliklar": {
-        "1.5": 76.0,
-        "2.5": 50.31,
-        "3.5": 29.81,
-        "4.5": 14.53,
-        "5.5": 5.7,
-        "6.5": 1.55
+        "1.5": 75.8,
+        "2.5": 50.13,
+        "3.5": 29.67,
+        "4.5": 14.45,
+        "5.5": 5.66,
+        "6.5": 1.53
       }
     },
     {
@@ -5412,44 +2796,44 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Oldham Athletic",
       "deplasman": "York City",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 213,
+      "lig_gecmis_mac": 214,
       "ev_gecmis_mac": 9,
       "dep_gecmis_mac": 9,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 77.46,
-          "2.5": 49.3,
-          "3.5": 31.92,
-          "4.5": 15.96,
-          "5.5": 5.63,
+          "1.5": 77.1,
+          "2.5": 49.07,
+          "3.5": 31.78,
+          "4.5": 15.89,
+          "5.5": 5.61,
           "6.5": 0.47
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.2255,
-          "lig_ortalama": 2.7370892018779345,
+          "sapma": 0.2304,
+          "lig_ortalama": 2.7289719626168223,
           "takim_ortalama": 3.1
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 76.92,
-          "2.5": 51.58,
-          "3.5": 30.98,
-          "4.5": 15.34,
-          "5.5": 6.14,
-          "6.5": 1.75
+          "1.5": 76.72,
+          "2.5": 51.4,
+          "3.5": 30.83,
+          "4.5": 15.25,
+          "5.5": 6.1,
+          "6.5": 1.73
         }
       },
       "olasiliklar": {
-        "1.5": 76.92,
-        "2.5": 51.58,
-        "3.5": 30.98,
-        "4.5": 15.34,
-        "5.5": 6.14,
-        "6.5": 1.75
+        "1.5": 76.72,
+        "2.5": 51.4,
+        "3.5": 30.83,
+        "4.5": 15.25,
+        "5.5": 6.1,
+        "6.5": 1.73
       }
     },
     {
@@ -5458,44 +2842,44 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Rotherham United",
       "deplasman": "Rochdale",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 213,
+      "lig_gecmis_mac": 214,
       "ev_gecmis_mac": 8,
       "dep_gecmis_mac": 9,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 77.46,
-          "2.5": 49.3,
-          "3.5": 31.92,
-          "4.5": 15.96,
-          "5.5": 5.63,
+          "1.5": 77.1,
+          "2.5": 49.07,
+          "3.5": 31.78,
+          "4.5": 15.89,
+          "5.5": 5.61,
           "6.5": 0.47
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 1.1573,
-          "lig_ortalama": 2.7370892018779345,
+          "sapma": 1.162,
+          "lig_ortalama": 2.7289719626168223,
           "takim_ortalama": 4.6
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 78.66,
-          "2.5": 54.19,
-          "3.5": 33.6,
-          "4.5": 17.31,
-          "5.5": 7.33,
-          "6.5": 2.35
+          "1.5": 78.47,
+          "2.5": 54.02,
+          "3.5": 33.45,
+          "4.5": 17.22,
+          "5.5": 7.29,
+          "6.5": 2.33
         }
       },
       "olasiliklar": {
-        "1.5": 78.66,
-        "2.5": 54.19,
-        "3.5": 33.6,
-        "4.5": 17.31,
-        "5.5": 7.33,
-        "6.5": 2.35
+        "1.5": 78.47,
+        "2.5": 54.02,
+        "3.5": 33.45,
+        "4.5": 17.22,
+        "5.5": 7.29,
+        "6.5": 2.33
       }
     },
     {
@@ -5504,44 +2888,44 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Salford City",
       "deplasman": "Grimsby Town",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 213,
+      "lig_gecmis_mac": 214,
       "ev_gecmis_mac": 9,
       "dep_gecmis_mac": 9,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 77.46,
-          "2.5": 49.3,
-          "3.5": 31.92,
-          "4.5": 15.96,
-          "5.5": 5.63,
+          "1.5": 77.1,
+          "2.5": 49.07,
+          "3.5": 31.78,
+          "4.5": 15.89,
+          "5.5": 5.61,
           "6.5": 0.47
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.2876,
-          "lig_ortalama": 2.7370892018779345,
+          "sapma": 0.2925,
+          "lig_ortalama": 2.7289719626168223,
           "takim_ortalama": 3.2
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 76.47,
-          "2.5": 50.95,
-          "3.5": 30.39,
-          "4.5": 14.93,
-          "5.5": 5.92,
-          "6.5": 1.64
+          "1.5": 76.27,
+          "2.5": 50.77,
+          "3.5": 30.25,
+          "4.5": 14.84,
+          "5.5": 5.87,
+          "6.5": 1.63
         }
       },
       "olasiliklar": {
-        "1.5": 76.47,
-        "2.5": 50.95,
-        "3.5": 30.39,
-        "4.5": 14.93,
-        "5.5": 5.92,
-        "6.5": 1.64
+        "1.5": 76.27,
+        "2.5": 50.77,
+        "3.5": 30.25,
+        "4.5": 14.84,
+        "5.5": 5.87,
+        "6.5": 1.63
       }
     },
     {
@@ -5550,44 +2934,44 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Shrewsbury Town",
       "deplasman": "Swindon Town",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 213,
+      "lig_gecmis_mac": 214,
       "ev_gecmis_mac": 9,
       "dep_gecmis_mac": 9,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 77.46,
-          "2.5": 49.3,
-          "3.5": 31.92,
-          "4.5": 15.96,
-          "5.5": 5.63,
+          "1.5": 77.1,
+          "2.5": 49.07,
+          "3.5": 31.78,
+          "4.5": 15.89,
+          "5.5": 5.61,
           "6.5": 0.47
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.1473,
-          "lig_ortalama": 2.7370892018779345,
+          "sapma": -0.1422,
+          "lig_ortalama": 2.7289719626168223,
           "takim_ortalama": 2.5
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 75.15,
-          "2.5": 49.21,
-          "3.5": 28.85,
-          "4.5": 13.91,
-          "5.5": 5.38,
-          "6.5": 1.4
+          "1.5": 74.96,
+          "2.5": 49.03,
+          "3.5": 28.71,
+          "4.5": 13.83,
+          "5.5": 5.33,
+          "6.5": 1.39
         }
       },
       "olasiliklar": {
-        "1.5": 75.15,
-        "2.5": 49.21,
-        "3.5": 28.85,
-        "4.5": 13.91,
-        "5.5": 5.38,
-        "6.5": 1.4
+        "1.5": 74.96,
+        "2.5": 49.03,
+        "3.5": 28.71,
+        "4.5": 13.83,
+        "5.5": 5.33,
+        "6.5": 1.39
       }
     },
     {
@@ -5596,44 +2980,44 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Tranmere Rovers",
       "deplasman": "Accrington Stanley",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 213,
+      "lig_gecmis_mac": 214,
       "ev_gecmis_mac": 9,
       "dep_gecmis_mac": 9,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 77.46,
-          "2.5": 49.3,
-          "3.5": 31.92,
-          "4.5": 15.96,
-          "5.5": 5.63,
+          "1.5": 77.1,
+          "2.5": 49.07,
+          "3.5": 31.78,
+          "4.5": 15.89,
+          "5.5": 5.61,
           "6.5": 0.47
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.4118,
-          "lig_ortalama": 2.7370892018779345,
+          "sapma": 0.4167,
+          "lig_ortalama": 2.7289719626168223,
           "takim_ortalama": 3.4
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 77.06,
-          "2.5": 51.78,
-          "3.5": 31.17,
-          "4.5": 15.48,
-          "5.5": 6.22,
-          "6.5": 1.79
+          "1.5": 76.87,
+          "2.5": 51.61,
+          "3.5": 31.03,
+          "4.5": 15.39,
+          "5.5": 6.18,
+          "6.5": 1.77
         }
       },
       "olasiliklar": {
-        "1.5": 77.06,
-        "2.5": 51.78,
-        "3.5": 31.17,
-        "4.5": 15.48,
-        "5.5": 6.22,
-        "6.5": 1.79
+        "1.5": 76.87,
+        "2.5": 51.61,
+        "3.5": 31.03,
+        "4.5": 15.39,
+        "5.5": 6.18,
+        "6.5": 1.77
       }
     },
     {
@@ -5642,43 +3026,43 @@
       "tarih": "2026-12-26T12:30:00+00:00",
       "ev_sahibi": "Aldershot Town",
       "deplasman": "Woking",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 228,
+      "lig_gecmis_mac": 231,
       "ev_gecmis_mac": 10,
       "dep_gecmis_mac": 10,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 84.65,
-          "2.5": 63.16,
-          "3.5": 38.16,
-          "4.5": 19.74,
-          "5.5": 8.77,
-          "6.5": 2.63
+          "1.5": 84.85,
+          "2.5": 63.2,
+          "3.5": 38.1,
+          "4.5": 19.91,
+          "5.5": 8.66,
+          "6.5": 2.6
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.1631,
-          "lig_ortalama": 3.162280701754386,
+          "sapma": -0.1649,
+          "lig_ortalama": 3.1645021645021645,
           "takim_ortalama": 2.9
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 82.88,
-          "2.5": 61.46,
+          "1.5": 82.96,
+          "2.5": 61.5,
           "3.5": 38.24,
-          "4.5": 20.43,
-          "5.5": 9.46,
+          "4.5": 20.51,
+          "5.5": 9.44,
           "6.5": 3.59
         }
       },
       "olasiliklar": {
-        "1.5": 82.88,
-        "2.5": 61.46,
+        "1.5": 82.96,
+        "2.5": 61.5,
         "3.5": 38.24,
-        "4.5": 20.43,
-        "5.5": 9.46,
+        "4.5": 20.51,
+        "5.5": 9.44,
         "6.5": 3.59
       }
     },
@@ -5688,43 +3072,43 @@
       "tarih": "2026-12-26T12:30:00+00:00",
       "ev_sahibi": "Eastleigh",
       "deplasman": "Worthing",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 228,
+      "lig_gecmis_mac": 231,
       "ev_gecmis_mac": 10,
       "dep_gecmis_mac": 10,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 84.65,
-          "2.5": 63.16,
-          "3.5": 38.16,
-          "4.5": 19.74,
-          "5.5": 8.77,
-          "6.5": 2.63
+          "1.5": 84.85,
+          "2.5": 63.2,
+          "3.5": 38.1,
+          "4.5": 19.91,
+          "5.5": 8.66,
+          "6.5": 2.6
         },
         "ATLAS X": null,
         "RADAR X": {
           "sapma": 0.5209,
-          "lig_ortalama": 3.162280701754386,
+          "lig_ortalama": 3.1645021645021645,
           "takim_ortalama": 4
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 83.75,
-          "2.5": 62.85,
-          "3.5": 39.72,
-          "4.5": 21.62,
-          "5.5": 10.22,
+          "1.5": 83.83,
+          "2.5": 62.89,
+          "3.5": 39.73,
+          "4.5": 21.7,
+          "5.5": 10.2,
           "6.5": 4.0
         }
       },
       "olasiliklar": {
-        "1.5": 83.75,
-        "2.5": 62.85,
-        "3.5": 39.72,
-        "4.5": 21.62,
-        "5.5": 10.22,
+        "1.5": 83.83,
+        "2.5": 62.89,
+        "3.5": 39.73,
+        "4.5": 21.7,
+        "5.5": 10.2,
         "6.5": 4.0
       }
     },
@@ -5734,44 +3118,44 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Barrow",
       "deplasman": "AFC Fylde",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 228,
+      "lig_gecmis_mac": 231,
       "ev_gecmis_mac": 8,
       "dep_gecmis_mac": 9,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 84.65,
-          "2.5": 63.16,
-          "3.5": 38.16,
-          "4.5": 19.74,
-          "5.5": 8.77,
-          "6.5": 2.63
+          "1.5": 84.85,
+          "2.5": 63.2,
+          "3.5": 38.1,
+          "4.5": 19.91,
+          "5.5": 8.66,
+          "6.5": 2.6
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.3344,
-          "lig_ortalama": 3.162280701754386,
+          "sapma": 0.3339,
+          "lig_ortalama": 3.1645021645021645,
           "takim_ortalama": 3.7
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 83.47,
-          "2.5": 62.4,
-          "3.5": 39.23,
-          "4.5": 21.22,
-          "5.5": 9.96,
-          "6.5": 3.86
+          "1.5": 83.56,
+          "2.5": 62.44,
+          "3.5": 39.24,
+          "4.5": 21.3,
+          "5.5": 9.94,
+          "6.5": 3.85
         }
       },
       "olasiliklar": {
-        "1.5": 83.47,
-        "2.5": 62.4,
-        "3.5": 39.23,
-        "4.5": 21.22,
-        "5.5": 9.96,
-        "6.5": 3.86
+        "1.5": 83.56,
+        "2.5": 62.44,
+        "3.5": 39.24,
+        "4.5": 21.3,
+        "5.5": 9.94,
+        "6.5": 3.85
       }
     },
     {
@@ -5780,44 +3164,44 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Boreham Wood",
       "deplasman": "Wealdstone",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 228,
+      "lig_gecmis_mac": 231,
       "ev_gecmis_mac": 10,
       "dep_gecmis_mac": 10,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 84.65,
-          "2.5": 63.16,
-          "3.5": 38.16,
-          "4.5": 19.74,
-          "5.5": 8.77,
-          "6.5": 2.63
+          "1.5": 84.85,
+          "2.5": 63.2,
+          "3.5": 38.1,
+          "4.5": 19.91,
+          "5.5": 8.66,
+          "6.5": 2.6
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.3344,
-          "lig_ortalama": 3.162280701754386,
+          "sapma": 0.3339,
+          "lig_ortalama": 3.1645021645021645,
           "takim_ortalama": 3.7
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 83.85,
-          "2.5": 63.02,
+          "1.5": 83.93,
+          "2.5": 63.06,
           "3.5": 39.91,
-          "4.5": 21.77,
-          "5.5": 10.33,
-          "6.5": 4.06
+          "4.5": 21.85,
+          "5.5": 10.3,
+          "6.5": 4.05
         }
       },
       "olasiliklar": {
-        "1.5": 83.85,
-        "2.5": 63.02,
+        "1.5": 83.93,
+        "2.5": 63.06,
         "3.5": 39.91,
-        "4.5": 21.77,
-        "5.5": 10.33,
-        "6.5": 4.06
+        "4.5": 21.85,
+        "5.5": 10.3,
+        "6.5": 4.05
       }
     },
     {
@@ -5826,44 +3210,44 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Gateshead",
       "deplasman": "Carlisle United",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 228,
+      "lig_gecmis_mac": 231,
       "ev_gecmis_mac": 9,
       "dep_gecmis_mac": 9,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 84.65,
-          "2.5": 63.16,
-          "3.5": 38.16,
-          "4.5": 19.74,
-          "5.5": 8.77,
-          "6.5": 2.63
+          "1.5": 84.85,
+          "2.5": 63.2,
+          "3.5": 38.1,
+          "4.5": 19.91,
+          "5.5": 8.66,
+          "6.5": 2.6
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.21,
-          "lig_ortalama": 3.162280701754386,
+          "sapma": 0.2092,
+          "lig_ortalama": 3.1645021645021645,
           "takim_ortalama": 3.5
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 82.79,
-          "2.5": 61.31,
-          "3.5": 38.08,
-          "4.5": 20.31,
-          "5.5": 9.39,
-          "6.5": 3.56
+          "1.5": 82.87,
+          "2.5": 61.35,
+          "3.5": 38.09,
+          "4.5": 20.39,
+          "5.5": 9.36,
+          "6.5": 3.55
         }
       },
       "olasiliklar": {
-        "1.5": 82.79,
-        "2.5": 61.31,
-        "3.5": 38.08,
-        "4.5": 20.31,
-        "5.5": 9.39,
-        "6.5": 3.56
+        "1.5": 82.87,
+        "2.5": 61.35,
+        "3.5": 38.09,
+        "4.5": 20.39,
+        "5.5": 9.36,
+        "6.5": 3.55
       }
     },
     {
@@ -5872,44 +3256,44 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Harrogate Town",
       "deplasman": "FC Halifax Town",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 228,
+      "lig_gecmis_mac": 231,
       "ev_gecmis_mac": 9,
       "dep_gecmis_mac": 10,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 84.65,
-          "2.5": 63.16,
-          "3.5": 38.16,
-          "4.5": 19.74,
-          "5.5": 8.77,
-          "6.5": 2.63
+          "1.5": 84.85,
+          "2.5": 63.2,
+          "3.5": 38.1,
+          "4.5": 19.91,
+          "5.5": 8.66,
+          "6.5": 2.6
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.0235,
-          "lig_ortalama": 3.162280701754386,
+          "sapma": 0.0221,
+          "lig_ortalama": 3.1645021645021645,
           "takim_ortalama": 3.2
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 82.81,
-          "2.5": 61.36,
+          "1.5": 82.89,
+          "2.5": 61.39,
           "3.5": 38.13,
-          "4.5": 20.35,
-          "5.5": 9.41,
-          "6.5": 3.57
+          "4.5": 20.42,
+          "5.5": 9.38,
+          "6.5": 3.56
         }
       },
       "olasiliklar": {
-        "1.5": 82.81,
-        "2.5": 61.36,
+        "1.5": 82.89,
+        "2.5": 61.39,
         "3.5": 38.13,
-        "4.5": 20.35,
-        "5.5": 9.41,
-        "6.5": 3.57
+        "4.5": 20.42,
+        "5.5": 9.38,
+        "6.5": 3.56
       }
     },
     {
@@ -5918,43 +3302,43 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Hartlepool United",
       "deplasman": "Boston United",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 228,
+      "lig_gecmis_mac": 231,
       "ev_gecmis_mac": 10,
       "dep_gecmis_mac": 10,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 84.65,
-          "2.5": 63.16,
-          "3.5": 38.16,
-          "4.5": 19.74,
-          "5.5": 8.77,
-          "6.5": 2.63
+          "1.5": 84.85,
+          "2.5": 63.2,
+          "3.5": 38.1,
+          "4.5": 19.91,
+          "5.5": 8.66,
+          "6.5": 2.6
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.2253,
-          "lig_ortalama": 3.162280701754386,
+          "sapma": -0.2272,
+          "lig_ortalama": 3.1645021645021645,
           "takim_ortalama": 2.8
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 82.15,
-          "2.5": 60.36,
+          "1.5": 82.23,
+          "2.5": 60.39,
           "3.5": 37.12,
-          "4.5": 19.58,
-          "5.5": 8.95,
+          "4.5": 19.66,
+          "5.5": 8.92,
           "6.5": 3.33
         }
       },
       "olasiliklar": {
-        "1.5": 82.15,
-        "2.5": 60.36,
+        "1.5": 82.23,
+        "2.5": 60.39,
         "3.5": 37.12,
-        "4.5": 19.58,
-        "5.5": 8.95,
+        "4.5": 19.66,
+        "5.5": 8.92,
         "6.5": 3.33
       }
     },
@@ -5964,43 +3348,43 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Kidderminster Harriers",
       "deplasman": "Forest Green Rovers",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 228,
+      "lig_gecmis_mac": 231,
       "ev_gecmis_mac": 9,
       "dep_gecmis_mac": 7,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 84.65,
-          "2.5": 63.16,
-          "3.5": 38.16,
-          "4.5": 19.74,
-          "5.5": 8.77,
-          "6.5": 2.63
+          "1.5": 84.85,
+          "2.5": 63.2,
+          "3.5": 38.1,
+          "4.5": 19.91,
+          "5.5": 8.66,
+          "6.5": 2.6
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.3344,
-          "lig_ortalama": 3.162280701754386,
+          "sapma": 0.3339,
+          "lig_ortalama": 3.1645021645021645,
           "takim_ortalama": 3.7
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 82.62,
-          "2.5": 61.06,
-          "3.5": 37.82,
-          "4.5": 20.11,
-          "5.5": 9.26,
+          "1.5": 82.7,
+          "2.5": 61.1,
+          "3.5": 37.83,
+          "4.5": 20.19,
+          "5.5": 9.24,
           "6.5": 3.49
         }
       },
       "olasiliklar": {
-        "1.5": 82.62,
-        "2.5": 61.06,
-        "3.5": 37.82,
-        "4.5": 20.11,
-        "5.5": 9.26,
+        "1.5": 82.7,
+        "2.5": 61.1,
+        "3.5": 37.83,
+        "4.5": 20.19,
+        "5.5": 9.24,
         "6.5": 3.49
       }
     },
@@ -6010,43 +3394,43 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Scunthorpe United",
       "deplasman": "Altrincham",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 228,
+      "lig_gecmis_mac": 231,
       "ev_gecmis_mac": 9,
       "dep_gecmis_mac": 10,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 84.65,
-          "2.5": 63.16,
-          "3.5": 38.16,
-          "4.5": 19.74,
-          "5.5": 8.77,
-          "6.5": 2.63
+          "1.5": 84.85,
+          "2.5": 63.2,
+          "3.5": 38.1,
+          "4.5": 19.91,
+          "5.5": 8.66,
+          "6.5": 2.6
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.3344,
-          "lig_ortalama": 3.162280701754386,
+          "sapma": 0.3339,
+          "lig_ortalama": 3.1645021645021645,
           "takim_ortalama": 3.7
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 84.01,
-          "2.5": 63.29,
+          "1.5": 84.09,
+          "2.5": 63.33,
           "3.5": 40.21,
-          "4.5": 22.03,
-          "5.5": 10.5,
+          "4.5": 22.11,
+          "5.5": 10.47,
           "6.5": 4.15
         }
       },
       "olasiliklar": {
-        "1.5": 84.01,
-        "2.5": 63.29,
+        "1.5": 84.09,
+        "2.5": 63.33,
         "3.5": 40.21,
-        "4.5": 22.03,
-        "5.5": 10.5,
+        "4.5": 22.11,
+        "5.5": 10.47,
         "6.5": 4.15
       }
     },
@@ -6056,43 +3440,43 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Solihull Moors",
       "deplasman": "Tamworth",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 228,
+      "lig_gecmis_mac": 231,
       "ev_gecmis_mac": 10,
       "dep_gecmis_mac": 9,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 84.65,
-          "2.5": 63.16,
-          "3.5": 38.16,
-          "4.5": 19.74,
-          "5.5": 8.77,
-          "6.5": 2.63
+          "1.5": 84.85,
+          "2.5": 63.2,
+          "3.5": 38.1,
+          "4.5": 19.91,
+          "5.5": 8.66,
+          "6.5": 2.6
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.0235,
-          "lig_ortalama": 3.162280701754386,
+          "sapma": 0.0221,
+          "lig_ortalama": 3.1645021645021645,
           "takim_ortalama": 3.2
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 83.58,
-          "2.5": 62.58,
+          "1.5": 83.67,
+          "2.5": 62.62,
           "3.5": 39.43,
-          "4.5": 21.38,
-          "5.5": 10.07,
+          "4.5": 21.46,
+          "5.5": 10.04,
           "6.5": 3.91
         }
       },
       "olasiliklar": {
-        "1.5": 83.58,
-        "2.5": 62.58,
+        "1.5": 83.67,
+        "2.5": 62.62,
         "3.5": 39.43,
-        "4.5": 21.38,
-        "5.5": 10.07,
+        "4.5": 21.46,
+        "5.5": 10.04,
         "6.5": 3.91
       }
     },
@@ -6102,43 +3486,43 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Southend United",
       "deplasman": "AFC Hornchurch",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 228,
+      "lig_gecmis_mac": 231,
       "ev_gecmis_mac": 10,
       "dep_gecmis_mac": 10,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 84.65,
-          "2.5": 63.16,
-          "3.5": 38.16,
-          "4.5": 19.74,
-          "5.5": 8.77,
-          "6.5": 2.63
+          "1.5": 84.85,
+          "2.5": 63.2,
+          "3.5": 38.1,
+          "4.5": 19.91,
+          "5.5": 8.66,
+          "6.5": 2.6
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.2722,
-          "lig_ortalama": 3.162280701754386,
+          "sapma": 0.2715,
+          "lig_ortalama": 3.1645021645021645,
           "takim_ortalama": 3.6
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 84.23,
-          "2.5": 63.67,
+          "1.5": 84.31,
+          "2.5": 63.7,
           "3.5": 40.64,
-          "4.5": 22.39,
-          "5.5": 10.74,
+          "4.5": 22.47,
+          "5.5": 10.72,
           "6.5": 4.29
         }
       },
       "olasiliklar": {
-        "1.5": 84.23,
-        "2.5": 63.67,
+        "1.5": 84.31,
+        "2.5": 63.7,
         "3.5": 40.64,
-        "4.5": 22.39,
-        "5.5": 10.74,
+        "4.5": 22.47,
+        "5.5": 10.72,
         "6.5": 4.29
       }
     },
@@ -6148,44 +3532,44 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Yeovil Town",
       "deplasman": "Sutton United",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 228,
+      "lig_gecmis_mac": 231,
       "ev_gecmis_mac": 10,
       "dep_gecmis_mac": 10,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 84.65,
-          "2.5": 63.16,
-          "3.5": 38.16,
-          "4.5": 19.74,
-          "5.5": 8.77,
-          "6.5": 2.63
+          "1.5": 84.85,
+          "2.5": 63.2,
+          "3.5": 38.1,
+          "4.5": 19.91,
+          "5.5": 8.66,
+          "6.5": 2.6
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.0387,
-          "lig_ortalama": 3.162280701754386,
+          "sapma": -0.0402,
+          "lig_ortalama": 3.1645021645021645,
           "takim_ortalama": 3.1
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 83.22,
-          "2.5": 62.0,
+          "1.5": 83.3,
+          "2.5": 62.04,
           "3.5": 38.8,
-          "4.5": 20.87,
-          "5.5": 9.74,
-          "6.5": 3.74
+          "4.5": 20.95,
+          "5.5": 9.71,
+          "6.5": 3.73
         }
       },
       "olasiliklar": {
-        "1.5": 83.22,
-        "2.5": 62.0,
+        "1.5": 83.3,
+        "2.5": 62.04,
         "3.5": 38.8,
-        "4.5": 20.87,
-        "5.5": 9.74,
-        "6.5": 3.74
+        "4.5": 20.95,
+        "5.5": 9.71,
+        "6.5": 3.73
       }
     },
     {
@@ -6194,44 +3578,44 @@
       "tarih": "2026-12-26T16:15:00+00:00",
       "ev_sahibi": "US Avellino",
       "deplasman": "Juve Stabia",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 168,
+      "lig_gecmis_mac": 170,
       "ev_gecmis_mac": 8,
       "dep_gecmis_mac": 8,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.491,
-          "lig_ortalama": 2.7023809523809526,
+          "sapma": 0.4832,
+          "lig_ortalama": 2.711764705882353,
           "takim_ortalama": 3.4
         },
         "TEMPO X": null,
         "MATRIX X": {
-          "1.5": 78.41,
-          "2.5": 51.78,
-          "3.5": 29.97,
-          "4.5": 13.65,
-          "5.5": 5.38,
-          "6.5": 1.94
+          "1.5": 78.57,
+          "2.5": 51.9,
+          "3.5": 30.16,
+          "4.5": 13.91,
+          "5.5": 5.39,
+          "6.5": 1.95
         },
         "MERSIN": {
-          "1.5": 78.32,
-          "2.5": 51.77,
-          "3.5": 30.02,
-          "4.5": 13.86,
-          "5.5": 5.62,
-          "6.5": 2.07
+          "1.5": 78.48,
+          "2.5": 51.9,
+          "3.5": 30.21,
+          "4.5": 14.09,
+          "5.5": 5.65,
+          "6.5": 2.08
         }
       },
       "olasiliklar": {
-        "1.5": 78.32,
-        "2.5": 51.77,
-        "3.5": 30.02,
-        "4.5": 13.86,
-        "5.5": 5.62,
-        "6.5": 2.07
+        "1.5": 78.48,
+        "2.5": 51.9,
+        "3.5": 30.21,
+        "4.5": 14.09,
+        "5.5": 5.65,
+        "6.5": 2.08
       }
     },
     {
@@ -6240,37 +3624,37 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Celtic",
       "deplasman": "Motherwell",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 96,
+      "lig_gecmis_mac": 98,
       "ev_gecmis_mac": 8,
       "dep_gecmis_mac": 8,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.5012,
-          "lig_ortalama": 3.1458333333333335,
+          "sapma": 0.493,
+          "lig_ortalama": 3.163265306122449,
           "takim_ortalama": 4
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 82.99,
-          "2.5": 63.72,
-          "3.5": 39.22,
-          "4.5": 20.65,
-          "5.5": 9.77,
-          "6.5": 4.54
+          "1.5": 83.23,
+          "2.5": 64.14,
+          "3.5": 39.51,
+          "4.5": 21.04,
+          "5.5": 9.83,
+          "6.5": 4.56
         }
       },
       "olasiliklar": {
-        "1.5": 82.99,
-        "2.5": 63.72,
-        "3.5": 39.22,
-        "4.5": 20.65,
-        "5.5": 9.77,
-        "6.5": 4.54
+        "1.5": 83.23,
+        "2.5": 64.14,
+        "3.5": 39.51,
+        "4.5": 21.04,
+        "5.5": 9.83,
+        "6.5": 4.56
       }
     },
     {
@@ -6279,37 +3663,37 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Dundee",
       "deplasman": "St Mirren",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 96,
+      "lig_gecmis_mac": 98,
       "ev_gecmis_mac": 8,
       "dep_gecmis_mac": 8,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.3838,
-          "lig_ortalama": 3.1458333333333335,
+          "sapma": 0.3752,
+          "lig_ortalama": 3.163265306122449,
           "takim_ortalama": 3.8
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 82.53,
-          "2.5": 62.97,
-          "3.5": 38.4,
-          "4.5": 19.98,
-          "5.5": 9.33,
-          "6.5": 4.3
+          "1.5": 82.77,
+          "2.5": 63.4,
+          "3.5": 38.69,
+          "4.5": 20.37,
+          "5.5": 9.38,
+          "6.5": 4.32
         }
       },
       "olasiliklar": {
-        "1.5": 82.53,
-        "2.5": 62.97,
-        "3.5": 38.4,
-        "4.5": 19.98,
-        "5.5": 9.33,
-        "6.5": 4.3
+        "1.5": 82.77,
+        "2.5": 63.4,
+        "3.5": 38.69,
+        "4.5": 20.37,
+        "5.5": 9.38,
+        "6.5": 4.32
       }
     },
     {
@@ -6318,37 +3702,37 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Falkirk",
       "deplasman": "Dundee United",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 96,
+      "lig_gecmis_mac": 98,
       "ev_gecmis_mac": 8,
       "dep_gecmis_mac": 8,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.3203,
-          "lig_ortalama": 3.1458333333333335,
+          "sapma": -0.3319,
+          "lig_ortalama": 3.163265306122449,
           "takim_ortalama": 2.6
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 81.5,
-          "2.5": 61.37,
-          "3.5": 36.74,
-          "4.5": 18.69,
-          "5.5": 8.53,
-          "6.5": 3.88
+          "1.5": 81.75,
+          "2.5": 61.8,
+          "3.5": 37.04,
+          "4.5": 19.08,
+          "5.5": 8.58,
+          "6.5": 3.9
         }
       },
       "olasiliklar": {
-        "1.5": 81.5,
-        "2.5": 61.37,
-        "3.5": 36.74,
-        "4.5": 18.69,
-        "5.5": 8.53,
-        "6.5": 3.88
+        "1.5": 81.75,
+        "2.5": 61.8,
+        "3.5": 37.04,
+        "4.5": 19.08,
+        "5.5": 8.58,
+        "6.5": 3.9
       }
     },
     {
@@ -6357,37 +3741,37 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "St Johnstone",
       "deplasman": "Aberdeen",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 96,
+      "lig_gecmis_mac": 98,
       "ev_gecmis_mac": 7,
       "dep_gecmis_mac": 8,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.3251,
-          "lig_ortalama": 3.1458333333333335,
+          "sapma": 0.3163,
+          "lig_ortalama": 3.163265306122449,
           "takim_ortalama": 3.7
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 82.53,
-          "2.5": 62.98,
-          "3.5": 38.4,
-          "4.5": 19.98,
-          "5.5": 9.33,
-          "6.5": 4.3
+          "1.5": 82.77,
+          "2.5": 63.4,
+          "3.5": 38.7,
+          "4.5": 20.37,
+          "5.5": 9.39,
+          "6.5": 4.32
         }
       },
       "olasiliklar": {
-        "1.5": 82.53,
-        "2.5": 62.98,
-        "3.5": 38.4,
-        "4.5": 19.98,
-        "5.5": 9.33,
-        "6.5": 4.3
+        "1.5": 82.77,
+        "2.5": 63.4,
+        "3.5": 38.7,
+        "4.5": 20.37,
+        "5.5": 9.39,
+        "6.5": 4.32
       }
     },
     {
@@ -6396,37 +3780,37 @@
       "tarih": "2026-12-26T17:45:00+00:00",
       "ev_sahibi": "Kilmarnock",
       "deplasman": "Rangers",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 96,
+      "lig_gecmis_mac": 98,
       "ev_gecmis_mac": 8,
       "dep_gecmis_mac": 8,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.3838,
-          "lig_ortalama": 3.1458333333333335,
+          "sapma": 0.3752,
+          "lig_ortalama": 3.163265306122449,
           "takim_ortalama": 3.8
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 82.16,
-          "2.5": 62.39,
-          "3.5": 37.78,
-          "4.5": 19.49,
-          "5.5": 9.02,
-          "6.5": 4.13
+          "1.5": 82.4,
+          "2.5": 62.81,
+          "3.5": 38.07,
+          "4.5": 19.87,
+          "5.5": 9.07,
+          "6.5": 4.16
         }
       },
       "olasiliklar": {
-        "1.5": 82.16,
-        "2.5": 62.39,
-        "3.5": 37.78,
-        "4.5": 19.49,
-        "5.5": 9.02,
-        "6.5": 4.13
+        "1.5": 82.4,
+        "2.5": 62.81,
+        "3.5": 38.07,
+        "4.5": 19.87,
+        "5.5": 9.07,
+        "6.5": 4.16
       }
     },
     {
@@ -6435,7 +3819,7 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Dunfermline Athletic",
       "deplasman": "Raith Rovers",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 79,
       "ev_gecmis_mac": 8,
@@ -6474,7 +3858,7 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Livingston",
       "deplasman": "Stenhousemuir",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 79,
       "ev_gecmis_mac": 8,
@@ -6513,7 +3897,7 @@
       "tarih": "2026-12-26T15:00:00+00:00",
       "ev_sahibi": "Partick Thistle",
       "deplasman": "Queen's Park",
-      "hesaplama_zamani": "2026-12-20T09:14:53.206437+00:00",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 79,
       "ev_gecmis_mac": 9,
@@ -6545,6 +3929,118 @@
         "5.5": 4.04,
         "6.5": 1.36
       }
+    },
+    {
+      "id": "aus.1|401892115",
+      "lig": "aus.1",
+      "tarih": "2026-12-27T07:00:00+00:00",
+      "ev_sahibi": "Melbourne City FC",
+      "deplasman": "Auckland FC",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
+      "durum": "DENEYSEL",
+      "lig_gecmis_mac": 33,
+      "ev_gecmis_mac": 3,
+      "dep_gecmis_mac": 2,
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": null,
+        "TEMPO X": null,
+        "MATRIX X": null,
+        "MERSIN": {
+          "1.5": 67.25,
+          "2.5": 49.48,
+          "3.5": 24.93,
+          "4.5": 12.72,
+          "5.5": 6.21,
+          "6.5": 2.93
+        }
+      },
+      "olasiliklar": {
+        "1.5": 67.25,
+        "2.5": 49.48,
+        "3.5": 24.93,
+        "4.5": 12.72,
+        "5.5": 6.21,
+        "6.5": 2.93
+      }
+    },
+    {
+      "id": "aus.1|401892114",
+      "lig": "aus.1",
+      "tarih": "2026-12-27T09:00:00+00:00",
+      "ev_sahibi": "Adelaide United FC",
+      "deplasman": "Central Coast Mariners FC",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
+      "durum": "DENEYSEL",
+      "lig_gecmis_mac": 33,
+      "ev_gecmis_mac": 4,
+      "dep_gecmis_mac": 2,
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": null,
+        "TEMPO X": null,
+        "MATRIX X": null,
+        "MERSIN": {
+          "1.5": 67.25,
+          "2.5": 49.48,
+          "3.5": 24.93,
+          "4.5": 12.72,
+          "5.5": 6.21,
+          "6.5": 2.93
+        }
+      },
+      "olasiliklar": {
+        "1.5": 67.25,
+        "2.5": 49.48,
+        "3.5": 24.93,
+        "4.5": 12.72,
+        "5.5": 6.21,
+        "6.5": 2.93
+      }
+    },
+    {
+      "id": "aus.w.1|401913215",
+      "lig": "aus.w.1",
+      "tarih": "2026-12-27T04:15:00+00:00",
+      "ev_sahibi": "Melbourne City",
+      "deplasman": "Sydney FC",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
+      "durum": "YETERSIZ_VERI",
+      "lig_gecmis_mac": 0,
+      "ev_gecmis_mac": 0,
+      "dep_gecmis_mac": 0,
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": null,
+        "TEMPO X": null,
+        "MATRIX X": null,
+        "MERSIN": null
+      },
+      "olasiliklar": null
+    },
+    {
+      "id": "aus.w.1|401913214",
+      "lig": "aus.w.1",
+      "tarih": "2026-12-27T05:50:00+00:00",
+      "ev_sahibi": "Adelaide United",
+      "deplasman": "Central Coast Mariners",
+      "hesaplama_zamani": "2026-12-21T01:23:02.642696+00:00",
+      "durum": "YETERSIZ_VERI",
+      "lig_gecmis_mac": 0,
+      "ev_gecmis_mac": 0,
+      "dep_gecmis_mac": 0,
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": null,
+        "TEMPO X": null,
+        "MATRIX X": null,
+        "MERSIN": null
+      },
+      "olasiliklar": null
     }
   ]
 }
