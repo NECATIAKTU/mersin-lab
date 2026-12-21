@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V06",
-  "guncelleme": "2026-12-21T01:23:02.432182+00:00",
-  "mac_sayisi": 4484,
+  "guncelleme": "2026-12-21T11:38:52.154108+00:00",
+  "mac_sayisi": 4485,
   "lig_sayisi": 47,
   "maclar": [
     {
@@ -49325,6 +49325,17 @@
       "dep": "Vitória de Guimaraes",
       "ev_id": "12215",
       "dep_id": "5309",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401942453",
+      "lig": "gua.1",
+      "tarih": "2026-12-21T00:00Z",
+      "ev": "Municipal",
+      "dep": "Xelajú MC",
+      "ev_id": "7258",
+      "dep_id": "7259",
       "ev_gol": 1,
       "dep_gol": 1
     }
