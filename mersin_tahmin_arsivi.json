@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V17",
-  "guncelleme": "2026-12-21T11:38:52.453779+00:00",
-  "toplam_mac": 1101,
+  "guncelleme": "2026-12-22T01:01:48.193126+00:00",
+  "toplam_mac": 1102,
   "maclar": [
     {
       "id": "eng.3|401880728",
@@ -55516,6 +55516,30 @@
           "4.5": 16.1,
           "5.5": 6.46,
           "6.5": 2.68
+        }
+      }
+    },
+    {
+      "id": "aus.1|401892113",
+      "lig": "aus.1",
+      "tarih": "2026-12-28T08:00:00+00:00",
+      "ev_sahibi": "Sydney FC",
+      "deplasman": "Macarthur FC",
+      "hesaplama_zamani": "2026-12-22T01:01:48.103739+00:00",
+      "kilit_zamani": "2026-12-22T01:01:48.193126+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": null,
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 68.48,
+          "2.5": 50.99,
+          "3.5": 26.75,
+          "4.5": 14.49,
+          "5.5": 6.4,
+          "6.5": 3.03
         }
       }
     }

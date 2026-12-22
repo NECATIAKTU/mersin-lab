@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V06",
-  "guncelleme": "2026-12-21T11:38:52.154108+00:00",
-  "mac_sayisi": 4485,
+  "guncelleme": "2026-12-22T01:01:47.776783+00:00",
+  "mac_sayisi": 4495,
   "lig_sayisi": 47,
   "maclar": [
     {
@@ -49338,6 +49338,116 @@
       "dep_id": "7259",
       "ev_gol": 1,
       "dep_gol": 1
+    },
+    {
+      "id": "401892117",
+      "lig": "aus.1",
+      "tarih": "2026-12-21T08:00Z",
+      "ev": "Macarthur FC",
+      "dep": "Central Coast Mariners FC",
+      "ev_id": "19340",
+      "dep_id": "5325",
+      "ev_gol": 2,
+      "dep_gol": 3
+    },
+    {
+      "id": "401925381",
+      "lig": "ind.1",
+      "tarih": "2026-12-21T14:00Z",
+      "ev": "Mumbai City FC",
+      "dep": "Inter Kashi",
+      "ev_id": "18002",
+      "dep_id": "22069",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401900900",
+      "lig": "ksa.1",
+      "tarih": "2026-12-21T14:45Z",
+      "ev": "Al Riyadh",
+      "dep": "Al Hilal",
+      "ev_id": "21965",
+      "dep_id": "929",
+      "ev_gol": 0,
+      "dep_gol": 4
+    },
+    {
+      "id": "401900903",
+      "lig": "ksa.1",
+      "tarih": "2026-12-21T17:00Z",
+      "ev": "Al Ittihad",
+      "dep": "Al Shabab",
+      "ev_id": "2276",
+      "dep_id": "793",
+      "ev_gol": 4,
+      "dep_gol": 4
+    },
+    {
+      "id": "401888220",
+      "lig": "tur.1",
+      "tarih": "2026-12-21T17:00Z",
+      "ev": "Trabzonspor",
+      "dep": "Kocaelispor",
+      "ev_id": "997",
+      "dep_id": "995",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401885360",
+      "lig": "por.1",
+      "tarih": "2026-12-21T18:45Z",
+      "ev": "Rio Ave",
+      "dep": "Benfica",
+      "ev_id": "3822",
+      "dep_id": "1929",
+      "ev_gol": 2,
+      "dep_gol": 5
+    },
+    {
+      "id": "401883300",
+      "lig": "esp.2",
+      "tarih": "2026-12-21T19:30Z",
+      "ev": "RC Celta Fortuna",
+      "dep": "Eldense",
+      "ev_id": "131858",
+      "dep_id": "7320",
+      "ev_gol": 1,
+      "dep_gol": 3
+    },
+    {
+      "id": "401879202",
+      "lig": "eng.1",
+      "tarih": "2026-12-21T20:00Z",
+      "ev": "Chelsea",
+      "dep": "Aston Villa",
+      "ev_id": "363",
+      "dep_id": "362",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
+      "id": "401882765",
+      "lig": "esp.1",
+      "tarih": "2026-12-21T20:00Z",
+      "ev": "Athletic Club",
+      "dep": "Real Betis",
+      "ev_id": "93",
+      "dep_id": "244",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401885362",
+      "lig": "por.1",
+      "tarih": "2026-12-21T20:45Z",
+      "ev": "FC Famalicao",
+      "dep": "FC Porto",
+      "ev_id": "12698",
+      "dep_id": "437",
+      "ev_gol": 3,
+      "dep_gol": 4
     }
   ]
 }
