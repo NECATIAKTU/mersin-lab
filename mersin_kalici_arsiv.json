@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V06",
-  "guncelleme": "2026-12-23T02:07:03.265745+00:00",
-  "mac_sayisi": 4500,
+  "guncelleme": "2026-12-24T01:17:00.895384+00:00",
+  "mac_sayisi": 4503,
   "lig_sayisi": 47,
   "maclar": [
     {
@@ -49503,6 +49503,39 @@
       "dep_id": "12216",
       "ev_gol": 3,
       "dep_gol": 1
+    },
+    {
+      "id": "401896717",
+      "lig": "gre.1",
+      "tarih": "2026-12-23T18:00Z",
+      "ev": "Olympiacos",
+      "dep": "AEK Athens",
+      "ev_id": "435",
+      "dep_id": "887",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401878501",
+      "lig": "sco.2",
+      "tarih": "2026-12-23T19:30Z",
+      "ev": "Arbroath",
+      "dep": "Inverness Caledonian Thistle",
+      "ev_id": "252",
+      "dep_id": "253",
+      "ev_gol": 0,
+      "dep_gol": 1
+    },
+    {
+      "id": "401878500",
+      "lig": "sco.2",
+      "tarih": "2026-12-23T19:45Z",
+      "ev": "Ayr United",
+      "dep": "Greenock Morton",
+      "ev_id": "248",
+      "dep_id": "411",
+      "ev_gol": 1,
+      "dep_gol": 0
     }
   ]
 }
