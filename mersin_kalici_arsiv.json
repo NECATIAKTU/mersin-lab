@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V06",
-  "guncelleme": "2026-12-24T01:17:00.895384+00:00",
-  "mac_sayisi": 4503,
+  "guncelleme": "2026-12-24T23:48:36.349074+00:00",
+  "mac_sayisi": 4504,
   "lig_sayisi": 47,
   "maclar": [
     {
@@ -49534,6 +49534,17 @@
       "dep": "Greenock Morton",
       "ev_id": "248",
       "dep_id": "411",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401915250",
+      "lig": "crc.1",
+      "tarih": "2026-12-24T02:00Z",
+      "ev": "Alajuelense",
+      "dep": "Cartaginés",
+      "ev_id": "2057",
+      "dep_id": "7239",
       "ev_gol": 1,
       "dep_gol": 0
     }
