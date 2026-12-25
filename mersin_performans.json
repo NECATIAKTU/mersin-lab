@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V17",
   "mod": "DENEYSEL PERFORMANS",
-  "guncelleme": "2026-12-24T23:48:36.802605+00:00",
+  "guncelleme": "2026-12-25T23:07:15.446301+00:00",
   "esikler": {
     "1.5": 75,
     "2.5": 65,
@@ -19,7 +19,7 @@
       "pas": 154,
       "degerlendirilen": 770,
       "basari": 77.92,
-      "yetersiz_veri": 118,
+      "yetersiz_veri": 122,
       "gunluk": {
         "toplam": 0,
         "dogru": 0,
@@ -30,13 +30,13 @@
         "basari": null
       },
       "haftalik": {
-        "toplam": 142,
-        "dogru": 95,
-        "yanlis": 29,
-        "bekleyen": 1,
-        "pas": 17,
-        "degerlendirilen": 124,
-        "basari": 76.61
+        "toplam": 118,
+        "dogru": 82,
+        "yanlis": 20,
+        "bekleyen": 0,
+        "pas": 16,
+        "degerlendirilen": 102,
+        "basari": 80.39
       },
       "aylik": {
         "toplam": 940,
@@ -12793,7 +12793,7 @@
       "pas": 159,
       "degerlendirilen": 589,
       "basari": 77.59,
-      "yetersiz_veri": 417,
+      "yetersiz_veri": 421,
       "gunluk": {
         "toplam": 0,
         "dogru": 0,
@@ -12804,13 +12804,13 @@
         "basari": null
       },
       "haftalik": {
-        "toplam": 139,
-        "dogru": 81,
-        "yanlis": 26,
+        "toplam": 117,
+        "dogru": 69,
+        "yanlis": 17,
         "bekleyen": 0,
-        "pas": 32,
-        "degerlendirilen": 107,
-        "basari": 75.7
+        "pas": 31,
+        "degerlendirilen": 86,
+        "basari": 80.23
       },
       "aylik": {
         "toplam": 750,
@@ -21979,7 +21979,7 @@
       "pas": 848,
       "degerlendirilen": 90,
       "basari": 56.67,
-      "yetersiz_veri": 222,
+      "yetersiz_veri": 226,
       "gunluk": {
         "toplam": 0,
         "dogru": 0,
@@ -21990,13 +21990,13 @@
         "basari": null
       },
       "haftalik": {
-        "toplam": 184,
-        "dogru": 13,
+        "toplam": 162,
+        "dogru": 11,
         "yanlis": 8,
         "bekleyen": 0,
-        "pas": 163,
-        "degerlendirilen": 21,
-        "basari": 61.9
+        "pas": 143,
+        "degerlendirilen": 19,
+        "basari": 57.89
       },
       "aylik": {
         "toplam": 795,
@@ -33444,7 +33444,7 @@
       "pas": 141,
       "degerlendirilen": 786,
       "basari": 77.61,
-      "yetersiz_veri": 209,
+      "yetersiz_veri": 213,
       "gunluk": {
         "toplam": 0,
         "dogru": 0,
@@ -33455,13 +33455,13 @@
         "basari": null
       },
       "haftalik": {
-        "toplam": 148,
-        "dogru": 95,
-        "yanlis": 31,
-        "bekleyen": 1,
-        "pas": 21,
-        "degerlendirilen": 126,
-        "basari": 75.4
+        "toplam": 124,
+        "dogru": 82,
+        "yanlis": 22,
+        "bekleyen": 0,
+        "pas": 20,
+        "degerlendirilen": 104,
+        "basari": 78.85
       },
       "aylik": {
         "toplam": 946,
@@ -45119,14 +45119,14 @@
       ]
     },
     "TEMPO X": {
-      "toplam": 938,
+      "toplam": 941,
       "dogru": 573,
       "yanlis": 163,
-      "bekleyen": 19,
+      "bekleyen": 22,
       "pas": 183,
       "degerlendirilen": 736,
       "basari": 77.85,
-      "yetersiz_veri": 236,
+      "yetersiz_veri": 237,
       "gunluk": {
         "toplam": 0,
         "dogru": 0,
@@ -45137,13 +45137,13 @@
         "basari": null
       },
       "haftalik": {
-        "toplam": 140,
-        "dogru": 98,
-        "yanlis": 24,
-        "bekleyen": 1,
-        "pas": 17,
-        "degerlendirilen": 122,
-        "basari": 80.33
+        "toplam": 116,
+        "dogru": 84,
+        "yanlis": 16,
+        "bekleyen": 0,
+        "pas": 16,
+        "degerlendirilen": 100,
+        "basari": 84.0
       },
       "aylik": {
         "toplam": 938,
@@ -45156,61 +45156,61 @@
       },
       "cizgiler": {
         "1.5": {
-          "toplam": 938,
+          "toplam": 941,
           "dogru": 591,
           "yanlis": 145,
-          "bekleyen": 19,
+          "bekleyen": 22,
           "pas": 183,
           "degerlendirilen": 736,
           "basari": 80.3,
           "brier": 0.159695
         },
         "2.5": {
-          "toplam": 938,
+          "toplam": 941,
           "dogru": 82,
           "yanlis": 37,
           "bekleyen": 1,
-          "pas": 818,
+          "pas": 821,
           "degerlendirilen": 119,
           "basari": 68.91,
           "brier": 0.241233
         },
         "3.5": {
-          "toplam": 938,
+          "toplam": 941,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 938,
+          "pas": 941,
           "degerlendirilen": 0,
           "basari": null,
           "brier": 0.231434
         },
         "4.5": {
-          "toplam": 938,
+          "toplam": 941,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 938,
+          "pas": 941,
           "degerlendirilen": 0,
           "basari": null,
           "brier": 0.151279
         },
         "5.5": {
-          "toplam": 938,
+          "toplam": 941,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 938,
+          "pas": 941,
           "degerlendirilen": 0,
           "basari": null,
           "brier": 0.081775
         },
         "6.5": {
-          "toplam": 938,
+          "toplam": 941,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 938,
+          "pas": 941,
           "degerlendirilen": 0,
           "basari": null,
           "brier": 0.034772
@@ -56473,15 +56473,51 @@
           "secim": "1.5",
           "yuzde": 77.71,
           "sonuc": "DOGRU"
+        },
+        {
+          "id": "ksa.1|401900844",
+          "lig": "ksa.1",
+          "tarih": "2026-12-31T13:10:00+00:00",
+          "ev_sahibi": "Al Ettifaq",
+          "deplasman": "Al Fayha",
+          "kilit_zamani": "2026-12-25T23:07:15.338309+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 79.98,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ksa.1|401900842",
+          "lig": "ksa.1",
+          "tarih": "2026-12-31T15:10:00+00:00",
+          "ev_sahibi": "Al Kholood",
+          "deplasman": "Al Hazem",
+          "kilit_zamani": "2026-12-25T23:07:15.338309+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 79.98,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ksa.1|401900843",
+          "lig": "ksa.1",
+          "tarih": "2026-12-31T17:00:00+00:00",
+          "ev_sahibi": "Al Ittihad",
+          "deplasman": "Al Taawoun",
+          "kilit_zamani": "2026-12-25T23:07:15.338309+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 79.98,
+          "sonuc": "BEKLIYOR"
         }
       ]
     },
     "MERSIN": {
-      "toplam": 1174,
+      "toplam": 1178,
       "dogru": 646,
       "yanlis": 187,
-      "bekleyen": 158,
-      "pas": 183,
+      "bekleyen": 161,
+      "pas": 184,
       "degerlendirilen": 833,
       "basari": 77.55,
       "yetersiz_veri": 0,
@@ -56495,13 +56531,13 @@
         "basari": null
       },
       "haftalik": {
-        "toplam": 213,
-        "dogru": 134,
-        "yanlis": 42,
-        "bekleyen": 1,
-        "pas": 36,
-        "degerlendirilen": 176,
-        "basari": 76.14
+        "toplam": 189,
+        "dogru": 121,
+        "yanlis": 33,
+        "bekleyen": 0,
+        "pas": 35,
+        "degerlendirilen": 154,
+        "basari": 78.57
       },
       "aylik": {
         "toplam": 1011,
@@ -56514,61 +56550,61 @@
       },
       "cizgiler": {
         "1.5": {
-          "toplam": 1174,
+          "toplam": 1178,
           "dogru": 669,
           "yanlis": 164,
-          "bekleyen": 158,
-          "pas": 183,
+          "bekleyen": 161,
+          "pas": 184,
           "degerlendirilen": 833,
           "basari": 80.31,
           "brier": 0.16172
         },
         "2.5": {
-          "toplam": 1174,
+          "toplam": 1178,
           "dogru": 113,
           "yanlis": 47,
           "bekleyen": 1,
-          "pas": 1013,
+          "pas": 1017,
           "degerlendirilen": 160,
           "basari": 70.62,
           "brier": 0.240389
         },
         "3.5": {
-          "toplam": 1174,
+          "toplam": 1178,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 1174,
+          "pas": 1178,
           "degerlendirilen": 0,
           "basari": null,
           "brier": 0.230246
         },
         "4.5": {
-          "toplam": 1174,
+          "toplam": 1178,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 1174,
+          "pas": 1178,
           "degerlendirilen": 0,
           "basari": null,
           "brier": 0.150908
         },
         "5.5": {
-          "toplam": 1174,
+          "toplam": 1178,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 1174,
+          "pas": 1178,
           "degerlendirilen": 0,
           "basari": null,
           "brier": 0.079145
         },
         "6.5": {
-          "toplam": 1174,
+          "toplam": 1178,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 1174,
+          "pas": 1178,
           "degerlendirilen": 0,
           "basari": null,
           "brier": 0.034461
@@ -70662,6 +70698,54 @@
           "skor": null,
           "secim": "1.5",
           "yuzde": 75.83,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "aus.1|401892110",
+          "lig": "aus.1",
+          "tarih": "2026-12-31T08:00:00+00:00",
+          "ev_sahibi": "Central Coast Mariners FC",
+          "deplasman": "Melbourne City FC",
+          "kilit_zamani": "2026-12-25T23:07:15.338309+00:00",
+          "skor": null,
+          "secim": null,
+          "yuzde": null,
+          "sonuc": "PAS"
+        },
+        {
+          "id": "ksa.1|401900844",
+          "lig": "ksa.1",
+          "tarih": "2026-12-31T13:10:00+00:00",
+          "ev_sahibi": "Al Ettifaq",
+          "deplasman": "Al Fayha",
+          "kilit_zamani": "2026-12-25T23:07:15.338309+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 79.53,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ksa.1|401900842",
+          "lig": "ksa.1",
+          "tarih": "2026-12-31T15:10:00+00:00",
+          "ev_sahibi": "Al Kholood",
+          "deplasman": "Al Hazem",
+          "kilit_zamani": "2026-12-25T23:07:15.338309+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 79.53,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ksa.1|401900843",
+          "lig": "ksa.1",
+          "tarih": "2026-12-31T17:00:00+00:00",
+          "ev_sahibi": "Al Ittihad",
+          "deplasman": "Al Taawoun",
+          "kilit_zamani": "2026-12-25T23:07:15.338309+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 79.53,
           "sonuc": "BEKLIYOR"
         }
       ]
