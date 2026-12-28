@@ -1,260 +1,20 @@
 {
   "sistem": "MERSIN LAB V15",
   "mod": "DENEYSEL ARASTIRMA",
-  "guncelleme": "2026-12-27T17:24:56.619546+00:00",
-  "gecmis_mac": 4574,
+  "guncelleme": "2026-12-28T11:47:51.473619+00:00",
+  "gecmis_mac": 4594,
   "toplam_lig": 47,
-  "toplam_fikstur": 189,
-  "aktif_mac": 181,
-  "yetersiz_veri": 8,
+  "toplam_fikstur": 202,
+  "aktif_mac": 195,
+  "yetersiz_veri": 7,
   "maclar": [
-    {
-      "id": "bel.1|401878904",
-      "lig": "bel.1",
-      "tarih": "2026-12-27T17:30:00+00:00",
-      "ev_sahibi": "KAA Gent",
-      "deplasman": "Antwerp",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 116,
-      "ev_gecmis_mac": 6,
-      "dep_gecmis_mac": 6,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.1469,
-          "lig_ortalama": 3.1379310344827585,
-          "takim_ortalama": 3.4
-        },
-        "TEMPO X": null,
-        "MATRIX X": {
-          "1.5": 80.63,
-          "2.5": 61.18,
-          "3.5": 39.15,
-          "4.5": 20.89,
-          "5.5": 10.63,
-          "6.5": 3.92
-        },
-        "MERSIN": {
-          "1.5": 80.55,
-          "2.5": 61.18,
-          "3.5": 39.15,
-          "4.5": 20.89,
-          "5.5": 10.67,
-          "6.5": 3.94
-        }
-      },
-      "olasiliklar": {
-        "1.5": 80.55,
-        "2.5": 61.18,
-        "3.5": 39.15,
-        "4.5": 20.89,
-        "5.5": 10.67,
-        "6.5": 3.94
-      }
-    },
-    {
-      "id": "bel.1|401878900",
-      "lig": "bel.1",
-      "tarih": "2026-12-27T18:15:00+00:00",
-      "ev_sahibi": "KV Mechelen",
-      "deplasman": "Zulte-Waregem",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 116,
-      "ev_gecmis_mac": 6,
-      "dep_gecmis_mac": 7,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.3152,
-          "lig_ortalama": 3.1379310344827585,
-          "takim_ortalama": 3.7
-        },
-        "TEMPO X": null,
-        "MATRIX X": {
-          "1.5": 81.47,
-          "2.5": 62.42,
-          "3.5": 40.47,
-          "4.5": 21.92,
-          "5.5": 11.33,
-          "6.5": 4.25
-        },
-        "MERSIN": {
-          "1.5": 81.31,
-          "2.5": 62.41,
-          "3.5": 40.48,
-          "4.5": 21.96,
-          "5.5": 11.37,
-          "6.5": 4.31
-        }
-      },
-      "olasiliklar": {
-        "1.5": 81.31,
-        "2.5": 62.41,
-        "3.5": 40.48,
-        "4.5": 21.96,
-        "5.5": 11.37,
-        "6.5": 4.31
-      }
-    },
-    {
-      "id": "eng.1|401878735",
-      "lig": "eng.1",
-      "tarih": "2026-12-27T19:00:00+00:00",
-      "ev_sahibi": "Crystal Palace",
-      "deplasman": "Arsenal",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 157,
-      "ev_gecmis_mac": 7,
-      "dep_gecmis_mac": 8,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 79.62,
-          "2.5": 49.68,
-          "3.5": 31.85,
-          "4.5": 15.29,
-          "5.5": 5.1,
-          "6.5": 2.55
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.01,
-          "lig_ortalama": 2.78343949044586,
-          "takim_ortalama": 2.8
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 78.04,
-          "2.5": 52.27,
-          "3.5": 31.47,
-          "4.5": 15.48,
-          "5.5": 6.17,
-          "6.5": 2.54
-        }
-      },
-      "olasiliklar": {
-        "1.5": 78.04,
-        "2.5": 52.27,
-        "3.5": 31.47,
-        "4.5": 15.48,
-        "5.5": 6.17,
-        "6.5": 2.54
-      }
-    },
-    {
-      "id": "ita.2|401899472",
-      "lig": "ita.2",
-      "tarih": "2026-12-27T18:30:00+00:00",
-      "ev_sahibi": "Sampdoria",
-      "deplasman": "Hellas Verona",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 171,
-      "ev_gecmis_mac": 8,
-      "dep_gecmis_mac": 8,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.3682,
-          "lig_ortalama": 2.7309941520467835,
-          "takim_ortalama": 2.2
-        },
-        "TEMPO X": null,
-        "MATRIX X": {
-          "1.5": 77.41,
-          "2.5": 50.25,
-          "3.5": 28.72,
-          "4.5": 13.08,
-          "5.5": 5.13,
-          "6.5": 1.72
-        },
-        "MERSIN": {
-          "1.5": 77.27,
-          "2.5": 50.25,
-          "3.5": 28.72,
-          "4.5": 13.11,
-          "5.5": 5.19,
-          "6.5": 1.78
-        }
-      },
-      "olasiliklar": {
-        "1.5": 77.27,
-        "2.5": 50.25,
-        "3.5": 28.72,
-        "4.5": 13.11,
-        "5.5": 5.19,
-        "6.5": 1.78
-      }
-    },
-    {
-      "id": "aus.1|401892113",
-      "lig": "aus.1",
-      "tarih": "2026-12-28T08:00:00+00:00",
-      "ev_sahibi": "Sydney FC",
-      "deplasman": "Macarthur FC",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 35,
-      "ev_gecmis_mac": 3,
-      "dep_gecmis_mac": 2,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": null,
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 69.59,
-          "2.5": 52.58,
-          "3.5": 28.79,
-          "4.5": 16.51,
-          "5.5": 8.3,
-          "6.5": 3.32
-        }
-      },
-      "olasiliklar": {
-        "1.5": 69.59,
-        "2.5": 52.58,
-        "3.5": 28.79,
-        "4.5": 16.51,
-        "5.5": 8.3,
-        "6.5": 3.32
-      }
-    },
-    {
-      "id": "aus.w.1|401913213",
-      "lig": "aus.w.1",
-      "tarih": "2026-12-28T06:00:00+00:00",
-      "ev_sahibi": "Western Sydney",
-      "deplasman": "Canberra United",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
-      "durum": "YETERSIZ_VERI",
-      "lig_gecmis_mac": 0,
-      "ev_gecmis_mac": 0,
-      "dep_gecmis_mac": 0,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": null,
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": null
-      },
-      "olasiliklar": null
-    },
     {
       "id": "eng.5|401889124",
       "lig": "eng.5",
       "tarih": "2026-12-28T15:00:00+00:00",
       "ev_sahibi": "AFC Fylde",
       "deplasman": "Gateshead",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 242,
       "ev_gecmis_mac": 10,
@@ -300,7 +60,7 @@
       "tarih": "2026-12-28T15:00:00+00:00",
       "ev_sahibi": "AFC Hornchurch",
       "deplasman": "Boreham Wood",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 242,
       "ev_gecmis_mac": 10,
@@ -346,7 +106,7 @@
       "tarih": "2026-12-28T15:00:00+00:00",
       "ev_sahibi": "Altrincham",
       "deplasman": "Barrow",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 242,
       "ev_gecmis_mac": 10,
@@ -392,7 +152,7 @@
       "tarih": "2026-12-28T15:00:00+00:00",
       "ev_sahibi": "Carlisle United",
       "deplasman": "Hartlepool United",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 242,
       "ev_gecmis_mac": 10,
@@ -438,7 +198,7 @@
       "tarih": "2026-12-28T15:00:00+00:00",
       "ev_sahibi": "FC Halifax Town",
       "deplasman": "Scunthorpe United",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 242,
       "ev_gecmis_mac": 9,
@@ -484,7 +244,7 @@
       "tarih": "2026-12-28T15:00:00+00:00",
       "ev_sahibi": "Sutton United",
       "deplasman": "Southend United",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 242,
       "ev_gecmis_mac": 9,
@@ -530,7 +290,7 @@
       "tarih": "2026-12-28T15:00:00+00:00",
       "ev_sahibi": "Tamworth",
       "deplasman": "Kidderminster Harriers",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 242,
       "ev_gecmis_mac": 10,
@@ -576,7 +336,7 @@
       "tarih": "2026-12-28T15:00:00+00:00",
       "ev_sahibi": "Woking",
       "deplasman": "Yeovil Town",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 242,
       "ev_gecmis_mac": 9,
@@ -622,7 +382,7 @@
       "tarih": "2026-12-28T15:00:00+00:00",
       "ev_sahibi": "Worthing",
       "deplasman": "Aldershot Town",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 242,
       "ev_gecmis_mac": 10,
@@ -668,44 +428,44 @@
       "tarih": "2026-12-28T18:00:00+00:00",
       "ev_sahibi": "Maritimo",
       "deplasman": "Braga",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 110,
+      "lig_gecmis_mac": 111,
       "ev_gecmis_mac": 5,
       "dep_gecmis_mac": 7,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": {
-          "1.5": 74.49,
-          "2.5": 49.77,
-          "3.5": 27.81,
-          "4.5": 13.19,
-          "5.5": 5.39,
-          "6.5": 1.93
+          "1.5": 74.61,
+          "2.5": 49.94,
+          "3.5": 27.96,
+          "4.5": 13.29,
+          "5.5": 5.45,
+          "6.5": 1.96
         },
         "RADAR X": {
-          "sapma": -0.3122,
-          "lig_ortalama": 2.8,
+          "sapma": -0.3196,
+          "lig_ortalama": 2.810810810810811,
           "takim_ortalama": 2.3
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 75.61,
-          "2.5": 53.06,
-          "3.5": 31.06,
-          "4.5": 14.32,
-          "5.5": 5.18,
-          "6.5": 2.06
+          "1.5": 75.79,
+          "2.5": 53.34,
+          "3.5": 31.38,
+          "4.5": 14.37,
+          "5.5": 5.22,
+          "6.5": 2.08
         }
       },
       "olasiliklar": {
-        "1.5": 75.61,
-        "2.5": 53.06,
-        "3.5": 31.06,
-        "4.5": 14.32,
-        "5.5": 5.18,
-        "6.5": 2.06
+        "1.5": 75.79,
+        "2.5": 53.34,
+        "3.5": 31.38,
+        "4.5": 14.37,
+        "5.5": 5.22,
+        "6.5": 2.08
       }
     },
     {
@@ -714,44 +474,44 @@
       "tarih": "2026-12-28T18:45:00+00:00",
       "ev_sahibi": "Gil Vicente",
       "deplasman": "Arouca",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 110,
+      "lig_gecmis_mac": 111,
       "ev_gecmis_mac": 6,
       "dep_gecmis_mac": 6,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": {
-          "1.5": 72.53,
-          "2.5": 47.21,
-          "3.5": 25.59,
-          "4.5": 11.73,
-          "5.5": 4.63,
-          "6.5": 1.6
+          "1.5": 72.66,
+          "2.5": 47.38,
+          "3.5": 25.73,
+          "4.5": 11.83,
+          "5.5": 4.68,
+          "6.5": 1.62
         },
         "RADAR X": {
-          "sapma": -0.1873,
-          "lig_ortalama": 2.8,
+          "sapma": -0.1945,
+          "lig_ortalama": 2.810810810810811,
           "takim_ortalama": 2.5
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 74.96,
-          "2.5": 52.21,
-          "3.5": 30.31,
-          "4.5": 13.84,
-          "5.5": 4.93,
-          "6.5": 1.95
+          "1.5": 75.14,
+          "2.5": 52.48,
+          "3.5": 30.64,
+          "4.5": 13.88,
+          "5.5": 4.96,
+          "6.5": 1.97
         }
       },
       "olasiliklar": {
-        "1.5": 74.96,
-        "2.5": 52.21,
-        "3.5": 30.31,
-        "4.5": 13.84,
-        "5.5": 4.93,
-        "6.5": 1.95
+        "1.5": 75.14,
+        "2.5": 52.48,
+        "3.5": 30.64,
+        "4.5": 13.88,
+        "5.5": 4.96,
+        "6.5": 1.97
       }
     },
     {
@@ -760,44 +520,44 @@
       "tarih": "2026-12-28T20:45:00+00:00",
       "ev_sahibi": "FC Porto",
       "deplasman": "C.D. Nacional",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 110,
+      "lig_gecmis_mac": 111,
       "ev_gecmis_mac": 5,
       "dep_gecmis_mac": 5,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": {
-          "1.5": 78.0,
-          "2.5": 54.63,
-          "3.5": 32.29,
-          "4.5": 16.29,
-          "5.5": 7.11,
-          "6.5": 2.72
+          "1.5": 78.12,
+          "2.5": 54.8,
+          "3.5": 32.45,
+          "4.5": 16.4,
+          "5.5": 7.17,
+          "6.5": 2.75
         },
         "RADAR X": {
-          "sapma": 0.1249,
-          "lig_ortalama": 2.8,
+          "sapma": 0.1184,
+          "lig_ortalama": 2.810810810810811,
           "takim_ortalama": 3
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 76.78,
-          "2.5": 54.68,
-          "3.5": 32.55,
-          "4.5": 15.35,
-          "5.5": 5.75,
-          "6.5": 2.33
+          "1.5": 76.96,
+          "2.5": 54.96,
+          "3.5": 32.88,
+          "4.5": 15.41,
+          "5.5": 5.79,
+          "6.5": 2.35
         }
       },
       "olasiliklar": {
-        "1.5": 76.78,
-        "2.5": 54.68,
-        "3.5": 32.55,
-        "4.5": 15.35,
-        "5.5": 5.75,
-        "6.5": 2.33
+        "1.5": 76.96,
+        "2.5": 54.96,
+        "3.5": 32.88,
+        "4.5": 15.41,
+        "5.5": 5.79,
+        "6.5": 2.35
       }
     },
     {
@@ -806,9 +566,9 @@
       "tarih": "2026-12-29T08:00:00+00:00",
       "ev_sahibi": "Melbourne Victory",
       "deplasman": "Wellington Phoenix",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 35,
+      "lig_gecmis_mac": 37,
       "ev_gecmis_mac": 2,
       "dep_gecmis_mac": 3,
       "motorlar": {
@@ -818,21 +578,21 @@
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 69.59,
-          "2.5": 52.58,
-          "3.5": 28.79,
-          "4.5": 16.51,
-          "5.5": 8.3,
-          "6.5": 3.32
+          "1.5": 71.09,
+          "2.5": 54.19,
+          "3.5": 28.12,
+          "4.5": 15.92,
+          "5.5": 7.86,
+          "6.5": 3.07
         }
       },
       "olasiliklar": {
-        "1.5": 69.59,
-        "2.5": 52.58,
-        "3.5": 28.79,
-        "4.5": 16.51,
-        "5.5": 8.3,
-        "6.5": 3.32
+        "1.5": 71.09,
+        "2.5": 54.19,
+        "3.5": 28.12,
+        "4.5": 15.92,
+        "5.5": 7.86,
+        "6.5": 3.07
       }
     },
     {
@@ -841,7 +601,7 @@
       "tarih": "2026-12-29T05:15:00+00:00",
       "ev_sahibi": "Melbourne Victory",
       "deplasman": "Wellington Phoenix",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "YETERSIZ_VERI",
       "lig_gecmis_mac": 0,
       "ev_gecmis_mac": 0,
@@ -862,44 +622,44 @@
       "tarih": "2026-12-29T19:30:00+00:00",
       "ev_sahibi": "Hull City",
       "deplasman": "Leeds United",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 157,
+      "lig_gecmis_mac": 160,
       "ev_gecmis_mac": 8,
       "dep_gecmis_mac": 8,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 79.62,
-          "2.5": 49.68,
-          "3.5": 31.85,
-          "4.5": 15.29,
-          "5.5": 5.1,
-          "6.5": 2.55
+          "1.5": 80.0,
+          "2.5": 49.38,
+          "3.5": 31.87,
+          "4.5": 15.0,
+          "5.5": 5.0,
+          "6.5": 2.5
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.291,
-          "lig_ortalama": 2.78343949044586,
+          "sapma": -0.2915,
+          "lig_ortalama": 2.78125,
           "takim_ortalama": 2.3
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 75.77,
-          "2.5": 49.24,
-          "3.5": 28.78,
-          "4.5": 13.67,
-          "5.5": 5.2,
-          "6.5": 2.11
+          "1.5": 75.88,
+          "2.5": 49.11,
+          "3.5": 28.76,
+          "4.5": 13.56,
+          "5.5": 5.16,
+          "6.5": 2.09
         }
       },
       "olasiliklar": {
-        "1.5": 75.77,
-        "2.5": 49.24,
-        "3.5": 28.78,
-        "4.5": 13.67,
-        "5.5": 5.2,
-        "6.5": 2.11
+        "1.5": 75.88,
+        "2.5": 49.11,
+        "3.5": 28.76,
+        "4.5": 13.56,
+        "5.5": 5.16,
+        "6.5": 2.09
       }
     },
     {
@@ -908,44 +668,44 @@
       "tarih": "2026-12-29T19:30:00+00:00",
       "ev_sahibi": "Tottenham Hotspur",
       "deplasman": "Brighton & Hove Albion",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 157,
+      "lig_gecmis_mac": 160,
       "ev_gecmis_mac": 9,
       "dep_gecmis_mac": 9,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 79.62,
-          "2.5": 49.68,
-          "3.5": 31.85,
-          "4.5": 15.29,
-          "5.5": 5.1,
-          "6.5": 2.55
+          "1.5": 80.0,
+          "2.5": 49.38,
+          "3.5": 31.87,
+          "4.5": 15.0,
+          "5.5": 5.0,
+          "6.5": 2.5
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.7123,
-          "lig_ortalama": 2.78343949044586,
+          "sapma": -0.7155,
+          "lig_ortalama": 2.78125,
           "takim_ortalama": 1.6
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 76.47,
-          "2.5": 50.14,
-          "3.5": 29.54,
-          "4.5": 14.16,
-          "5.5": 5.45,
-          "6.5": 2.21
+          "1.5": 76.58,
+          "2.5": 50.01,
+          "3.5": 29.52,
+          "4.5": 14.04,
+          "5.5": 5.41,
+          "6.5": 2.19
         }
       },
       "olasiliklar": {
-        "1.5": 76.47,
-        "2.5": 50.14,
-        "3.5": 29.54,
-        "4.5": 14.16,
-        "5.5": 5.45,
-        "6.5": 2.21
+        "1.5": 76.58,
+        "2.5": 50.01,
+        "3.5": 29.52,
+        "4.5": 14.04,
+        "5.5": 5.41,
+        "6.5": 2.19
       }
     },
     {
@@ -954,44 +714,44 @@
       "tarih": "2026-12-29T20:15:00+00:00",
       "ev_sahibi": "Everton",
       "deplasman": "Manchester City",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 157,
+      "lig_gecmis_mac": 160,
       "ev_gecmis_mac": 7,
       "dep_gecmis_mac": 8,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 79.62,
-          "2.5": 49.68,
-          "3.5": 31.85,
-          "4.5": 15.29,
-          "5.5": 5.1,
-          "6.5": 2.55
+          "1.5": 80.0,
+          "2.5": 49.38,
+          "3.5": 31.87,
+          "4.5": 15.0,
+          "5.5": 5.0,
+          "6.5": 2.5
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.1303,
-          "lig_ortalama": 2.78343949044586,
+          "sapma": 0.1325,
+          "lig_ortalama": 2.78125,
           "takim_ortalama": 3
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 77.96,
-          "2.5": 52.15,
-          "3.5": 31.37,
-          "4.5": 15.4,
-          "5.5": 6.12,
-          "6.5": 2.52
+          "1.5": 78.07,
+          "2.5": 52.02,
+          "3.5": 31.35,
+          "4.5": 15.29,
+          "5.5": 6.08,
+          "6.5": 2.5
         }
       },
       "olasiliklar": {
-        "1.5": 77.96,
-        "2.5": 52.15,
-        "3.5": 31.37,
-        "4.5": 15.4,
-        "5.5": 6.12,
-        "6.5": 2.52
+        "1.5": 78.07,
+        "2.5": 52.02,
+        "3.5": 31.35,
+        "4.5": 15.29,
+        "5.5": 6.08,
+        "6.5": 2.5
       }
     },
     {
@@ -1000,7 +760,7 @@
       "tarih": "2026-12-29T18:00:00+00:00",
       "ev_sahibi": "Wrexham",
       "deplasman": "Blackburn Rovers",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 252,
       "ev_gecmis_mac": 10,
@@ -1046,7 +806,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Bristol City",
       "deplasman": "Stoke City",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 252,
       "ev_gecmis_mac": 10,
@@ -1092,7 +852,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Burnley",
       "deplasman": "Lincoln City",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 252,
       "ev_gecmis_mac": 10,
@@ -1138,7 +898,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Derby County",
       "deplasman": "Sheffield United",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 252,
       "ev_gecmis_mac": 10,
@@ -1184,7 +944,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Middlesbrough",
       "deplasman": "Bolton Wanderers",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 252,
       "ev_gecmis_mac": 10,
@@ -1230,7 +990,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Millwall",
       "deplasman": "Portsmouth",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 252,
       "ev_gecmis_mac": 10,
@@ -1276,7 +1036,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Norwich City",
       "deplasman": "Charlton Athletic",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 252,
       "ev_gecmis_mac": 10,
@@ -1322,7 +1082,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Swansea City",
       "deplasman": "Queens Park Rangers",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 252,
       "ev_gecmis_mac": 10,
@@ -1368,7 +1128,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Watford",
       "deplasman": "Wolverhampton Wanderers",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 252,
       "ev_gecmis_mac": 10,
@@ -1414,7 +1174,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "West Bromwich Albion",
       "deplasman": "Preston North End",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 252,
       "ev_gecmis_mac": 10,
@@ -1460,7 +1220,7 @@
       "tarih": "2026-12-29T20:00:00+00:00",
       "ev_sahibi": "Birmingham City",
       "deplasman": "Cardiff City",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 252,
       "ev_gecmis_mac": 10,
@@ -1506,7 +1266,7 @@
       "tarih": "2026-12-29T20:15:00+00:00",
       "ev_sahibi": "Southampton",
       "deplasman": "West Ham United",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 252,
       "ev_gecmis_mac": 10,
@@ -1552,7 +1312,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "AFC Wimbledon",
       "deplasman": "Luton Town",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 220,
       "ev_gecmis_mac": 8,
@@ -1598,7 +1358,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Barnsley",
       "deplasman": "Burton Albion",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 220,
       "ev_gecmis_mac": 9,
@@ -1644,7 +1404,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Blackpool",
       "deplasman": "Bradford City",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 220,
       "ev_gecmis_mac": 9,
@@ -1690,7 +1450,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Bromley",
       "deplasman": "Oxford United",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 220,
       "ev_gecmis_mac": 8,
@@ -1736,7 +1496,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Cambridge United",
       "deplasman": "Doncaster Rovers",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 220,
       "ev_gecmis_mac": 9,
@@ -1782,7 +1542,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Leyton Orient",
       "deplasman": "Leicester City",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 220,
       "ev_gecmis_mac": 9,
@@ -1828,7 +1588,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Plymouth Argyle",
       "deplasman": "Milton Keynes Dons",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 220,
       "ev_gecmis_mac": 9,
@@ -1874,7 +1634,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Sheffield Wednesday",
       "deplasman": "Mansfield Town",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 220,
       "ev_gecmis_mac": 9,
@@ -1920,7 +1680,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Stockport County",
       "deplasman": "Huddersfield Town",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 220,
       "ev_gecmis_mac": 9,
@@ -1966,7 +1726,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Wigan Athletic",
       "deplasman": "Notts County",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 220,
       "ev_gecmis_mac": 9,
@@ -2012,7 +1772,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Wycombe Wanderers",
       "deplasman": "Stevenage",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 220,
       "ev_gecmis_mac": 8,
@@ -2058,7 +1818,7 @@
       "tarih": "2026-12-29T20:00:00+00:00",
       "ev_sahibi": "Reading",
       "deplasman": "Peterborough United",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 220,
       "ev_gecmis_mac": 9,
@@ -2104,7 +1864,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Accrington Stanley",
       "deplasman": "Rotherham United",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 226,
       "ev_gecmis_mac": 9,
@@ -2150,7 +1910,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Colchester United",
       "deplasman": "Crawley Town",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 226,
       "ev_gecmis_mac": 9,
@@ -2196,7 +1956,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Crewe Alexandra",
       "deplasman": "Tranmere Rovers",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 226,
       "ev_gecmis_mac": 9,
@@ -2242,7 +2002,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Gillingham",
       "deplasman": "Barnet",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 226,
       "ev_gecmis_mac": 9,
@@ -2288,7 +2048,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Grimsby Town",
       "deplasman": "Oldham Athletic",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 226,
       "ev_gecmis_mac": 9,
@@ -2334,7 +2094,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Newport County",
       "deplasman": "Shrewsbury Town",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 226,
       "ev_gecmis_mac": 9,
@@ -2380,7 +2140,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Northampton Town",
       "deplasman": "Cheltenham Town",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 226,
       "ev_gecmis_mac": 9,
@@ -2426,7 +2186,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Port Vale",
       "deplasman": "Bristol Rovers",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 226,
       "ev_gecmis_mac": 9,
@@ -2472,7 +2232,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Rochdale",
       "deplasman": "Salford City",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 226,
       "ev_gecmis_mac": 9,
@@ -2518,7 +2278,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Swindon Town",
       "deplasman": "Exeter City",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 226,
       "ev_gecmis_mac": 9,
@@ -2564,7 +2324,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Walsall",
       "deplasman": "Chesterfield",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 226,
       "ev_gecmis_mac": 8,
@@ -2610,7 +2370,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "York City",
       "deplasman": "Fleetwood Town",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 226,
       "ev_gecmis_mac": 9,
@@ -2656,7 +2416,7 @@
       "tarih": "2026-12-29T19:00:00+00:00",
       "ev_sahibi": "Forest Green Rovers",
       "deplasman": "Solihull Moors",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 242,
       "ev_gecmis_mac": 10,
@@ -2702,7 +2462,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Boston United",
       "deplasman": "Harrogate Town",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 242,
       "ev_gecmis_mac": 10,
@@ -2748,7 +2508,7 @@
       "tarih": "2026-12-29T19:45:00+00:00",
       "ev_sahibi": "Wealdstone",
       "deplasman": "Eastleigh",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 242,
       "ev_gecmis_mac": 10,
@@ -2794,44 +2554,44 @@
       "tarih": "2026-12-29T18:45:00+00:00",
       "ev_sahibi": "Casa Pia",
       "deplasman": "FC Famalicao",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 110,
+      "lig_gecmis_mac": 111,
       "ev_gecmis_mac": 6,
       "dep_gecmis_mac": 6,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": {
-          "1.5": 77.63,
-          "2.5": 54.09,
-          "3.5": 31.78,
-          "4.5": 15.92,
-          "5.5": 6.9,
-          "6.5": 2.62
+          "1.5": 77.74,
+          "2.5": 54.25,
+          "3.5": 31.93,
+          "4.5": 16.03,
+          "5.5": 6.96,
+          "6.5": 2.65
         },
         "RADAR X": {
-          "sapma": 0.1249,
-          "lig_ortalama": 2.8,
+          "sapma": 0.1184,
+          "lig_ortalama": 2.810810810810811,
           "takim_ortalama": 3
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 76.66,
-          "2.5": 54.5,
-          "3.5": 32.38,
-          "4.5": 15.23,
-          "5.5": 5.68,
-          "6.5": 2.29
+          "1.5": 76.83,
+          "2.5": 54.77,
+          "3.5": 32.7,
+          "4.5": 15.28,
+          "5.5": 5.72,
+          "6.5": 2.31
         }
       },
       "olasiliklar": {
-        "1.5": 76.66,
-        "2.5": 54.5,
-        "3.5": 32.38,
-        "4.5": 15.23,
-        "5.5": 5.68,
-        "6.5": 2.29
+        "1.5": 76.83,
+        "2.5": 54.77,
+        "3.5": 32.7,
+        "4.5": 15.28,
+        "5.5": 5.72,
+        "6.5": 2.31
       }
     },
     {
@@ -2840,44 +2600,44 @@
       "tarih": "2026-12-29T20:45:00+00:00",
       "ev_sahibi": "Benfica",
       "deplasman": "Sporting CP",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 110,
+      "lig_gecmis_mac": 111,
       "ev_gecmis_mac": 6,
       "dep_gecmis_mac": 6,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": {
-          "1.5": 78.64,
-          "2.5": 55.55,
-          "3.5": 33.18,
-          "4.5": 16.92,
-          "5.5": 7.48,
-          "6.5": 2.9
+          "1.5": 78.75,
+          "2.5": 55.7,
+          "3.5": 33.33,
+          "4.5": 17.03,
+          "5.5": 7.54,
+          "6.5": 2.93
         },
         "RADAR X": {
-          "sapma": 0.1249,
-          "lig_ortalama": 2.8,
+          "sapma": 0.1184,
+          "lig_ortalama": 2.810810810810811,
           "takim_ortalama": 3
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 77.0,
-          "2.5": 54.99,
-          "3.5": 32.84,
-          "4.5": 15.57,
-          "5.5": 5.87,
-          "6.5": 2.39
+          "1.5": 77.17,
+          "2.5": 55.26,
+          "3.5": 33.17,
+          "4.5": 15.62,
+          "5.5": 5.92,
+          "6.5": 2.41
         }
       },
       "olasiliklar": {
-        "1.5": 77.0,
-        "2.5": 54.99,
-        "3.5": 32.84,
-        "4.5": 15.57,
-        "5.5": 5.87,
-        "6.5": 2.39
+        "1.5": 77.17,
+        "2.5": 55.26,
+        "3.5": 33.17,
+        "4.5": 15.62,
+        "5.5": 5.92,
+        "6.5": 2.41
       }
     },
     {
@@ -2886,9 +2646,9 @@
       "tarih": "2026-12-30T08:40:00+00:00",
       "ev_sahibi": "Brisbane Roar FC",
       "deplasman": "Perth Glory FC",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 35,
+      "lig_gecmis_mac": 37,
       "ev_gecmis_mac": 2,
       "dep_gecmis_mac": 3,
       "motorlar": {
@@ -2898,21 +2658,21 @@
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 69.59,
-          "2.5": 52.58,
-          "3.5": 28.79,
-          "4.5": 16.51,
-          "5.5": 8.3,
-          "6.5": 3.32
+          "1.5": 71.09,
+          "2.5": 54.19,
+          "3.5": 28.12,
+          "4.5": 15.92,
+          "5.5": 7.86,
+          "6.5": 3.07
         }
       },
       "olasiliklar": {
-        "1.5": 69.59,
-        "2.5": 52.58,
-        "3.5": 28.79,
-        "4.5": 16.51,
-        "5.5": 8.3,
-        "6.5": 3.32
+        "1.5": 71.09,
+        "2.5": 54.19,
+        "3.5": 28.12,
+        "4.5": 15.92,
+        "5.5": 7.86,
+        "6.5": 3.07
       }
     },
     {
@@ -2921,7 +2681,7 @@
       "tarih": "2026-12-30T05:50:00+00:00",
       "ev_sahibi": "Brisbane Roar",
       "deplasman": "Perth Glory",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "YETERSIZ_VERI",
       "lig_gecmis_mac": 0,
       "ev_gecmis_mac": 0,
@@ -2942,44 +2702,44 @@
       "tarih": "2026-12-30T19:30:00+00:00",
       "ev_sahibi": "Coventry City",
       "deplasman": "Brentford",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 157,
-      "ev_gecmis_mac": 8,
+      "lig_gecmis_mac": 160,
+      "ev_gecmis_mac": 9,
       "dep_gecmis_mac": 8,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 79.62,
-          "2.5": 49.68,
-          "3.5": 31.85,
-          "4.5": 15.29,
-          "5.5": 5.1,
-          "6.5": 2.55
+          "1.5": 80.0,
+          "2.5": 49.38,
+          "3.5": 31.87,
+          "4.5": 15.0,
+          "5.5": 5.0,
+          "6.5": 2.5
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.01,
-          "lig_ortalama": 2.78343949044586,
-          "takim_ortalama": 2.8
+          "sapma": 0.1931,
+          "lig_ortalama": 2.78125,
+          "takim_ortalama": 3.1
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 78.3,
-          "2.5": 52.64,
-          "3.5": 31.83,
+          "1.5": 78.52,
+          "2.5": 52.68,
+          "3.5": 31.98,
           "4.5": 15.74,
-          "5.5": 6.32,
-          "6.5": 2.61
+          "5.5": 6.35,
+          "6.5": 2.62
         }
       },
       "olasiliklar": {
-        "1.5": 78.3,
-        "2.5": 52.64,
-        "3.5": 31.83,
+        "1.5": 78.52,
+        "2.5": 52.68,
+        "3.5": 31.98,
         "4.5": 15.74,
-        "5.5": 6.32,
-        "6.5": 2.61
+        "5.5": 6.35,
+        "6.5": 2.62
       }
     },
     {
@@ -2988,44 +2748,44 @@
       "tarih": "2026-12-30T19:30:00+00:00",
       "ev_sahibi": "Crystal Palace",
       "deplasman": "AFC Bournemouth",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 157,
-      "ev_gecmis_mac": 7,
+      "lig_gecmis_mac": 160,
+      "ev_gecmis_mac": 8,
       "dep_gecmis_mac": 7,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 79.62,
-          "2.5": 49.68,
-          "3.5": 31.85,
-          "4.5": 15.29,
-          "5.5": 5.1,
-          "6.5": 2.55
+          "1.5": 80.0,
+          "2.5": 49.38,
+          "3.5": 31.87,
+          "4.5": 15.0,
+          "5.5": 5.0,
+          "6.5": 2.5
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.3109,
-          "lig_ortalama": 2.78343949044586,
-          "takim_ortalama": 3.3
+          "sapma": 0.1931,
+          "lig_ortalama": 2.78125,
+          "takim_ortalama": 3.1
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 79.69,
-          "2.5": 54.76,
-          "3.5": 33.98,
-          "4.5": 17.38,
-          "5.5": 7.32,
-          "6.5": 3.12
+          "1.5": 79.64,
+          "2.5": 54.38,
+          "3.5": 33.7,
+          "4.5": 17.05,
+          "5.5": 7.14,
+          "6.5": 3.03
         }
       },
       "olasiliklar": {
-        "1.5": 79.69,
-        "2.5": 54.76,
-        "3.5": 33.98,
-        "4.5": 17.38,
-        "5.5": 7.32,
-        "6.5": 3.12
+        "1.5": 79.64,
+        "2.5": 54.38,
+        "3.5": 33.7,
+        "4.5": 17.05,
+        "5.5": 7.14,
+        "6.5": 3.03
       }
     },
     {
@@ -3034,44 +2794,44 @@
       "tarih": "2026-12-30T19:30:00+00:00",
       "ev_sahibi": "Fulham",
       "deplasman": "Arsenal",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 157,
+      "lig_gecmis_mac": 160,
       "ev_gecmis_mac": 7,
-      "dep_gecmis_mac": 8,
+      "dep_gecmis_mac": 9,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 79.62,
-          "2.5": 49.68,
-          "3.5": 31.85,
-          "4.5": 15.29,
-          "5.5": 5.1,
-          "6.5": 2.55
+          "1.5": 80.0,
+          "2.5": 49.38,
+          "3.5": 31.87,
+          "4.5": 15.0,
+          "5.5": 5.0,
+          "6.5": 2.5
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.3512,
-          "lig_ortalama": 2.78343949044586,
-          "takim_ortalama": 2.2
+          "sapma": -0.2915,
+          "lig_ortalama": 2.78125,
+          "takim_ortalama": 2.3
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 76.46,
-          "2.5": 50.12,
-          "3.5": 29.53,
-          "4.5": 14.15,
-          "5.5": 5.44,
-          "6.5": 2.21
+          "1.5": 76.5,
+          "2.5": 49.9,
+          "3.5": 29.43,
+          "4.5": 13.98,
+          "5.5": 5.37,
+          "6.5": 2.18
         }
       },
       "olasiliklar": {
-        "1.5": 76.46,
-        "2.5": 50.12,
-        "3.5": 29.53,
-        "4.5": 14.15,
-        "5.5": 5.44,
-        "6.5": 2.21
+        "1.5": 76.5,
+        "2.5": 49.9,
+        "3.5": 29.43,
+        "4.5": 13.98,
+        "5.5": 5.37,
+        "6.5": 2.18
       }
     },
     {
@@ -3080,44 +2840,44 @@
       "tarih": "2026-12-30T19:30:00+00:00",
       "ev_sahibi": "Manchester United",
       "deplasman": "Sunderland",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 157,
-      "ev_gecmis_mac": 7,
+      "lig_gecmis_mac": 160,
+      "ev_gecmis_mac": 8,
       "dep_gecmis_mac": 8,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 79.62,
-          "2.5": 49.68,
-          "3.5": 31.85,
-          "4.5": 15.29,
-          "5.5": 5.1,
-          "6.5": 2.55
+          "1.5": 80.0,
+          "2.5": 49.38,
+          "3.5": 31.87,
+          "4.5": 15.0,
+          "5.5": 5.0,
+          "6.5": 2.5
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.1905,
-          "lig_ortalama": 2.78343949044586,
+          "sapma": 0.1931,
+          "lig_ortalama": 2.78125,
           "takim_ortalama": 3.1
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 79.04,
-          "2.5": 53.75,
-          "3.5": 32.94,
-          "4.5": 16.56,
-          "5.5": 6.81,
-          "6.5": 2.85
+          "1.5": 78.97,
+          "2.5": 53.35,
+          "3.5": 32.64,
+          "4.5": 16.24,
+          "5.5": 6.64,
+          "6.5": 2.77
         }
       },
       "olasiliklar": {
-        "1.5": 79.04,
-        "2.5": 53.75,
-        "3.5": 32.94,
-        "4.5": 16.56,
-        "5.5": 6.81,
-        "6.5": 2.85
+        "1.5": 78.97,
+        "2.5": 53.35,
+        "3.5": 32.64,
+        "4.5": 16.24,
+        "5.5": 6.64,
+        "6.5": 2.77
       }
     },
     {
@@ -3126,44 +2886,44 @@
       "tarih": "2026-12-30T19:30:00+00:00",
       "ev_sahibi": "Newcastle United",
       "deplasman": "Nottingham Forest",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 157,
+      "lig_gecmis_mac": 160,
       "ev_gecmis_mac": 8,
-      "dep_gecmis_mac": 8,
+      "dep_gecmis_mac": 9,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 79.62,
-          "2.5": 49.68,
-          "3.5": 31.85,
-          "4.5": 15.29,
-          "5.5": 5.1,
-          "6.5": 2.55
+          "1.5": 80.0,
+          "2.5": 49.38,
+          "3.5": 31.87,
+          "4.5": 15.0,
+          "5.5": 5.0,
+          "6.5": 2.5
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.2308,
-          "lig_ortalama": 2.78343949044586,
+          "sapma": -0.2309,
+          "lig_ortalama": 2.78125,
           "takim_ortalama": 2.4
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 77.36,
-          "2.5": 51.32,
-          "3.5": 30.59,
-          "4.5": 14.86,
-          "5.5": 5.82,
-          "6.5": 2.38
+          "1.5": 77.34,
+          "2.5": 51.02,
+          "3.5": 30.42,
+          "4.5": 14.64,
+          "5.5": 5.72,
+          "6.5": 2.33
         }
       },
       "olasiliklar": {
-        "1.5": 77.36,
-        "2.5": 51.32,
-        "3.5": 30.59,
-        "4.5": 14.86,
-        "5.5": 5.82,
-        "6.5": 2.38
+        "1.5": 77.34,
+        "2.5": 51.02,
+        "3.5": 30.42,
+        "4.5": 14.64,
+        "5.5": 5.72,
+        "6.5": 2.33
       }
     },
     {
@@ -3172,44 +2932,44 @@
       "tarih": "2026-12-30T20:15:00+00:00",
       "ev_sahibi": "Aston Villa",
       "deplasman": "Liverpool",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 157,
+      "lig_gecmis_mac": 160,
       "ev_gecmis_mac": 9,
       "dep_gecmis_mac": 7,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 79.62,
-          "2.5": 49.68,
-          "3.5": 31.85,
-          "4.5": 15.29,
-          "5.5": 5.1,
-          "6.5": 2.55
+          "1.5": 80.0,
+          "2.5": 49.38,
+          "3.5": 31.87,
+          "4.5": 15.0,
+          "5.5": 5.0,
+          "6.5": 2.5
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.0502,
-          "lig_ortalama": 2.78343949044586,
+          "sapma": -0.0492,
+          "lig_ortalama": 2.78125,
           "takim_ortalama": 2.7
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 77.02,
-          "2.5": 50.85,
-          "3.5": 30.17,
-          "4.5": 14.57,
-          "5.5": 5.67,
-          "6.5": 2.31
+          "1.5": 77.12,
+          "2.5": 50.72,
+          "3.5": 30.15,
+          "4.5": 14.46,
+          "5.5": 5.62,
+          "6.5": 2.29
         }
       },
       "olasiliklar": {
-        "1.5": 77.02,
-        "2.5": 50.85,
-        "3.5": 30.17,
-        "4.5": 14.57,
-        "5.5": 5.67,
-        "6.5": 2.31
+        "1.5": 77.12,
+        "2.5": 50.72,
+        "3.5": 30.15,
+        "4.5": 14.46,
+        "5.5": 5.62,
+        "6.5": 2.29
       }
     },
     {
@@ -3218,44 +2978,44 @@
       "tarih": "2026-12-30T20:15:00+00:00",
       "ev_sahibi": "Ipswich Town",
       "deplasman": "Chelsea",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 157,
+      "lig_gecmis_mac": 160,
       "ev_gecmis_mac": 7,
-      "dep_gecmis_mac": 6,
+      "dep_gecmis_mac": 7,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 79.62,
-          "2.5": 49.68,
-          "3.5": 31.85,
-          "4.5": 15.29,
-          "5.5": 5.1,
-          "6.5": 2.55
+          "1.5": 80.0,
+          "2.5": 49.38,
+          "3.5": 31.87,
+          "4.5": 15.0,
+          "5.5": 5.0,
+          "6.5": 2.5
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.0702,
-          "lig_ortalama": 2.78343949044586,
-          "takim_ortalama": 2.9
+          "sapma": 0.1325,
+          "lig_ortalama": 2.78125,
+          "takim_ortalama": 3
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 77.78,
-          "2.5": 51.91,
-          "3.5": 31.13,
-          "4.5": 15.24,
-          "5.5": 6.03,
-          "6.5": 2.47
+          "1.5": 78.06,
+          "2.5": 52.01,
+          "3.5": 31.33,
+          "4.5": 15.28,
+          "5.5": 6.08,
+          "6.5": 2.49
         }
       },
       "olasiliklar": {
-        "1.5": 77.78,
-        "2.5": 51.91,
-        "3.5": 31.13,
-        "4.5": 15.24,
-        "5.5": 6.03,
-        "6.5": 2.47
+        "1.5": 78.06,
+        "2.5": 52.01,
+        "3.5": 31.33,
+        "4.5": 15.28,
+        "5.5": 6.08,
+        "6.5": 2.49
       }
     },
     {
@@ -3264,44 +3024,44 @@
       "tarih": "2026-12-30T20:15:00+00:00",
       "ev_sahibi": "Estoril",
       "deplasman": "Alverca",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 110,
+      "lig_gecmis_mac": 111,
       "ev_gecmis_mac": 5,
       "dep_gecmis_mac": 5,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": {
-          "1.5": 75.13,
-          "2.5": 50.64,
-          "3.5": 28.59,
-          "4.5": 13.71,
-          "5.5": 5.67,
-          "6.5": 2.06
+          "1.5": 75.26,
+          "2.5": 50.81,
+          "3.5": 28.75,
+          "4.5": 13.82,
+          "5.5": 5.73,
+          "6.5": 2.08
         },
         "RADAR X": {
-          "sapma": -0.1873,
-          "lig_ortalama": 2.8,
+          "sapma": -0.1945,
+          "lig_ortalama": 2.810810810810811,
           "takim_ortalama": 2.5
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 75.83,
-          "2.5": 53.35,
-          "3.5": 31.31,
-          "4.5": 14.5,
-          "5.5": 5.27,
-          "6.5": 2.11
+          "1.5": 76.01,
+          "2.5": 53.63,
+          "3.5": 31.64,
+          "4.5": 14.54,
+          "5.5": 5.31,
+          "6.5": 2.12
         }
       },
       "olasiliklar": {
-        "1.5": 75.83,
-        "2.5": 53.35,
-        "3.5": 31.31,
-        "4.5": 14.5,
-        "5.5": 5.27,
-        "6.5": 2.11
+        "1.5": 76.01,
+        "2.5": 53.63,
+        "3.5": 31.64,
+        "4.5": 14.54,
+        "5.5": 5.31,
+        "6.5": 2.12
       }
     },
     {
@@ -3310,37 +3070,37 @@
       "tarih": "2026-12-30T19:45:00+00:00",
       "ev_sahibi": "Aberdeen",
       "deplasman": "Motherwell",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 103,
+      "lig_gecmis_mac": 104,
       "ev_gecmis_mac": 9,
       "dep_gecmis_mac": 9,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.3434,
-          "lig_ortalama": 3.1844660194174756,
+          "sapma": -0.33,
+          "lig_ortalama": 3.1634615384615383,
           "takim_ortalama": 2.6
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 81.32,
-          "2.5": 61.13,
-          "3.5": 36.86,
-          "4.5": 19.37,
-          "5.5": 8.23,
-          "6.5": 3.73
+          "1.5": 80.9,
+          "2.5": 60.69,
+          "3.5": 36.5,
+          "4.5": 19.12,
+          "5.5": 8.1,
+          "6.5": 3.66
         }
       },
       "olasiliklar": {
-        "1.5": 81.32,
-        "2.5": 61.13,
-        "3.5": 36.86,
-        "4.5": 19.37,
-        "5.5": 8.23,
-        "6.5": 3.73
+        "1.5": 80.9,
+        "2.5": 60.69,
+        "3.5": 36.5,
+        "4.5": 19.12,
+        "5.5": 8.1,
+        "6.5": 3.66
       }
     },
     {
@@ -3349,37 +3109,37 @@
       "tarih": "2026-12-30T19:45:00+00:00",
       "ev_sahibi": "Dundee United",
       "deplasman": "Celtic",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 103,
+      "lig_gecmis_mac": 104,
       "ev_gecmis_mac": 7,
       "dep_gecmis_mac": 8,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.1854,
-          "lig_ortalama": 3.1844660194174756,
+          "sapma": 0.1971,
+          "lig_ortalama": 3.1634615384615383,
           "takim_ortalama": 3.5
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 82.15,
-          "2.5": 62.38,
-          "3.5": 38.11,
-          "4.5": 20.3,
-          "5.5": 8.79,
-          "6.5": 4.01
+          "1.5": 81.73,
+          "2.5": 61.93,
+          "3.5": 37.74,
+          "4.5": 20.05,
+          "5.5": 8.65,
+          "6.5": 3.93
         }
       },
       "olasiliklar": {
-        "1.5": 82.15,
-        "2.5": 62.38,
-        "3.5": 38.11,
-        "4.5": 20.3,
-        "5.5": 8.79,
-        "6.5": 4.01
+        "1.5": 81.73,
+        "2.5": 61.93,
+        "3.5": 37.74,
+        "4.5": 20.05,
+        "5.5": 8.65,
+        "6.5": 3.93
       }
     },
     {
@@ -3388,37 +3148,37 @@
       "tarih": "2026-12-30T19:45:00+00:00",
       "ev_sahibi": "Hibernian",
       "deplasman": "St Mirren",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 103,
+      "lig_gecmis_mac": 104,
       "ev_gecmis_mac": 9,
       "dep_gecmis_mac": 9,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.1854,
-          "lig_ortalama": 3.1844660194174756,
+          "sapma": 0.1971,
+          "lig_ortalama": 3.1634615384615383,
           "takim_ortalama": 3.5
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 82.47,
-          "2.5": 62.88,
-          "3.5": 38.63,
-          "4.5": 20.71,
-          "5.5": 9.05,
-          "6.5": 4.14
+          "1.5": 82.06,
+          "2.5": 62.45,
+          "3.5": 38.27,
+          "4.5": 20.46,
+          "5.5": 8.9,
+          "6.5": 4.06
         }
       },
       "olasiliklar": {
-        "1.5": 82.47,
-        "2.5": 62.88,
-        "3.5": 38.63,
-        "4.5": 20.71,
-        "5.5": 9.05,
-        "6.5": 4.14
+        "1.5": 82.06,
+        "2.5": 62.45,
+        "3.5": 38.27,
+        "4.5": 20.46,
+        "5.5": 8.9,
+        "6.5": 4.06
       }
     },
     {
@@ -3427,37 +3187,37 @@
       "tarih": "2026-12-30T19:45:00+00:00",
       "ev_sahibi": "Kilmarnock",
       "deplasman": "Falkirk",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 103,
+      "lig_gecmis_mac": 104,
       "ev_gecmis_mac": 9,
       "dep_gecmis_mac": 9,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.3616,
-          "lig_ortalama": 3.1844660194174756,
+          "sapma": 0.3728,
+          "lig_ortalama": 3.1634615384615383,
           "takim_ortalama": 3.8
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 82.93,
-          "2.5": 63.62,
-          "3.5": 39.41,
-          "4.5": 21.33,
-          "5.5": 9.45,
-          "6.5": 4.35
+          "1.5": 82.52,
+          "2.5": 63.18,
+          "3.5": 39.05,
+          "4.5": 21.08,
+          "5.5": 9.3,
+          "6.5": 4.27
         }
       },
       "olasiliklar": {
-        "1.5": 82.93,
-        "2.5": 63.62,
-        "3.5": 39.41,
-        "4.5": 21.33,
-        "5.5": 9.45,
-        "6.5": 4.35
+        "1.5": 82.52,
+        "2.5": 63.18,
+        "3.5": 39.05,
+        "4.5": 21.08,
+        "5.5": 9.3,
+        "6.5": 4.27
       }
     },
     {
@@ -3466,37 +3226,37 @@
       "tarih": "2026-12-30T19:45:00+00:00",
       "ev_sahibi": "Rangers",
       "deplasman": "Dundee",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 103,
+      "lig_gecmis_mac": 104,
       "ev_gecmis_mac": 8,
       "dep_gecmis_mac": 8,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.1266,
-          "lig_ortalama": 3.1844660194174756,
+          "sapma": 0.1385,
+          "lig_ortalama": 3.1634615384615383,
           "takim_ortalama": 3.4
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 82.38,
-          "2.5": 62.75,
-          "3.5": 38.49,
-          "4.5": 20.6,
-          "5.5": 8.97,
-          "6.5": 4.1
+          "1.5": 81.97,
+          "2.5": 62.3,
+          "3.5": 38.12,
+          "4.5": 20.34,
+          "5.5": 8.83,
+          "6.5": 4.02
         }
       },
       "olasiliklar": {
-        "1.5": 82.38,
-        "2.5": 62.75,
-        "3.5": 38.49,
-        "4.5": 20.6,
-        "5.5": 8.97,
-        "6.5": 4.1
+        "1.5": 81.97,
+        "2.5": 62.3,
+        "3.5": 38.12,
+        "4.5": 20.34,
+        "5.5": 8.83,
+        "6.5": 4.02
       }
     },
     {
@@ -3505,37 +3265,37 @@
       "tarih": "2026-12-30T19:45:00+00:00",
       "ev_sahibi": "St Johnstone",
       "deplasman": "Heart of Midlothian",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 103,
+      "lig_gecmis_mac": 104,
       "ev_gecmis_mac": 8,
       "dep_gecmis_mac": 8,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.8904,
-          "lig_ortalama": 3.1844660194174756,
+          "sapma": 0.9,
+          "lig_ortalama": 3.1634615384615383,
           "takim_ortalama": 4.7
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 83.84,
-          "2.5": 65.15,
-          "3.5": 41.14,
-          "4.5": 22.79,
-          "5.5": 10.43,
-          "6.5": 4.9
+          "1.5": 83.44,
+          "2.5": 64.72,
+          "3.5": 40.78,
+          "4.5": 22.53,
+          "5.5": 10.28,
+          "6.5": 4.82
         }
       },
       "olasiliklar": {
-        "1.5": 83.84,
-        "2.5": 65.15,
-        "3.5": 41.14,
-        "4.5": 22.79,
-        "5.5": 10.43,
-        "6.5": 4.9
+        "1.5": 83.44,
+        "2.5": 64.72,
+        "3.5": 40.78,
+        "4.5": 22.53,
+        "5.5": 10.28,
+        "6.5": 4.82
       }
     },
     {
@@ -3544,9 +3304,9 @@
       "tarih": "2026-12-31T08:00:00+00:00",
       "ev_sahibi": "Central Coast Mariners FC",
       "deplasman": "Melbourne City FC",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 35,
+      "lig_gecmis_mac": 37,
       "ev_gecmis_mac": 3,
       "dep_gecmis_mac": 2,
       "motorlar": {
@@ -3556,21 +3316,21 @@
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 69.59,
-          "2.5": 52.58,
-          "3.5": 28.79,
-          "4.5": 16.51,
-          "5.5": 8.3,
-          "6.5": 3.32
+          "1.5": 71.09,
+          "2.5": 54.19,
+          "3.5": 28.12,
+          "4.5": 15.92,
+          "5.5": 7.86,
+          "6.5": 3.07
         }
       },
       "olasiliklar": {
-        "1.5": 69.59,
-        "2.5": 52.58,
-        "3.5": 28.79,
-        "4.5": 16.51,
-        "5.5": 8.3,
-        "6.5": 3.32
+        "1.5": 71.09,
+        "2.5": 54.19,
+        "3.5": 28.12,
+        "4.5": 15.92,
+        "5.5": 7.86,
+        "6.5": 3.07
       }
     },
     {
@@ -3579,7 +3339,7 @@
       "tarih": "2026-12-31T05:15:00+00:00",
       "ev_sahibi": "Central Coast Mariners",
       "deplasman": "Melbourne City",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "YETERSIZ_VERI",
       "lig_gecmis_mac": 0,
       "ev_gecmis_mac": 0,
@@ -3600,7 +3360,7 @@
       "tarih": "2026-12-31T13:10:00+00:00",
       "ev_sahibi": "Al Ettifaq",
       "deplasman": "Al Fayha",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 43,
       "ev_gecmis_mac": 2,
@@ -3642,7 +3402,7 @@
       "tarih": "2026-12-31T15:10:00+00:00",
       "ev_sahibi": "Al Kholood",
       "deplasman": "Al Hazem",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 43,
       "ev_gecmis_mac": 2,
@@ -3684,7 +3444,7 @@
       "tarih": "2026-12-31T17:00:00+00:00",
       "ev_sahibi": "Al Ittihad",
       "deplasman": "Al Taawoun",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 43,
       "ev_gecmis_mac": 3,
@@ -3726,9 +3486,9 @@
       "tarih": "2027-01-01T04:00:00+00:00",
       "ev_sahibi": "Auckland FC",
       "deplasman": "Adelaide United FC",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 35,
+      "lig_gecmis_mac": 37,
       "ev_gecmis_mac": 3,
       "dep_gecmis_mac": 3,
       "motorlar": {
@@ -3738,21 +3498,21 @@
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 69.59,
-          "2.5": 52.58,
-          "3.5": 28.79,
-          "4.5": 16.51,
-          "5.5": 8.3,
-          "6.5": 3.32
+          "1.5": 71.09,
+          "2.5": 54.19,
+          "3.5": 28.12,
+          "4.5": 15.92,
+          "5.5": 7.86,
+          "6.5": 3.07
         }
       },
       "olasiliklar": {
-        "1.5": 69.59,
-        "2.5": 52.58,
-        "3.5": 28.79,
-        "4.5": 16.51,
-        "5.5": 8.3,
-        "6.5": 3.32
+        "1.5": 71.09,
+        "2.5": 54.19,
+        "3.5": 28.12,
+        "4.5": 15.92,
+        "5.5": 7.86,
+        "6.5": 3.07
       }
     },
     {
@@ -3761,9 +3521,9 @@
       "tarih": "2027-01-01T08:00:00+00:00",
       "ev_sahibi": "Western Sydney Wanderers FC",
       "deplasman": "Macarthur FC",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 35,
+      "lig_gecmis_mac": 37,
       "ev_gecmis_mac": 4,
       "dep_gecmis_mac": 2,
       "motorlar": {
@@ -3773,21 +3533,21 @@
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 69.59,
-          "2.5": 52.58,
-          "3.5": 28.79,
-          "4.5": 16.51,
-          "5.5": 8.3,
-          "6.5": 3.32
+          "1.5": 71.09,
+          "2.5": 54.19,
+          "3.5": 28.12,
+          "4.5": 15.92,
+          "5.5": 7.86,
+          "6.5": 3.07
         }
       },
       "olasiliklar": {
-        "1.5": 69.59,
-        "2.5": 52.58,
-        "3.5": 28.79,
-        "4.5": 16.51,
-        "5.5": 8.3,
-        "6.5": 3.32
+        "1.5": 71.09,
+        "2.5": 54.19,
+        "3.5": 28.12,
+        "4.5": 15.92,
+        "5.5": 7.86,
+        "6.5": 3.07
       }
     },
     {
@@ -3796,7 +3556,7 @@
       "tarih": "2027-01-01T06:00:00+00:00",
       "ev_sahibi": "Newcastle Jets",
       "deplasman": "Wellington Phoenix",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "YETERSIZ_VERI",
       "lig_gecmis_mac": 0,
       "ev_gecmis_mac": 0,
@@ -3817,44 +3577,44 @@
       "tarih": "2027-01-01T20:00:00+00:00",
       "ev_sahibi": "Leeds United",
       "deplasman": "Everton",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 157,
+      "lig_gecmis_mac": 160,
       "ev_gecmis_mac": 8,
       "dep_gecmis_mac": 9,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 79.62,
-          "2.5": 49.68,
-          "3.5": 31.85,
-          "4.5": 15.29,
-          "5.5": 5.1,
-          "6.5": 2.55
+          "1.5": 80.0,
+          "2.5": 49.38,
+          "3.5": 31.87,
+          "4.5": 15.0,
+          "5.5": 5.0,
+          "6.5": 2.5
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.1104,
-          "lig_ortalama": 2.78343949044586,
+          "sapma": -0.1098,
+          "lig_ortalama": 2.78125,
           "takim_ortalama": 2.6
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 76.58,
-          "2.5": 50.27,
-          "3.5": 29.65,
-          "4.5": 14.23,
-          "5.5": 5.49,
-          "6.5": 2.23
+          "1.5": 76.68,
+          "2.5": 50.14,
+          "3.5": 29.64,
+          "4.5": 14.12,
+          "5.5": 5.45,
+          "6.5": 2.21
         }
       },
       "olasiliklar": {
-        "1.5": 76.58,
-        "2.5": 50.27,
-        "3.5": 29.65,
-        "4.5": 14.23,
-        "5.5": 5.49,
-        "6.5": 2.23
+        "1.5": 76.68,
+        "2.5": 50.14,
+        "3.5": 29.64,
+        "4.5": 14.12,
+        "5.5": 5.45,
+        "6.5": 2.21
       }
     },
     {
@@ -3863,7 +3623,7 @@
       "tarih": "2027-01-01T12:30:00+00:00",
       "ev_sahibi": "Millwall",
       "deplasman": "Wolverhampton Wanderers",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 252,
       "ev_gecmis_mac": 10,
@@ -3909,7 +3669,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "Birmingham City",
       "deplasman": "Portsmouth",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 252,
       "ev_gecmis_mac": 10,
@@ -3955,7 +3715,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "Bristol City",
       "deplasman": "West Ham United",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 252,
       "ev_gecmis_mac": 10,
@@ -4001,7 +3761,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "Derby County",
       "deplasman": "Blackburn Rovers",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 252,
       "ev_gecmis_mac": 10,
@@ -4047,7 +3807,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "Middlesbrough",
       "deplasman": "Preston North End",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 252,
       "ev_gecmis_mac": 10,
@@ -4093,7 +3853,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "Norwich City",
       "deplasman": "Lincoln City",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 252,
       "ev_gecmis_mac": 10,
@@ -4139,7 +3899,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "Southampton",
       "deplasman": "Cardiff City",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 252,
       "ev_gecmis_mac": 10,
@@ -4185,7 +3945,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "Swansea City",
       "deplasman": "Charlton Athletic",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 252,
       "ev_gecmis_mac": 10,
@@ -4231,7 +3991,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "Watford",
       "deplasman": "Queens Park Rangers",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 252,
       "ev_gecmis_mac": 10,
@@ -4277,7 +4037,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "West Bromwich Albion",
       "deplasman": "Stoke City",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 252,
       "ev_gecmis_mac": 10,
@@ -4323,7 +4083,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "Wrexham",
       "deplasman": "Bolton Wanderers",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 252,
       "ev_gecmis_mac": 10,
@@ -4369,7 +4129,7 @@
       "tarih": "2027-01-01T17:30:00+00:00",
       "ev_sahibi": "Burnley",
       "deplasman": "Sheffield United",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 252,
       "ev_gecmis_mac": 10,
@@ -4415,7 +4175,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "AFC Wimbledon",
       "deplasman": "Peterborough United",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 220,
       "ev_gecmis_mac": 8,
@@ -4461,7 +4221,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "Barnsley",
       "deplasman": "Notts County",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 220,
       "ev_gecmis_mac": 9,
@@ -4507,7 +4267,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "Blackpool",
       "deplasman": "Doncaster Rovers",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 220,
       "ev_gecmis_mac": 9,
@@ -4553,7 +4313,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "Bromley",
       "deplasman": "Stevenage",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 220,
       "ev_gecmis_mac": 8,
@@ -4599,7 +4359,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "Leyton Orient",
       "deplasman": "Oxford United",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 220,
       "ev_gecmis_mac": 9,
@@ -4645,7 +4405,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "Reading",
       "deplasman": "Milton Keynes Dons",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 220,
       "ev_gecmis_mac": 9,
@@ -4691,7 +4451,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "Sheffield Wednesday",
       "deplasman": "Huddersfield Town",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 220,
       "ev_gecmis_mac": 9,
@@ -4737,7 +4497,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "Wigan Athletic",
       "deplasman": "Bradford City",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 220,
       "ev_gecmis_mac": 9,
@@ -4783,7 +4543,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "Wycombe Wanderers",
       "deplasman": "Leicester City",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 220,
       "ev_gecmis_mac": 8,
@@ -4829,7 +4589,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "Accrington Stanley",
       "deplasman": "Shrewsbury Town",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 226,
       "ev_gecmis_mac": 9,
@@ -4875,7 +4635,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "Colchester United",
       "deplasman": "Rotherham United",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 226,
       "ev_gecmis_mac": 9,
@@ -4921,7 +4681,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "Crewe Alexandra",
       "deplasman": "Oldham Athletic",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 226,
       "ev_gecmis_mac": 9,
@@ -4967,7 +4727,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "Grimsby Town",
       "deplasman": "Tranmere Rovers",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 226,
       "ev_gecmis_mac": 9,
@@ -5013,7 +4773,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "Newport County",
       "deplasman": "Barnet",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 226,
       "ev_gecmis_mac": 9,
@@ -5059,7 +4819,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "Port Vale",
       "deplasman": "Fleetwood Town",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 226,
       "ev_gecmis_mac": 9,
@@ -5105,7 +4865,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "Rochdale",
       "deplasman": "Chesterfield",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 226,
       "ev_gecmis_mac": 9,
@@ -5151,7 +4911,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "Swindon Town",
       "deplasman": "Crawley Town",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 226,
       "ev_gecmis_mac": 9,
@@ -5197,7 +4957,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "Walsall",
       "deplasman": "Cheltenham Town",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 226,
       "ev_gecmis_mac": 8,
@@ -5243,7 +5003,7 @@
       "tarih": "2027-01-01T15:00:00+00:00",
       "ev_sahibi": "York City",
       "deplasman": "Salford City",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 226,
       "ev_gecmis_mac": 9,
@@ -5289,7 +5049,7 @@
       "tarih": "2027-01-01T12:50:00+00:00",
       "ev_sahibi": "Abha",
       "deplasman": "Al Fateh",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 43,
       "ev_gecmis_mac": 3,
@@ -5331,7 +5091,7 @@
       "tarih": "2027-01-01T14:00:00+00:00",
       "ev_sahibi": "Neom SC",
       "deplasman": "Al Ahli",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 43,
       "ev_gecmis_mac": 2,
@@ -5373,7 +5133,7 @@
       "tarih": "2027-01-01T16:30:00+00:00",
       "ev_sahibi": "Al Nassr",
       "deplasman": "Al Hilal",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 43,
       "ev_gecmis_mac": 2,
@@ -5415,9 +5175,9 @@
       "tarih": "2027-01-02T04:00:00+00:00",
       "ev_sahibi": "Wellington Phoenix",
       "deplasman": "Newcastle Jets",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 35,
+      "lig_gecmis_mac": 37,
       "ev_gecmis_mac": 3,
       "dep_gecmis_mac": 4,
       "motorlar": {
@@ -5427,21 +5187,21 @@
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 69.59,
-          "2.5": 52.58,
-          "3.5": 28.79,
-          "4.5": 16.51,
-          "5.5": 8.3,
-          "6.5": 3.32
+          "1.5": 71.09,
+          "2.5": 54.19,
+          "3.5": 28.12,
+          "4.5": 15.92,
+          "5.5": 7.86,
+          "6.5": 3.07
         }
       },
       "olasiliklar": {
-        "1.5": 69.59,
-        "2.5": 52.58,
-        "3.5": 28.79,
-        "4.5": 16.51,
-        "5.5": 8.3,
-        "6.5": 3.32
+        "1.5": 71.09,
+        "2.5": 54.19,
+        "3.5": 28.12,
+        "4.5": 15.92,
+        "5.5": 7.86,
+        "6.5": 3.07
       }
     },
     {
@@ -5450,9 +5210,9 @@
       "tarih": "2027-01-02T08:40:00+00:00",
       "ev_sahibi": "Sydney FC",
       "deplasman": "Brisbane Roar FC",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 35,
+      "lig_gecmis_mac": 37,
       "ev_gecmis_mac": 3,
       "dep_gecmis_mac": 3,
       "motorlar": {
@@ -5462,21 +5222,21 @@
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 69.59,
-          "2.5": 52.58,
-          "3.5": 28.79,
-          "4.5": 16.51,
-          "5.5": 8.3,
-          "6.5": 3.32
+          "1.5": 71.09,
+          "2.5": 54.19,
+          "3.5": 28.12,
+          "4.5": 15.92,
+          "5.5": 7.86,
+          "6.5": 3.07
         }
       },
       "olasiliklar": {
-        "1.5": 69.59,
-        "2.5": 52.58,
-        "3.5": 28.79,
-        "4.5": 16.51,
-        "5.5": 8.3,
-        "6.5": 3.32
+        "1.5": 71.09,
+        "2.5": 54.19,
+        "3.5": 28.12,
+        "4.5": 15.92,
+        "5.5": 7.86,
+        "6.5": 3.07
       }
     },
     {
@@ -5485,7 +5245,7 @@
       "tarih": "2027-01-02T05:50:00+00:00",
       "ev_sahibi": "Sydney FC",
       "deplasman": "Brisbane Roar",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "YETERSIZ_VERI",
       "lig_gecmis_mac": 0,
       "ev_gecmis_mac": 0,
@@ -5506,7 +5266,7 @@
       "tarih": "2027-01-02T06:00:00+00:00",
       "ev_sahibi": "Canberra United",
       "deplasman": "Melbourne Victory",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "YETERSIZ_VERI",
       "lig_gecmis_mac": 0,
       "ev_gecmis_mac": 0,
@@ -5527,7 +5287,7 @@
       "tarih": "2027-01-02T07:00:00+00:00",
       "ev_sahibi": "Western Sydney",
       "deplasman": "Adelaide United",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "YETERSIZ_VERI",
       "lig_gecmis_mac": 0,
       "ev_gecmis_mac": 0,
@@ -5548,44 +5308,44 @@
       "tarih": "2027-01-02T12:30:00+00:00",
       "ev_sahibi": "Brighton & Hove Albion",
       "deplasman": "Manchester United",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 157,
+      "lig_gecmis_mac": 160,
       "ev_gecmis_mac": 7,
       "dep_gecmis_mac": 8,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 79.62,
-          "2.5": 49.68,
-          "3.5": 31.85,
-          "4.5": 15.29,
-          "5.5": 5.1,
-          "6.5": 2.55
+          "1.5": 80.0,
+          "2.5": 49.38,
+          "3.5": 31.87,
+          "4.5": 15.0,
+          "5.5": 5.0,
+          "6.5": 2.5
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.2507,
-          "lig_ortalama": 2.78343949044586,
+          "sapma": 0.2537,
+          "lig_ortalama": 2.78125,
           "takim_ortalama": 3.2
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 78.12,
-          "2.5": 52.38,
-          "3.5": 31.58,
-          "4.5": 15.56,
-          "5.5": 6.21,
-          "6.5": 2.56
+          "1.5": 78.23,
+          "2.5": 52.25,
+          "3.5": 31.57,
+          "4.5": 15.44,
+          "5.5": 6.17,
+          "6.5": 2.54
         }
       },
       "olasiliklar": {
-        "1.5": 78.12,
-        "2.5": 52.38,
-        "3.5": 31.58,
-        "4.5": 15.56,
-        "5.5": 6.21,
-        "6.5": 2.56
+        "1.5": 78.23,
+        "2.5": 52.25,
+        "3.5": 31.57,
+        "4.5": 15.44,
+        "5.5": 6.17,
+        "6.5": 2.54
       }
     },
     {
@@ -5594,44 +5354,44 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Arsenal",
       "deplasman": "Ipswich Town",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 157,
+      "lig_gecmis_mac": 160,
       "ev_gecmis_mac": 7,
       "dep_gecmis_mac": 9,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 79.62,
-          "2.5": 49.68,
-          "3.5": 31.85,
-          "4.5": 15.29,
-          "5.5": 5.1,
-          "6.5": 2.55
+          "1.5": 80.0,
+          "2.5": 49.38,
+          "3.5": 31.87,
+          "4.5": 15.0,
+          "5.5": 5.0,
+          "6.5": 2.5
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.2507,
-          "lig_ortalama": 2.78343949044586,
+          "sapma": 0.2537,
+          "lig_ortalama": 2.78125,
           "takim_ortalama": 3.2
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 79.23,
-          "2.5": 54.05,
-          "3.5": 33.24,
-          "4.5": 16.79,
-          "5.5": 6.95,
-          "6.5": 2.93
+          "1.5": 79.34,
+          "2.5": 53.92,
+          "3.5": 33.22,
+          "4.5": 16.68,
+          "5.5": 6.91,
+          "6.5": 2.91
         }
       },
       "olasiliklar": {
-        "1.5": 79.23,
-        "2.5": 54.05,
-        "3.5": 33.24,
-        "4.5": 16.79,
-        "5.5": 6.95,
-        "6.5": 2.93
+        "1.5": 79.34,
+        "2.5": 53.92,
+        "3.5": 33.22,
+        "4.5": 16.68,
+        "5.5": 6.91,
+        "6.5": 2.91
       }
     },
     {
@@ -5640,44 +5400,44 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Brentford",
       "deplasman": "Crystal Palace",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 157,
+      "lig_gecmis_mac": 160,
       "ev_gecmis_mac": 8,
       "dep_gecmis_mac": 8,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 79.62,
-          "2.5": 49.68,
-          "3.5": 31.85,
-          "4.5": 15.29,
-          "5.5": 5.1,
-          "6.5": 2.55
+          "1.5": 80.0,
+          "2.5": 49.38,
+          "3.5": 31.87,
+          "4.5": 15.0,
+          "5.5": 5.0,
+          "6.5": 2.5
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.4313,
-          "lig_ortalama": 2.78343949044586,
+          "sapma": 0.4354,
+          "lig_ortalama": 2.78125,
           "takim_ortalama": 3.5
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 78.86,
-          "2.5": 53.48,
-          "3.5": 32.66,
-          "4.5": 16.35,
-          "5.5": 6.68,
-          "6.5": 2.79
+          "1.5": 78.97,
+          "2.5": 53.35,
+          "3.5": 32.64,
+          "4.5": 16.24,
+          "5.5": 6.64,
+          "6.5": 2.77
         }
       },
       "olasiliklar": {
-        "1.5": 78.86,
-        "2.5": 53.48,
-        "3.5": 32.66,
-        "4.5": 16.35,
-        "5.5": 6.68,
-        "6.5": 2.79
+        "1.5": 78.97,
+        "2.5": 53.35,
+        "3.5": 32.64,
+        "4.5": 16.24,
+        "5.5": 6.64,
+        "6.5": 2.77
       }
     },
     {
@@ -5686,44 +5446,44 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Liverpool",
       "deplasman": "Coventry City",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 157,
+      "lig_gecmis_mac": 160,
       "ev_gecmis_mac": 9,
       "dep_gecmis_mac": 7,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 79.62,
-          "2.5": 49.68,
-          "3.5": 31.85,
-          "4.5": 15.29,
-          "5.5": 5.1,
-          "6.5": 2.55
+          "1.5": 80.0,
+          "2.5": 49.38,
+          "3.5": 31.87,
+          "4.5": 15.0,
+          "5.5": 5.0,
+          "6.5": 2.5
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.01,
-          "lig_ortalama": 2.78343949044586,
+          "sapma": 0.0114,
+          "lig_ortalama": 2.78125,
           "takim_ortalama": 2.8
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 76.73,
-          "2.5": 50.47,
-          "3.5": 29.83,
-          "4.5": 14.35,
-          "5.5": 5.55,
-          "6.5": 2.25
+          "1.5": 76.83,
+          "2.5": 50.34,
+          "3.5": 29.81,
+          "4.5": 14.23,
+          "5.5": 5.5,
+          "6.5": 2.23
         }
       },
       "olasiliklar": {
-        "1.5": 76.73,
-        "2.5": 50.47,
-        "3.5": 29.83,
-        "4.5": 14.35,
-        "5.5": 5.55,
-        "6.5": 2.25
+        "1.5": 76.83,
+        "2.5": 50.34,
+        "3.5": 29.81,
+        "4.5": 14.23,
+        "5.5": 5.5,
+        "6.5": 2.23
       }
     },
     {
@@ -5732,44 +5492,44 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Nottingham Forest",
       "deplasman": "Fulham",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 157,
+      "lig_gecmis_mac": 160,
       "ev_gecmis_mac": 7,
       "dep_gecmis_mac": 9,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 79.62,
-          "2.5": 49.68,
-          "3.5": 31.85,
-          "4.5": 15.29,
-          "5.5": 5.1,
-          "6.5": 2.55
+          "1.5": 80.0,
+          "2.5": 49.38,
+          "3.5": 31.87,
+          "4.5": 15.0,
+          "5.5": 5.0,
+          "6.5": 2.5
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.1104,
-          "lig_ortalama": 2.78343949044586,
+          "sapma": -0.1098,
+          "lig_ortalama": 2.78125,
           "takim_ortalama": 2.6
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 75.39,
-          "2.5": 48.77,
-          "3.5": 28.39,
-          "4.5": 13.44,
-          "5.5": 5.08,
-          "6.5": 2.06
+          "1.5": 75.5,
+          "2.5": 48.64,
+          "3.5": 28.38,
+          "4.5": 13.33,
+          "5.5": 5.04,
+          "6.5": 2.04
         }
       },
       "olasiliklar": {
-        "1.5": 75.39,
-        "2.5": 48.77,
-        "3.5": 28.39,
-        "4.5": 13.44,
-        "5.5": 5.08,
-        "6.5": 2.06
+        "1.5": 75.5,
+        "2.5": 48.64,
+        "3.5": 28.38,
+        "4.5": 13.33,
+        "5.5": 5.04,
+        "6.5": 2.04
       }
     },
     {
@@ -5778,44 +5538,44 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Sunderland",
       "deplasman": "Hull City",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 157,
+      "lig_gecmis_mac": 160,
       "ev_gecmis_mac": 8,
       "dep_gecmis_mac": 8,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 79.62,
-          "2.5": 49.68,
-          "3.5": 31.85,
-          "4.5": 15.29,
-          "5.5": 5.1,
-          "6.5": 2.55
+          "1.5": 80.0,
+          "2.5": 49.38,
+          "3.5": 31.87,
+          "4.5": 15.0,
+          "5.5": 5.0,
+          "6.5": 2.5
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.291,
-          "lig_ortalama": 2.78343949044586,
+          "sapma": -0.2915,
+          "lig_ortalama": 2.78125,
           "takim_ortalama": 2.3
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 76.14,
-          "2.5": 49.71,
-          "3.5": 29.17,
-          "4.5": 13.92,
-          "5.5": 5.33,
-          "6.5": 2.16
+          "1.5": 76.25,
+          "2.5": 49.58,
+          "3.5": 29.16,
+          "4.5": 13.81,
+          "5.5": 5.29,
+          "6.5": 2.14
         }
       },
       "olasiliklar": {
-        "1.5": 76.14,
-        "2.5": 49.71,
-        "3.5": 29.17,
-        "4.5": 13.92,
-        "5.5": 5.33,
-        "6.5": 2.16
+        "1.5": 76.25,
+        "2.5": 49.58,
+        "3.5": 29.16,
+        "4.5": 13.81,
+        "5.5": 5.29,
+        "6.5": 2.14
       }
     },
     {
@@ -5824,44 +5584,44 @@
       "tarih": "2027-01-02T17:30:00+00:00",
       "ev_sahibi": "AFC Bournemouth",
       "deplasman": "Aston Villa",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 157,
+      "lig_gecmis_mac": 160,
       "ev_gecmis_mac": 9,
       "dep_gecmis_mac": 7,
       "motorlar": {
         "PUSULA X": {
-          "1.5": 79.62,
-          "2.5": 49.68,
-          "3.5": 31.85,
-          "4.5": 15.29,
-          "5.5": 5.1,
-          "6.5": 2.55
+          "1.5": 80.0,
+          "2.5": 49.38,
+          "3.5": 31.87,
+          "4.5": 15.0,
+          "5.5": 5.0,
+          "6.5": 2.5
         },
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.0702,
-          "lig_ortalama": 2.78343949044586,
+          "sapma": 0.0719,
+          "lig_ortalama": 2.78125,
           "takim_ortalama": 2.9
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 77.49,
-          "2.5": 51.5,
-          "3.5": 30.76,
-          "4.5": 14.98,
-          "5.5": 5.89,
-          "6.5": 2.41
+          "1.5": 77.6,
+          "2.5": 51.38,
+          "3.5": 30.74,
+          "4.5": 14.86,
+          "5.5": 5.84,
+          "6.5": 2.39
         }
       },
       "olasiliklar": {
-        "1.5": 77.49,
-        "2.5": 51.5,
-        "3.5": 30.76,
-        "4.5": 14.98,
-        "5.5": 5.89,
-        "6.5": 2.41
+        "1.5": 77.6,
+        "2.5": 51.38,
+        "3.5": 30.74,
+        "4.5": 14.86,
+        "5.5": 5.84,
+        "6.5": 2.39
       }
     },
     {
@@ -5870,7 +5630,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Cambridge United",
       "deplasman": "Mansfield Town",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 220,
       "ev_gecmis_mac": 9,
@@ -5916,7 +5676,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Plymouth Argyle",
       "deplasman": "Luton Town",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 220,
       "ev_gecmis_mac": 9,
@@ -5962,7 +5722,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Stockport County",
       "deplasman": "Burton Albion",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 220,
       "ev_gecmis_mac": 9,
@@ -6008,7 +5768,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Gillingham",
       "deplasman": "Exeter City",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 226,
       "ev_gecmis_mac": 9,
@@ -6054,7 +5814,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Northampton Town",
       "deplasman": "Bristol Rovers",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 226,
       "ev_gecmis_mac": 9,
@@ -6100,7 +5860,7 @@
       "tarih": "2027-01-02T13:00:00+00:00",
       "ev_sahibi": "Wealdstone",
       "deplasman": "Aldershot Town",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 242,
       "ev_gecmis_mac": 10,
@@ -6146,7 +5906,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "AFC Fylde",
       "deplasman": "Boreham Wood",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 242,
       "ev_gecmis_mac": 10,
@@ -6192,7 +5952,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "AFC Hornchurch",
       "deplasman": "Hartlepool United",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 242,
       "ev_gecmis_mac": 10,
@@ -6238,7 +5998,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Altrincham",
       "deplasman": "Yeovil Town",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 242,
       "ev_gecmis_mac": 10,
@@ -6284,7 +6044,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Boston United",
       "deplasman": "Eastleigh",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 242,
       "ev_gecmis_mac": 10,
@@ -6330,7 +6090,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Carlisle United",
       "deplasman": "Solihull Moors",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 242,
       "ev_gecmis_mac": 10,
@@ -6376,7 +6136,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "FC Halifax Town",
       "deplasman": "Southend United",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 242,
       "ev_gecmis_mac": 9,
@@ -6422,7 +6182,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Forest Green Rovers",
       "deplasman": "Barrow",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 242,
       "ev_gecmis_mac": 10,
@@ -6468,7 +6228,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Sutton United",
       "deplasman": "Harrogate Town",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 242,
       "ev_gecmis_mac": 9,
@@ -6514,7 +6274,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Tamworth",
       "deplasman": "Gateshead",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 242,
       "ev_gecmis_mac": 10,
@@ -6560,7 +6320,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Woking",
       "deplasman": "Scunthorpe United",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 242,
       "ev_gecmis_mac": 9,
@@ -6606,7 +6366,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Worthing",
       "deplasman": "Kidderminster Harriers",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 242,
       "ev_gecmis_mac": 10,
@@ -6652,7 +6412,7 @@
       "tarih": "2027-01-02T13:00:00+00:00",
       "ev_sahibi": "Rayo Vallecano",
       "deplasman": "Atlético Madrid",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 154,
       "ev_gecmis_mac": 8,
@@ -6698,7 +6458,7 @@
       "tarih": "2027-01-02T15:15:00+00:00",
       "ev_sahibi": "Levante",
       "deplasman": "Valencia",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 154,
       "ev_gecmis_mac": 8,
@@ -6744,7 +6504,7 @@
       "tarih": "2027-01-02T17:30:00+00:00",
       "ev_sahibi": "Real Sociedad",
       "deplasman": "Osasuna",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 154,
       "ev_gecmis_mac": 9,
@@ -6790,7 +6550,7 @@
       "tarih": "2027-01-02T20:00:00+00:00",
       "ev_sahibi": "Espanyol",
       "deplasman": "Barcelona",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 154,
       "ev_gecmis_mac": 6,
@@ -6836,7 +6596,7 @@
       "tarih": "2027-01-02T13:00:00+00:00",
       "ev_sahibi": "Eibar",
       "deplasman": "Real Sociedad II",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 187,
       "ev_gecmis_mac": 7,
@@ -6882,7 +6642,7 @@
       "tarih": "2027-01-02T15:15:00+00:00",
       "ev_sahibi": "Girona",
       "deplasman": "CD Sabadell",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 187,
       "ev_gecmis_mac": 9,
@@ -6928,7 +6688,7 @@
       "tarih": "2027-01-02T17:30:00+00:00",
       "ev_sahibi": "Real Valladolid",
       "deplasman": "Burgos",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 187,
       "ev_gecmis_mac": 9,
@@ -6974,7 +6734,7 @@
       "tarih": "2027-01-02T20:00:00+00:00",
       "ev_sahibi": "Granada",
       "deplasman": "Almería",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 187,
       "ev_gecmis_mac": 8,
@@ -7020,7 +6780,7 @@
       "tarih": "2027-01-02T16:00:00+00:00",
       "ev_sahibi": "Brest",
       "deplasman": "Marseille",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 117,
       "ev_gecmis_mac": 7,
@@ -7059,7 +6819,7 @@
       "tarih": "2027-01-02T20:00:00+00:00",
       "ev_sahibi": "AS Monaco",
       "deplasman": "Nice",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 117,
       "ev_gecmis_mac": 6,
@@ -7098,7 +6858,7 @@
       "tarih": "2027-01-02T20:00:00+00:00",
       "ev_sahibi": "Lorient",
       "deplasman": "AJ Auxerre",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 117,
       "ev_gecmis_mac": 7,
@@ -7137,7 +6897,7 @@
       "tarih": "2027-01-02T20:00:00+00:00",
       "ev_sahibi": "Toulouse",
       "deplasman": "Angers",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 117,
       "ev_gecmis_mac": 6,
@@ -7176,7 +6936,7 @@
       "tarih": "2027-01-02T20:00:00+00:00",
       "ev_sahibi": "Troyes",
       "deplasman": "Stade Rennais",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 117,
       "ev_gecmis_mac": 6,
@@ -7215,7 +6975,7 @@
       "tarih": "2027-01-02T18:00:00+00:00",
       "ev_sahibi": "Clermont Foot",
       "deplasman": "Pau",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 108,
       "ev_gecmis_mac": 6,
@@ -7254,7 +7014,7 @@
       "tarih": "2027-01-02T18:00:00+00:00",
       "ev_sahibi": "Dijon FCO",
       "deplasman": "Nantes",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 108,
       "ev_gecmis_mac": 6,
@@ -7293,7 +7053,7 @@
       "tarih": "2027-01-02T18:00:00+00:00",
       "ev_sahibi": "Dunkerque",
       "deplasman": "Boulogne",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 108,
       "ev_gecmis_mac": 6,
@@ -7332,7 +7092,7 @@
       "tarih": "2027-01-02T18:00:00+00:00",
       "ev_sahibi": "Grenoble",
       "deplasman": "Sochaux",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 108,
       "ev_gecmis_mac": 6,
@@ -7371,7 +7131,7 @@
       "tarih": "2027-01-02T18:00:00+00:00",
       "ev_sahibi": "Montpellier",
       "deplasman": "Guingamp",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 108,
       "ev_gecmis_mac": 6,
@@ -7410,7 +7170,7 @@
       "tarih": "2027-01-02T18:00:00+00:00",
       "ev_sahibi": "Rodez Aveyron",
       "deplasman": "Red Star FC 93",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 108,
       "ev_gecmis_mac": 6,
@@ -7449,7 +7209,7 @@
       "tarih": "2027-01-02T11:30:00+00:00",
       "ev_sahibi": "Cagliari",
       "deplasman": "Genoa",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 150,
       "ev_gecmis_mac": 7,
@@ -7495,7 +7255,7 @@
       "tarih": "2027-01-02T14:00:00+00:00",
       "ev_sahibi": "Fiorentina",
       "deplasman": "Lazio",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 150,
       "ev_gecmis_mac": 8,
@@ -7541,7 +7301,7 @@
       "tarih": "2027-01-02T14:00:00+00:00",
       "ev_sahibi": "Torino",
       "deplasman": "Venezia",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 150,
       "ev_gecmis_mac": 7,
@@ -7587,7 +7347,7 @@
       "tarih": "2027-01-02T17:00:00+00:00",
       "ev_sahibi": "AS Roma",
       "deplasman": "Frosinone",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 150,
       "ev_gecmis_mac": 7,
@@ -7633,7 +7393,7 @@
       "tarih": "2027-01-02T19:45:00+00:00",
       "ev_sahibi": "Monza",
       "deplasman": "AC Milan",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 150,
       "ev_gecmis_mac": 7,
@@ -7679,7 +7439,7 @@
       "tarih": "2027-01-02T13:30:00+00:00",
       "ev_sahibi": "Al Faisaly",
       "deplasman": "Al Riyadh",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 43,
       "ev_gecmis_mac": 2,
@@ -7721,7 +7481,7 @@
       "tarih": "2027-01-02T14:55:00+00:00",
       "ev_sahibi": "Al Diriyah",
       "deplasman": "Al Shabab",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 43,
       "ev_gecmis_mac": 1,
@@ -7763,7 +7523,7 @@
       "tarih": "2027-01-02T16:30:00+00:00",
       "ev_sahibi": "Al Qadsiah",
       "deplasman": "Al Khaleej",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 43,
       "ev_gecmis_mac": 2,
@@ -7805,44 +7565,44 @@
       "tarih": "2027-01-02T20:30:00+00:00",
       "ev_sahibi": "Sporting CP",
       "deplasman": "Santa Clara",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 110,
+      "lig_gecmis_mac": 111,
       "ev_gecmis_mac": 6,
       "dep_gecmis_mac": 6,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": {
-          "1.5": 75.47,
-          "2.5": 51.1,
-          "3.5": 29.0,
-          "4.5": 13.99,
-          "5.5": 5.83,
-          "6.5": 2.13
+          "1.5": 75.59,
+          "2.5": 51.26,
+          "3.5": 29.15,
+          "4.5": 14.09,
+          "5.5": 5.88,
+          "6.5": 2.15
         },
         "RADAR X": {
-          "sapma": -0.0624,
-          "lig_ortalama": 2.8,
+          "sapma": -0.0693,
+          "lig_ortalama": 2.810810810810811,
           "takim_ortalama": 2.7
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 75.94,
-          "2.5": 53.5,
-          "3.5": 31.45,
-          "4.5": 14.59,
-          "5.5": 5.32,
-          "6.5": 2.13
+          "1.5": 76.11,
+          "2.5": 53.78,
+          "3.5": 31.78,
+          "4.5": 14.64,
+          "5.5": 5.36,
+          "6.5": 2.15
         }
       },
       "olasiliklar": {
-        "1.5": 75.94,
-        "2.5": 53.5,
-        "3.5": 31.45,
-        "4.5": 14.59,
-        "5.5": 5.32,
-        "6.5": 2.13
+        "1.5": 76.11,
+        "2.5": 53.78,
+        "3.5": 31.78,
+        "4.5": 14.64,
+        "5.5": 5.36,
+        "6.5": 2.15
       }
     },
     {
@@ -7851,37 +7611,37 @@
       "tarih": "2027-01-02T12:30:00+00:00",
       "ev_sahibi": "Dundee",
       "deplasman": "Dundee United",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 103,
+      "lig_gecmis_mac": 104,
       "ev_gecmis_mac": 9,
       "dep_gecmis_mac": 9,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.3029,
-          "lig_ortalama": 3.1844660194174756,
+          "sapma": 0.3143,
+          "lig_ortalama": 3.1634615384615383,
           "takim_ortalama": 3.7
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 83.04,
-          "2.5": 63.79,
-          "3.5": 39.61,
-          "4.5": 21.49,
-          "5.5": 9.55,
-          "6.5": 4.41
+          "1.5": 82.63,
+          "2.5": 63.36,
+          "3.5": 39.25,
+          "4.5": 21.24,
+          "5.5": 9.41,
+          "6.5": 4.33
         }
       },
       "olasiliklar": {
-        "1.5": 83.04,
-        "2.5": 63.79,
-        "3.5": 39.61,
-        "4.5": 21.49,
-        "5.5": 9.55,
-        "6.5": 4.41
+        "1.5": 82.63,
+        "2.5": 63.36,
+        "3.5": 39.25,
+        "4.5": 21.24,
+        "5.5": 9.41,
+        "6.5": 4.33
       }
     },
     {
@@ -7890,37 +7650,37 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Falkirk",
       "deplasman": "Hibernian",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 103,
+      "lig_gecmis_mac": 104,
       "ev_gecmis_mac": 9,
-      "dep_gecmis_mac": 7,
+      "dep_gecmis_mac": 8,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": -0.6371,
-          "lig_ortalama": 3.1844660194174756,
+          "sapma": -0.6229,
+          "lig_ortalama": 3.1634615384615383,
           "takim_ortalama": 2.1
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 81.03,
-          "2.5": 60.72,
-          "3.5": 36.47,
-          "4.5": 19.09,
-          "5.5": 8.07,
-          "6.5": 3.65
+          "1.5": 80.3,
+          "2.5": 59.84,
+          "3.5": 35.7,
+          "4.5": 18.55,
+          "5.5": 7.77,
+          "6.5": 3.5
         }
       },
       "olasiliklar": {
-        "1.5": 81.03,
-        "2.5": 60.72,
-        "3.5": 36.47,
-        "4.5": 19.09,
-        "5.5": 8.07,
-        "6.5": 3.65
+        "1.5": 80.3,
+        "2.5": 59.84,
+        "3.5": 35.7,
+        "4.5": 18.55,
+        "5.5": 7.77,
+        "6.5": 3.5
       }
     },
     {
@@ -7929,37 +7689,37 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Heart of Midlothian",
       "deplasman": "Kilmarnock",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 103,
-      "ev_gecmis_mac": 8,
+      "lig_gecmis_mac": 104,
+      "ev_gecmis_mac": 9,
       "dep_gecmis_mac": 9,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.1854,
-          "lig_ortalama": 3.1844660194174756,
-          "takim_ortalama": 3.5
+          "sapma": 0.0214,
+          "lig_ortalama": 3.1634615384615383,
+          "takim_ortalama": 3.2
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 82.66,
-          "2.5": 63.19,
-          "3.5": 38.96,
-          "4.5": 20.97,
-          "5.5": 9.21,
-          "6.5": 4.22
+          "1.5": 81.94,
+          "2.5": 62.26,
+          "3.5": 38.08,
+          "4.5": 20.31,
+          "5.5": 8.81,
+          "6.5": 4.01
         }
       },
       "olasiliklar": {
-        "1.5": 82.66,
-        "2.5": 63.19,
-        "3.5": 38.96,
-        "4.5": 20.97,
-        "5.5": 9.21,
-        "6.5": 4.22
+        "1.5": 81.94,
+        "2.5": 62.26,
+        "3.5": 38.08,
+        "4.5": 20.31,
+        "5.5": 8.81,
+        "6.5": 4.01
       }
     },
     {
@@ -7968,37 +7728,37 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Motherwell",
       "deplasman": "St Johnstone",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 103,
+      "lig_gecmis_mac": 104,
       "ev_gecmis_mac": 9,
       "dep_gecmis_mac": 9,
       "motorlar": {
         "PUSULA X": null,
         "ATLAS X": null,
         "RADAR X": {
-          "sapma": 0.2441,
-          "lig_ortalama": 3.1844660194174756,
+          "sapma": 0.2557,
+          "lig_ortalama": 3.1634615384615383,
           "takim_ortalama": 3.6
         },
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 82.59,
-          "2.5": 63.07,
-          "3.5": 38.83,
-          "4.5": 20.86,
-          "5.5": 9.14,
-          "6.5": 4.19
+          "1.5": 82.18,
+          "2.5": 62.63,
+          "3.5": 38.47,
+          "4.5": 20.61,
+          "5.5": 9.0,
+          "6.5": 4.11
         }
       },
       "olasiliklar": {
-        "1.5": 82.59,
-        "2.5": 63.07,
-        "3.5": 38.83,
-        "4.5": 20.86,
-        "5.5": 9.14,
-        "6.5": 4.19
+        "1.5": 82.18,
+        "2.5": 62.63,
+        "3.5": 38.47,
+        "4.5": 20.61,
+        "5.5": 9.0,
+        "6.5": 4.11
       }
     },
     {
@@ -8007,7 +7767,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Greenock Morton",
       "deplasman": "Livingston",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 84,
       "ev_gecmis_mac": 7,
@@ -8046,7 +7806,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Inverness Caledonian Thistle",
       "deplasman": "Dunfermline Athletic",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 84,
       "ev_gecmis_mac": 7,
@@ -8085,7 +7845,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Queen's Park",
       "deplasman": "Ayr United",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 84,
       "ev_gecmis_mac": 8,
@@ -8124,7 +7884,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Raith Rovers",
       "deplasman": "Arbroath",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 84,
       "ev_gecmis_mac": 7,
@@ -8163,7 +7923,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Stenhousemuir",
       "deplasman": "Partick Thistle",
-      "hesaplama_zamani": "2026-12-27T17:24:56.619546+00:00",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 84,
       "ev_gecmis_mac": 9,
@@ -8194,6 +7954,826 @@
         "4.5": 11.29,
         "5.5": 3.64,
         "6.5": 1.2
+      }
+    },
+    {
+      "id": "aus.1|401892105",
+      "lig": "aus.1",
+      "tarih": "2027-01-03T06:00:00+00:00",
+      "ev_sahibi": "Melbourne Victory",
+      "deplasman": "Perth Glory FC",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
+      "durum": "DENEYSEL",
+      "lig_gecmis_mac": 37,
+      "ev_gecmis_mac": 2,
+      "dep_gecmis_mac": 3,
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": null,
+        "TEMPO X": null,
+        "MATRIX X": null,
+        "MERSIN": {
+          "1.5": 71.09,
+          "2.5": 54.19,
+          "3.5": 28.12,
+          "4.5": 15.92,
+          "5.5": 7.86,
+          "6.5": 3.07
+        }
+      },
+      "olasiliklar": {
+        "1.5": 71.09,
+        "2.5": 54.19,
+        "3.5": 28.12,
+        "4.5": 15.92,
+        "5.5": 7.86,
+        "6.5": 3.07
+      }
+    },
+    {
+      "id": "eng.1|401879183",
+      "lig": "eng.1",
+      "tarih": "2027-01-03T14:00:00+00:00",
+      "ev_sahibi": "Chelsea",
+      "deplasman": "Newcastle United",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
+      "durum": "DENEYSEL",
+      "lig_gecmis_mac": 160,
+      "ev_gecmis_mac": 9,
+      "dep_gecmis_mac": 8,
+      "motorlar": {
+        "PUSULA X": {
+          "1.5": 80.0,
+          "2.5": 49.38,
+          "3.5": 31.87,
+          "4.5": 15.0,
+          "5.5": 5.0,
+          "6.5": 2.5
+        },
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.0114,
+          "lig_ortalama": 2.78125,
+          "takim_ortalama": 2.8
+        },
+        "TEMPO X": null,
+        "MATRIX X": null,
+        "MERSIN": {
+          "1.5": 79.34,
+          "2.5": 53.91,
+          "3.5": 33.21,
+          "4.5": 16.67,
+          "5.5": 6.9,
+          "6.5": 2.9
+        }
+      },
+      "olasiliklar": {
+        "1.5": 79.34,
+        "2.5": 53.91,
+        "3.5": 33.21,
+        "4.5": 16.67,
+        "5.5": 6.9,
+        "6.5": 2.9
+      }
+    },
+    {
+      "id": "eng.1|401879180",
+      "lig": "eng.1",
+      "tarih": "2027-01-03T16:30:00+00:00",
+      "ev_sahibi": "Manchester City",
+      "deplasman": "Tottenham Hotspur",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
+      "durum": "DENEYSEL",
+      "lig_gecmis_mac": 160,
+      "ev_gecmis_mac": 8,
+      "dep_gecmis_mac": 7,
+      "motorlar": {
+        "PUSULA X": {
+          "1.5": 80.0,
+          "2.5": 49.38,
+          "3.5": 31.87,
+          "4.5": 15.0,
+          "5.5": 5.0,
+          "6.5": 2.5
+        },
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": -0.2309,
+          "lig_ortalama": 2.78125,
+          "takim_ortalama": 2.4
+        },
+        "TEMPO X": null,
+        "MATRIX X": null,
+        "MERSIN": {
+          "1.5": 77.36,
+          "2.5": 51.05,
+          "3.5": 30.44,
+          "4.5": 14.66,
+          "5.5": 5.73,
+          "6.5": 2.33
+        }
+      },
+      "olasiliklar": {
+        "1.5": 77.36,
+        "2.5": 51.05,
+        "3.5": 30.44,
+        "4.5": 14.66,
+        "5.5": 5.73,
+        "6.5": 2.33
+      }
+    },
+    {
+      "id": "esp.1|401882747",
+      "lig": "esp.1",
+      "tarih": "2027-01-03T13:00:00+00:00",
+      "ev_sahibi": "Villarreal",
+      "deplasman": "Sevilla",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
+      "durum": "DENEYSEL",
+      "lig_gecmis_mac": 154,
+      "ev_gecmis_mac": 8,
+      "dep_gecmis_mac": 7,
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": {
+          "1.5": 81.08,
+          "2.5": 59.19,
+          "3.5": 36.8,
+          "4.5": 19.63,
+          "5.5": 9.09,
+          "6.5": 3.71
+        },
+        "RADAR X": {
+          "sapma": -0.0555,
+          "lig_ortalama": 3.1103896103896105,
+          "takim_ortalama": 3
+        },
+        "TEMPO X": null,
+        "MATRIX X": null,
+        "MERSIN": {
+          "1.5": 79.65,
+          "2.5": 58.29,
+          "3.5": 36.63,
+          "4.5": 21.46,
+          "5.5": 10.68,
+          "6.5": 5.6
+        }
+      },
+      "olasiliklar": {
+        "1.5": 79.65,
+        "2.5": 58.29,
+        "3.5": 36.63,
+        "4.5": 21.46,
+        "5.5": 10.68,
+        "6.5": 5.6
+      }
+    },
+    {
+      "id": "esp.1|401882749",
+      "lig": "esp.1",
+      "tarih": "2027-01-03T15:15:00+00:00",
+      "ev_sahibi": "Real Madrid",
+      "deplasman": "Getafe",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
+      "durum": "DENEYSEL",
+      "lig_gecmis_mac": 154,
+      "ev_gecmis_mac": 7,
+      "dep_gecmis_mac": 7,
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": {
+          "1.5": 79.73,
+          "2.5": 57.16,
+          "3.5": 34.75,
+          "4.5": 18.08,
+          "5.5": 8.16,
+          "6.5": 3.23
+        },
+        "RADAR X": {
+          "sapma": -0.1561,
+          "lig_ortalama": 3.1103896103896105,
+          "takim_ortalama": 2.8
+        },
+        "TEMPO X": null,
+        "MATRIX X": null,
+        "MERSIN": {
+          "1.5": 79.2,
+          "2.5": 57.62,
+          "3.5": 35.94,
+          "4.5": 20.94,
+          "5.5": 10.36,
+          "6.5": 5.45
+        }
+      },
+      "olasiliklar": {
+        "1.5": 79.2,
+        "2.5": 57.62,
+        "3.5": 35.94,
+        "4.5": 20.94,
+        "5.5": 10.36,
+        "6.5": 5.45
+      }
+    },
+    {
+      "id": "esp.2|401883078",
+      "lig": "esp.2",
+      "tarih": "2027-01-03T13:00:00+00:00",
+      "ev_sahibi": "Córdoba",
+      "deplasman": "FC Andorra",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
+      "durum": "DENEYSEL",
+      "lig_gecmis_mac": 187,
+      "ev_gecmis_mac": 8,
+      "dep_gecmis_mac": 8,
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": {
+          "1.5": 79.43,
+          "2.5": 56.7,
+          "3.5": 34.31,
+          "4.5": 17.75,
+          "5.5": 7.96,
+          "6.5": 3.14
+        },
+        "RADAR X": {
+          "sapma": 0.4777,
+          "lig_ortalama": 2.72192513368984,
+          "takim_ortalama": 3.5
+        },
+        "TEMPO X": null,
+        "MATRIX X": null,
+        "MERSIN": {
+          "1.5": 76.96,
+          "2.5": 52.89,
+          "3.5": 32.0,
+          "4.5": 15.59,
+          "5.5": 6.03,
+          "6.5": 2.29
+        }
+      },
+      "olasiliklar": {
+        "1.5": 76.96,
+        "2.5": 52.89,
+        "3.5": 32.0,
+        "4.5": 15.59,
+        "5.5": 6.03,
+        "6.5": 2.29
+      }
+    },
+    {
+      "id": "esp.2|401883079",
+      "lig": "esp.2",
+      "tarih": "2027-01-03T15:15:00+00:00",
+      "ev_sahibi": "Cádiz",
+      "deplasman": "Albacete",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
+      "durum": "DENEYSEL",
+      "lig_gecmis_mac": 187,
+      "ev_gecmis_mac": 9,
+      "dep_gecmis_mac": 9,
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": {
+          "1.5": 76.46,
+          "2.5": 52.45,
+          "3.5": 30.24,
+          "4.5": 14.84,
+          "5.5": 6.29,
+          "6.5": 2.34
+        },
+        "RADAR X": {
+          "sapma": 0.1707,
+          "lig_ortalama": 2.72192513368984,
+          "takim_ortalama": 3
+        },
+        "TEMPO X": null,
+        "MATRIX X": null,
+        "MERSIN": {
+          "1.5": 75.97,
+          "2.5": 51.47,
+          "3.5": 30.65,
+          "4.5": 14.62,
+          "5.5": 5.47,
+          "6.5": 2.03
+        }
+      },
+      "olasiliklar": {
+        "1.5": 75.97,
+        "2.5": 51.47,
+        "3.5": 30.65,
+        "4.5": 14.62,
+        "5.5": 5.47,
+        "6.5": 2.03
+      }
+    },
+    {
+      "id": "fra.1|401876366",
+      "lig": "fra.1",
+      "tarih": "2027-01-03T14:00:00+00:00",
+      "ev_sahibi": "Le Mans",
+      "deplasman": "Lyon",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
+      "durum": "DENEYSEL",
+      "lig_gecmis_mac": 117,
+      "ev_gecmis_mac": 5,
+      "dep_gecmis_mac": 6,
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": -0.1946,
+          "lig_ortalama": 2.9401709401709404,
+          "takim_ortalama": 2.6
+        },
+        "TEMPO X": null,
+        "MATRIX X": null,
+        "MERSIN": {
+          "1.5": 78.27,
+          "2.5": 53.81,
+          "3.5": 31.71,
+          "4.5": 16.13,
+          "5.5": 7.87,
+          "6.5": 3.85
+        }
+      },
+      "olasiliklar": {
+        "1.5": 78.27,
+        "2.5": 53.81,
+        "3.5": 31.71,
+        "4.5": 16.13,
+        "5.5": 7.87,
+        "6.5": 3.85
+      }
+    },
+    {
+      "id": "fra.1|401876365",
+      "lig": "fra.1",
+      "tarih": "2027-01-03T16:15:00+00:00",
+      "ev_sahibi": "Lille",
+      "deplasman": "Strasbourg",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
+      "durum": "DENEYSEL",
+      "lig_gecmis_mac": 117,
+      "ev_gecmis_mac": 7,
+      "dep_gecmis_mac": 7,
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": -0.4234,
+          "lig_ortalama": 2.9401709401709404,
+          "takim_ortalama": 2.2
+        },
+        "TEMPO X": null,
+        "MATRIX X": null,
+        "MERSIN": {
+          "1.5": 79.03,
+          "2.5": 54.87,
+          "3.5": 32.7,
+          "4.5": 16.83,
+          "5.5": 8.26,
+          "6.5": 4.03
+        }
+      },
+      "olasiliklar": {
+        "1.5": 79.03,
+        "2.5": 54.87,
+        "3.5": 32.7,
+        "4.5": 16.83,
+        "5.5": 8.26,
+        "6.5": 4.03
+      }
+    },
+    {
+      "id": "fra.1|401876362",
+      "lig": "fra.1",
+      "tarih": "2027-01-03T16:15:00+00:00",
+      "ev_sahibi": "Paris FC",
+      "deplasman": "Le Havre AC",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
+      "durum": "DENEYSEL",
+      "lig_gecmis_mac": 117,
+      "ev_gecmis_mac": 7,
+      "dep_gecmis_mac": 6,
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.3774,
+          "lig_ortalama": 2.9401709401709404,
+          "takim_ortalama": 3.6
+        },
+        "TEMPO X": null,
+        "MATRIX X": null,
+        "MERSIN": {
+          "1.5": 79.8,
+          "2.5": 56.01,
+          "3.5": 33.82,
+          "4.5": 17.66,
+          "5.5": 8.75,
+          "6.5": 4.27
+        }
+      },
+      "olasiliklar": {
+        "1.5": 79.8,
+        "2.5": 56.01,
+        "3.5": 33.82,
+        "4.5": 17.66,
+        "5.5": 8.75,
+        "6.5": 4.27
+      }
+    },
+    {
+      "id": "ind.1|401925377",
+      "lig": "ind.1",
+      "tarih": "2027-01-03T11:30:00+00:00",
+      "ev_sahibi": "East Bengal FC",
+      "deplasman": "Odisha FC",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
+      "durum": "DENEYSEL",
+      "lig_gecmis_mac": 43,
+      "ev_gecmis_mac": 3,
+      "dep_gecmis_mac": 1,
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": null,
+        "TEMPO X": null,
+        "MATRIX X": {
+          "1.5": 73.96,
+          "2.5": 52.46,
+          "3.5": 32.25,
+          "4.5": 17.1,
+          "5.5": 8.05,
+          "6.5": 4.55
+        },
+        "MERSIN": {
+          "1.5": 73.96,
+          "2.5": 52.46,
+          "3.5": 32.25,
+          "4.5": 17.11,
+          "5.5": 8.12,
+          "6.5": 4.56
+        }
+      },
+      "olasiliklar": {
+        "1.5": 73.96,
+        "2.5": 52.46,
+        "3.5": 32.25,
+        "4.5": 17.11,
+        "5.5": 8.12,
+        "6.5": 4.56
+      }
+    },
+    {
+      "id": "ind.1|401925376",
+      "lig": "ind.1",
+      "tarih": "2027-01-03T14:00:00+00:00",
+      "ev_sahibi": "Bengaluru FC",
+      "deplasman": "Kerala Blasters FC",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
+      "durum": "DENEYSEL",
+      "lig_gecmis_mac": 43,
+      "ev_gecmis_mac": 3,
+      "dep_gecmis_mac": 3,
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": null,
+        "TEMPO X": null,
+        "MATRIX X": {
+          "1.5": 73.96,
+          "2.5": 52.46,
+          "3.5": 32.25,
+          "4.5": 17.1,
+          "5.5": 8.05,
+          "6.5": 4.55
+        },
+        "MERSIN": {
+          "1.5": 73.96,
+          "2.5": 52.46,
+          "3.5": 32.25,
+          "4.5": 17.11,
+          "5.5": 8.12,
+          "6.5": 4.56
+        }
+      },
+      "olasiliklar": {
+        "1.5": 73.96,
+        "2.5": 52.46,
+        "3.5": 32.25,
+        "4.5": 17.11,
+        "5.5": 8.12,
+        "6.5": 4.56
+      }
+    },
+    {
+      "id": "ita.1|401874793",
+      "lig": "ita.1",
+      "tarih": "2027-01-03T11:30:00+00:00",
+      "ev_sahibi": "Internazionale",
+      "deplasman": "Sassuolo",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
+      "durum": "DENEYSEL",
+      "lig_gecmis_mac": 150,
+      "ev_gecmis_mac": 7,
+      "dep_gecmis_mac": 7,
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.0777,
+          "lig_ortalama": 3.16,
+          "takim_ortalama": 3.3
+        },
+        "TEMPO X": null,
+        "MATRIX X": {
+          "1.5": 83.65,
+          "2.5": 63.1,
+          "3.5": 39.03,
+          "4.5": 22.11,
+          "5.5": 11.8,
+          "6.5": 4.97
+        },
+        "MERSIN": {
+          "1.5": 83.6,
+          "2.5": 63.06,
+          "3.5": 39.12,
+          "4.5": 22.23,
+          "5.5": 11.85,
+          "6.5": 5.01
+        }
+      },
+      "olasiliklar": {
+        "1.5": 83.6,
+        "2.5": 63.06,
+        "3.5": 39.12,
+        "4.5": 22.23,
+        "5.5": 11.85,
+        "6.5": 5.01
+      }
+    },
+    {
+      "id": "ita.1|401874830",
+      "lig": "ita.1",
+      "tarih": "2027-01-03T14:00:00+00:00",
+      "ev_sahibi": "Como",
+      "deplasman": "Lecce",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
+      "durum": "DENEYSEL",
+      "lig_gecmis_mac": 150,
+      "ev_gecmis_mac": 7,
+      "dep_gecmis_mac": 7,
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": -0.3107,
+          "lig_ortalama": 3.16,
+          "takim_ortalama": 2.6
+        },
+        "TEMPO X": null,
+        "MATRIX X": {
+          "1.5": 81.01,
+          "2.5": 58.9,
+          "3.5": 34.69,
+          "4.5": 18.7,
+          "5.5": 9.47,
+          "6.5": 3.77
+        },
+        "MERSIN": {
+          "1.5": 80.89,
+          "2.5": 58.86,
+          "3.5": 34.76,
+          "4.5": 18.82,
+          "5.5": 9.72,
+          "6.5": 3.9
+        }
+      },
+      "olasiliklar": {
+        "1.5": 80.89,
+        "2.5": 58.86,
+        "3.5": 34.76,
+        "4.5": 18.82,
+        "5.5": 9.72,
+        "6.5": 3.9
+      }
+    },
+    {
+      "id": "ita.1|401874770",
+      "lig": "ita.1",
+      "tarih": "2027-01-03T14:00:00+00:00",
+      "ev_sahibi": "Udinese",
+      "deplasman": "Atalanta",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
+      "durum": "DENEYSEL",
+      "lig_gecmis_mac": 150,
+      "ev_gecmis_mac": 7,
+      "dep_gecmis_mac": 7,
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.1886,
+          "lig_ortalama": 3.16,
+          "takim_ortalama": 3.5
+        },
+        "TEMPO X": null,
+        "MATRIX X": {
+          "1.5": 82.52,
+          "2.5": 61.28,
+          "3.5": 37.14,
+          "4.5": 20.61,
+          "5.5": 10.77,
+          "6.5": 4.43
+        },
+        "MERSIN": {
+          "1.5": 82.51,
+          "2.5": 61.28,
+          "3.5": 37.17,
+          "4.5": 20.62,
+          "5.5": 10.8,
+          "6.5": 4.44
+        }
+      },
+      "olasiliklar": {
+        "1.5": 82.51,
+        "2.5": 61.28,
+        "3.5": 37.17,
+        "4.5": 20.62,
+        "5.5": 10.8,
+        "6.5": 4.44
+      }
+    },
+    {
+      "id": "ita.1|401875020",
+      "lig": "ita.1",
+      "tarih": "2027-01-03T17:00:00+00:00",
+      "ev_sahibi": "Parma",
+      "deplasman": "Napoli",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
+      "durum": "DENEYSEL",
+      "lig_gecmis_mac": 150,
+      "ev_gecmis_mac": 7,
+      "dep_gecmis_mac": 7,
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": -0.3661,
+          "lig_ortalama": 3.16,
+          "takim_ortalama": 2.5
+        },
+        "TEMPO X": null,
+        "MATRIX X": {
+          "1.5": 81.58,
+          "2.5": 59.79,
+          "3.5": 35.6,
+          "4.5": 19.41,
+          "5.5": 9.95,
+          "6.5": 4.01
+        },
+        "MERSIN": {
+          "1.5": 81.52,
+          "2.5": 59.77,
+          "3.5": 35.63,
+          "4.5": 19.45,
+          "5.5": 10.08,
+          "6.5": 4.07
+        }
+      },
+      "olasiliklar": {
+        "1.5": 81.52,
+        "2.5": 59.77,
+        "3.5": 35.63,
+        "4.5": 19.45,
+        "5.5": 10.08,
+        "6.5": 4.07
+      }
+    },
+    {
+      "id": "por.1|401885353",
+      "lig": "por.1",
+      "tarih": "2027-01-03T15:30:00+00:00",
+      "ev_sahibi": "Moreirense",
+      "deplasman": "Académico de Viseu",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
+      "durum": "DENEYSEL",
+      "lig_gecmis_mac": 111,
+      "ev_gecmis_mac": 6,
+      "dep_gecmis_mac": 6,
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": {
+          "1.5": 77.22,
+          "2.5": 53.51,
+          "3.5": 31.23,
+          "4.5": 15.53,
+          "5.5": 6.68,
+          "6.5": 2.52
+        },
+        "RADAR X": {
+          "sapma": 0.0558,
+          "lig_ortalama": 2.810810810810811,
+          "takim_ortalama": 2.9
+        },
+        "TEMPO X": null,
+        "MATRIX X": null,
+        "MERSIN": {
+          "1.5": 76.66,
+          "2.5": 54.53,
+          "3.5": 32.47,
+          "4.5": 15.12,
+          "5.5": 5.63,
+          "6.5": 2.27
+        }
+      },
+      "olasiliklar": {
+        "1.5": 76.66,
+        "2.5": 54.53,
+        "3.5": 32.47,
+        "4.5": 15.12,
+        "5.5": 5.63,
+        "6.5": 2.27
+      }
+    },
+    {
+      "id": "sco.1|401878286",
+      "lig": "sco.1",
+      "tarih": "2027-01-03T12:00:00+00:00",
+      "ev_sahibi": "Rangers",
+      "deplasman": "Celtic",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
+      "durum": "DENEYSEL",
+      "lig_gecmis_mac": 104,
+      "ev_gecmis_mac": 8,
+      "dep_gecmis_mac": 8,
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.2557,
+          "lig_ortalama": 3.1634615384615383,
+          "takim_ortalama": 3.6
+        },
+        "TEMPO X": null,
+        "MATRIX X": null,
+        "MERSIN": {
+          "1.5": 81.84,
+          "2.5": 62.1,
+          "3.5": 37.91,
+          "4.5": 20.18,
+          "5.5": 8.73,
+          "6.5": 3.97
+        }
+      },
+      "olasiliklar": {
+        "1.5": 81.84,
+        "2.5": 62.1,
+        "3.5": 37.91,
+        "4.5": 20.18,
+        "5.5": 8.73,
+        "6.5": 3.97
+      }
+    },
+    {
+      "id": "sco.1|401878285",
+      "lig": "sco.1",
+      "tarih": "2027-01-03T14:30:00+00:00",
+      "ev_sahibi": "St Mirren",
+      "deplasman": "Aberdeen",
+      "hesaplama_zamani": "2026-12-28T11:47:51.473619+00:00",
+      "durum": "DENEYSEL",
+      "lig_gecmis_mac": 104,
+      "ev_gecmis_mac": 9,
+      "dep_gecmis_mac": 9,
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.4314,
+          "lig_ortalama": 3.1634615384615383,
+          "takim_ortalama": 3.9
+        },
+        "TEMPO X": null,
+        "MATRIX X": null,
+        "MERSIN": {
+          "1.5": 83.35,
+          "2.5": 64.56,
+          "3.5": 40.59,
+          "4.5": 22.37,
+          "5.5": 10.17,
+          "6.5": 4.76
+        }
+      },
+      "olasiliklar": {
+        "1.5": 83.35,
+        "2.5": 64.56,
+        "3.5": 40.59,
+        "4.5": 22.37,
+        "5.5": 10.17,
+        "6.5": 4.76
       }
     }
   ]
