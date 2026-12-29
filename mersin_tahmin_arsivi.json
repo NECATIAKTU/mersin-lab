@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V17",
-  "guncelleme": "2026-12-28T11:47:51.593567+00:00",
-  "toplam_mac": 1297,
+  "guncelleme": "2026-12-29T11:23:38.173473+00:00",
+  "toplam_mac": 1306,
   "maclar": [
     {
       "id": "eng.3|401880728",
@@ -62016,6 +62016,314 @@
           "4.5": 19.45,
           "5.5": 10.08,
           "6.5": 4.07
+        }
+      }
+    },
+    {
+      "id": "esp.1|401882751",
+      "lig": "esp.1",
+      "tarih": "2027-01-03T17:30:00+00:00",
+      "ev_sahibi": "Racing Santander",
+      "deplasman": "Athletic Club",
+      "hesaplama_zamani": "2026-12-29T11:23:38.044152+00:00",
+      "kilit_zamani": "2026-12-29T11:23:38.173473+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": {
+          "1.5": 83.01,
+          "2.5": 62.22,
+          "3.5": 39.97,
+          "4.5": 22.12,
+          "5.5": 10.66,
+          "6.5": 4.52
+        },
+        "RADAR X": {
+          "sapma": 0.3468,
+          "lig_ortalama": 3.1103896103896105,
+          "takim_ortalama": 3.8
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 80.3,
+          "2.5": 59.3,
+          "3.5": 37.68,
+          "4.5": 22.29,
+          "5.5": 11.2,
+          "6.5": 5.88
+        }
+      }
+    },
+    {
+      "id": "esp.1|401882752",
+      "lig": "esp.1",
+      "tarih": "2027-01-03T17:30:00+00:00",
+      "ev_sahibi": "Málaga",
+      "deplasman": "Elche",
+      "hesaplama_zamani": "2026-12-29T11:23:38.044152+00:00",
+      "kilit_zamani": "2026-12-29T11:23:38.173473+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": {
+          "1.5": 82.71,
+          "2.5": 61.74,
+          "3.5": 39.47,
+          "4.5": 21.71,
+          "5.5": 10.4,
+          "6.5": 4.39
+        },
+        "RADAR X": {
+          "sapma": 0.1456,
+          "lig_ortalama": 3.1103896103896105,
+          "takim_ortalama": 3.4
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 80.2,
+          "2.5": 59.14,
+          "3.5": 37.51,
+          "4.5": 22.15,
+          "5.5": 11.11,
+          "6.5": 5.83
+        }
+      }
+    },
+    {
+      "id": "esp.2|401883071",
+      "lig": "esp.2",
+      "tarih": "2027-01-03T17:30:00+00:00",
+      "ev_sahibi": "Real Oviedo",
+      "deplasman": "Castellón",
+      "hesaplama_zamani": "2026-12-29T11:23:38.044152+00:00",
+      "kilit_zamani": "2026-12-29T11:23:38.173473+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": {
+          "1.5": 74.41,
+          "2.5": 49.67,
+          "3.5": 27.73,
+          "4.5": 13.13,
+          "5.5": 5.36,
+          "6.5": 1.92
+        },
+        "RADAR X": {
+          "sapma": 0.1707,
+          "lig_ortalama": 2.72192513368984,
+          "takim_ortalama": 3
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 75.29,
+          "2.5": 50.55,
+          "3.5": 29.81,
+          "4.5": 14.05,
+          "5.5": 5.16,
+          "6.5": 1.89
+        }
+      }
+    },
+    {
+      "id": "esp.2|401883073",
+      "lig": "esp.2",
+      "tarih": "2027-01-03T17:30:00+00:00",
+      "ev_sahibi": "Las Palmas",
+      "deplasman": "Tenerife",
+      "hesaplama_zamani": "2026-12-29T11:23:38.044152+00:00",
+      "kilit_zamani": "2026-12-29T11:23:38.173473+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": {
+          "1.5": 76.24,
+          "2.5": 52.15,
+          "3.5": 29.97,
+          "4.5": 14.65,
+          "5.5": 6.19,
+          "6.5": 2.29
+        },
+        "RADAR X": {
+          "sapma": -0.0748,
+          "lig_ortalama": 2.72192513368984,
+          "takim_ortalama": 2.6
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 75.9,
+          "2.5": 51.37,
+          "3.5": 30.55,
+          "4.5": 14.55,
+          "5.5": 5.44,
+          "6.5": 2.01
+        }
+      }
+    },
+    {
+      "id": "fra.1|401876359",
+      "lig": "fra.1",
+      "tarih": "2027-01-03T19:45:00+00:00",
+      "ev_sahibi": "Lens",
+      "deplasman": "Paris Saint-Germain",
+      "hesaplama_zamani": "2026-12-29T11:23:38.044152+00:00",
+      "kilit_zamani": "2026-12-29T11:23:38.173473+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.1486,
+          "lig_ortalama": 2.9401709401709404,
+          "takim_ortalama": 3.2
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 79.29,
+          "2.5": 55.25,
+          "3.5": 33.06,
+          "4.5": 17.09,
+          "5.5": 8.41,
+          "6.5": 4.1
+        }
+      }
+    },
+    {
+      "id": "ita.1|401875000",
+      "lig": "ita.1",
+      "tarih": "2027-01-03T19:45:00+00:00",
+      "ev_sahibi": "Bologna",
+      "deplasman": "Juventus",
+      "hesaplama_zamani": "2026-12-29T11:23:38.044152+00:00",
+      "kilit_zamani": "2026-12-29T11:23:38.173473+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": -0.3107,
+          "lig_ortalama": 3.16,
+          "takim_ortalama": 2.6
+        },
+        "MATRIX X": {
+          "1.5": 81.98,
+          "2.5": 60.43,
+          "3.5": 36.26,
+          "4.5": 19.92,
+          "5.5": 10.3,
+          "6.5": 4.19
+        },
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 81.96,
+          "2.5": 60.43,
+          "3.5": 36.29,
+          "4.5": 19.94,
+          "5.5": 10.37,
+          "6.5": 4.22
+        }
+      }
+    },
+    {
+      "id": "esp.1|401882755",
+      "lig": "esp.1",
+      "tarih": "2027-01-03T20:00:00+00:00",
+      "ev_sahibi": "Celta Vigo",
+      "deplasman": "Deportivo",
+      "hesaplama_zamani": "2026-12-29T11:23:38.044152+00:00",
+      "kilit_zamani": "2026-12-29T11:23:38.173473+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": {
+          "1.5": 77.7,
+          "2.5": 54.19,
+          "3.5": 31.87,
+          "4.5": 15.99,
+          "5.5": 6.94,
+          "6.5": 2.64
+        },
+        "RADAR X": {
+          "sapma": -0.5081,
+          "lig_ortalama": 3.1103896103896105,
+          "takim_ortalama": 2.1
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 78.52,
+          "2.5": 56.63,
+          "3.5": 34.98,
+          "4.5": 20.24,
+          "5.5": 9.96,
+          "6.5": 5.25
+        }
+      }
+    },
+    {
+      "id": "esp.2|401883072",
+      "lig": "esp.2",
+      "tarih": "2027-01-03T20:00:00+00:00",
+      "ev_sahibi": "Mallorca",
+      "deplasman": "Sporting Gijón",
+      "hesaplama_zamani": "2026-12-29T11:23:38.044152+00:00",
+      "kilit_zamani": "2026-12-29T11:23:38.173473+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": {
+          "1.5": 71.84,
+          "2.5": 46.33,
+          "3.5": 24.84,
+          "4.5": 11.26,
+          "5.5": 4.39,
+          "6.5": 1.5
+        },
+        "RADAR X": {
+          "sapma": -0.1362,
+          "lig_ortalama": 2.72192513368984,
+          "takim_ortalama": 2.5
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 74.43,
+          "2.5": 49.44,
+          "3.5": 28.85,
+          "4.5": 13.42,
+          "5.5": 4.84,
+          "6.5": 1.75
+        }
+      }
+    },
+    {
+      "id": "por.1|401885349",
+      "lig": "por.1",
+      "tarih": "2027-01-03T20:30:00+00:00",
+      "ev_sahibi": "Vitória de Guimaraes",
+      "deplasman": "Rio Ave",
+      "hesaplama_zamani": "2026-12-29T11:23:38.044152+00:00",
+      "kilit_zamani": "2026-12-29T11:23:38.173473+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": {
+          "1.5": 74.18,
+          "2.5": 49.36,
+          "3.5": 27.45,
+          "4.5": 12.95,
+          "5.5": 5.27,
+          "6.5": 1.88
+        },
+        "RADAR X": {
+          "sapma": -0.1306,
+          "lig_ortalama": 2.807017543859649,
+          "takim_ortalama": 2.6
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 75.84,
+          "2.5": 52.91,
+          "3.5": 31.17,
+          "4.5": 14.11,
+          "5.5": 5.12,
+          "6.5": 2.03
         }
       }
     }

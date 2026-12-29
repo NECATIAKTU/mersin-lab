@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V06",
-  "guncelleme": "2026-12-28T11:47:51.258136+00:00",
-  "mac_sayisi": 4594,
+  "guncelleme": "2026-12-29T11:23:37.852855+00:00",
+  "mac_sayisi": 4607,
   "lig_sayisi": 47,
   "maclar": [
     {
@@ -50536,6 +50536,149 @@
       "ev_id": "384",
       "dep_id": "359",
       "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401892113",
+      "lig": "aus.1",
+      "tarih": "2026-12-28T08:00Z",
+      "ev": "Sydney FC",
+      "dep": "Macarthur FC",
+      "ev_id": "5327",
+      "dep_id": "19340",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401889114",
+      "lig": "eng.5",
+      "tarih": "2026-12-28T15:00Z",
+      "ev": "Worthing",
+      "dep": "Aldershot Town",
+      "ev_id": "128663",
+      "dep_id": "632",
+      "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "401889115",
+      "lig": "eng.5",
+      "tarih": "2026-12-28T15:00Z",
+      "ev": "Woking",
+      "dep": "Yeovil Town",
+      "ev_id": "290",
+      "dep_id": "284",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401889117",
+      "lig": "eng.5",
+      "tarih": "2026-12-28T15:00Z",
+      "ev": "Tamworth",
+      "dep": "Kidderminster Harriers",
+      "ev_id": "645",
+      "dep_id": "319",
+      "ev_gol": 2,
+      "dep_gol": 6
+    },
+    {
+      "id": "401889118",
+      "lig": "eng.5",
+      "tarih": "2026-12-28T15:00Z",
+      "ev": "Sutton United",
+      "dep": "Southend United",
+      "ev_id": "3231",
+      "dep_id": "310",
+      "ev_gol": 0,
+      "dep_gol": 3
+    },
+    {
+      "id": "401889120",
+      "lig": "eng.5",
+      "tarih": "2026-12-28T15:00Z",
+      "ev": "FC Halifax Town",
+      "dep": "Scunthorpe United",
+      "ev_id": "312",
+      "dep_id": "313",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401889121",
+      "lig": "eng.5",
+      "tarih": "2026-12-28T15:00Z",
+      "ev": "Carlisle United",
+      "dep": "Hartlepool United",
+      "ev_id": "322",
+      "dep_id": "323",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401889123",
+      "lig": "eng.5",
+      "tarih": "2026-12-28T15:00Z",
+      "ev": "Altrincham",
+      "dep": "Barrow",
+      "ev_id": "633",
+      "dep_id": "642",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401889124",
+      "lig": "eng.5",
+      "tarih": "2026-12-28T15:00Z",
+      "ev": "AFC Fylde",
+      "dep": "Gateshead",
+      "ev_id": "13884",
+      "dep_id": "3138",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401889410",
+      "lig": "eng.5",
+      "tarih": "2026-12-28T15:00Z",
+      "ev": "AFC Hornchurch",
+      "dep": "Boreham Wood",
+      "ev_id": "10167",
+      "dep_id": "2595",
+      "ev_gol": 0,
+      "dep_gol": 3
+    },
+    {
+      "id": "401885354",
+      "lig": "por.1",
+      "tarih": "2026-12-28T18:00Z",
+      "ev": "Maritimo",
+      "dep": "Braga",
+      "ev_id": "552",
+      "dep_id": "2994",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
+      "id": "401885355",
+      "lig": "por.1",
+      "tarih": "2026-12-28T18:45Z",
+      "ev": "Gil Vicente",
+      "dep": "Arouca",
+      "ev_id": "3699",
+      "dep_id": "15784",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401885352",
+      "lig": "por.1",
+      "tarih": "2026-12-28T20:45Z",
+      "ev": "FC Porto",
+      "dep": "C.D. Nacional",
+      "ev_id": "437",
+      "dep_id": "3472",
+      "ev_gol": 3,
       "dep_gol": 1
     }
   ]
