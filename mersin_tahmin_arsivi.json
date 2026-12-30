@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V17",
-  "guncelleme": "2026-12-30T05:08:03.931634+00:00",
-  "toplam_mac": 1313,
+  "guncelleme": "2026-12-30T19:59:02.876251+00:00",
+  "toplam_mac": 1324,
   "maclar": [
     {
       "id": "eng.3|401880728",
@@ -62548,6 +62548,380 @@
           "4.5": 14.81,
           "5.5": 5.52,
           "6.5": 2.22
+        }
+      }
+    },
+    {
+      "id": "ita.1|401875099",
+      "lig": "ita.1",
+      "tarih": "2027-01-05T17:30:00+00:00",
+      "ev_sahibi": "Venezia",
+      "deplasman": "AS Roma",
+      "hesaplama_zamani": "2026-12-30T19:59:02.769315+00:00",
+      "kilit_zamani": "2026-12-30T19:59:02.876251+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.1331,
+          "lig_ortalama": 3.16,
+          "takim_ortalama": 3.4
+        },
+        "MATRIX X": {
+          "1.5": 82.36,
+          "2.5": 61.03,
+          "3.5": 36.87,
+          "4.5": 20.4,
+          "5.5": 10.62,
+          "6.5": 4.36
+        },
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 82.35,
+          "2.5": 61.02,
+          "3.5": 36.9,
+          "4.5": 20.41,
+          "5.5": 10.66,
+          "6.5": 4.37
+        }
+      }
+    },
+    {
+      "id": "ita.1|401875126",
+      "lig": "ita.1",
+      "tarih": "2027-01-05T17:30:00+00:00",
+      "ev_sahibi": "Genoa",
+      "deplasman": "Monza",
+      "hesaplama_zamani": "2026-12-30T19:59:02.769315+00:00",
+      "kilit_zamani": "2026-12-30T19:59:02.876251+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": -0.0888,
+          "lig_ortalama": 3.16,
+          "takim_ortalama": 3
+        },
+        "MATRIX X": {
+          "1.5": 82.6,
+          "2.5": 61.42,
+          "3.5": 37.28,
+          "4.5": 20.72,
+          "5.5": 10.84,
+          "6.5": 4.47
+        },
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 82.6,
+          "2.5": 61.42,
+          "3.5": 37.31,
+          "4.5": 20.74,
+          "5.5": 10.87,
+          "6.5": 4.47
+        }
+      }
+    },
+    {
+      "id": "rsa.1|401901974",
+      "lig": "rsa.1",
+      "tarih": "2027-01-05T17:30:00+00:00",
+      "ev_sahibi": "Mamelodi Sundowns",
+      "deplasman": "Orlando Pirates",
+      "hesaplama_zamani": "2026-12-30T19:59:02.769315+00:00",
+      "kilit_zamani": "2026-12-30T19:59:02.876251+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": null,
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 53.03,
+          "2.5": 25.66,
+          "3.5": 12.0,
+          "4.5": 5.28,
+          "5.5": 2.27,
+          "6.5": 0.25
+        }
+      }
+    },
+    {
+      "id": "eng.1|401879169",
+      "lig": "eng.1",
+      "tarih": "2027-01-05T19:30:00+00:00",
+      "ev_sahibi": "Nottingham Forest",
+      "deplasman": "Hull City",
+      "hesaplama_zamani": "2026-12-30T19:59:02.769315+00:00",
+      "kilit_zamani": "2026-12-30T19:59:02.876251+00:00",
+      "motorlar": {
+        "PUSULA X": {
+          "1.5": 79.75,
+          "2.5": 49.08,
+          "3.5": 31.9,
+          "4.5": 15.34,
+          "5.5": 4.91,
+          "6.5": 2.45
+        },
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": -0.1644,
+          "lig_ortalama": 2.773006134969325,
+          "takim_ortalama": 2.5
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 76.18,
+          "2.5": 49.49,
+          "3.5": 29.16,
+          "4.5": 13.92,
+          "5.5": 5.25,
+          "6.5": 2.12
+        }
+      }
+    },
+    {
+      "id": "eng.1|401879174",
+      "lig": "eng.1",
+      "tarih": "2027-01-05T19:30:00+00:00",
+      "ev_sahibi": "Everton",
+      "deplasman": "Aston Villa",
+      "hesaplama_zamani": "2026-12-30T19:59:02.769315+00:00",
+      "kilit_zamani": "2026-12-30T19:59:02.876251+00:00",
+      "motorlar": {
+        "PUSULA X": {
+          "1.5": 79.75,
+          "2.5": 49.08,
+          "3.5": 31.9,
+          "4.5": 15.34,
+          "5.5": 4.91,
+          "6.5": 2.45
+        },
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.3174,
+          "lig_ortalama": 2.773006134969325,
+          "takim_ortalama": 3.3
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 78.13,
+          "2.5": 52.13,
+          "3.5": 31.55,
+          "4.5": 15.54,
+          "5.5": 6.13,
+          "6.5": 2.52
+        }
+      }
+    },
+    {
+      "id": "eng.1|401879176",
+      "lig": "eng.1",
+      "tarih": "2027-01-05T19:30:00+00:00",
+      "ev_sahibi": "Brighton & Hove Albion",
+      "deplasman": "AFC Bournemouth",
+      "hesaplama_zamani": "2026-12-30T19:59:02.769315+00:00",
+      "kilit_zamani": "2026-12-30T19:59:02.876251+00:00",
+      "motorlar": {
+        "PUSULA X": {
+          "1.5": 79.75,
+          "2.5": 49.08,
+          "3.5": 31.9,
+          "4.5": 15.34,
+          "5.5": 4.91,
+          "6.5": 2.45
+        },
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.1367,
+          "lig_ortalama": 2.773006134969325,
+          "takim_ortalama": 3
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 78.53,
+          "2.5": 52.72,
+          "3.5": 32.12,
+          "4.5": 15.96,
+          "5.5": 6.38,
+          "6.5": 2.64
+        }
+      }
+    },
+    {
+      "id": "eng.1|401879177",
+      "lig": "eng.1",
+      "tarih": "2027-01-05T19:30:00+00:00",
+      "ev_sahibi": "Arsenal",
+      "deplasman": "Brentford",
+      "hesaplama_zamani": "2026-12-30T19:59:02.769315+00:00",
+      "kilit_zamani": "2026-12-30T19:59:02.876251+00:00",
+      "motorlar": {
+        "PUSULA X": {
+          "1.5": 79.75,
+          "2.5": 49.08,
+          "3.5": 31.9,
+          "4.5": 15.34,
+          "5.5": 4.91,
+          "6.5": 2.45
+        },
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": -0.044,
+          "lig_ortalama": 2.773006134969325,
+          "takim_ortalama": 2.7
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 77.79,
+          "2.5": 51.66,
+          "3.5": 31.1,
+          "4.5": 15.22,
+          "5.5": 5.95,
+          "6.5": 2.43
+        }
+      }
+    },
+    {
+      "id": "eng.5|401889158",
+      "lig": "eng.5",
+      "tarih": "2027-01-05T19:45:00+00:00",
+      "ev_sahibi": "FC Halifax Town",
+      "deplasman": "Carlisle United",
+      "hesaplama_zamani": "2026-12-30T19:59:02.769315+00:00",
+      "kilit_zamani": "2026-12-30T19:59:02.876251+00:00",
+      "motorlar": {
+        "PUSULA X": {
+          "1.5": 85.83,
+          "2.5": 65.35,
+          "3.5": 38.19,
+          "4.5": 19.29,
+          "5.5": 8.66,
+          "6.5": 2.76
+        },
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.3798,
+          "lig_ortalama": 3.1968503937007875,
+          "takim_ortalama": 3.8
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 83.73,
+          "2.5": 62.92,
+          "3.5": 39.01,
+          "4.5": 20.88,
+          "5.5": 9.8,
+          "6.5": 3.83
+        }
+      }
+    },
+    {
+      "id": "eng.5|401889260",
+      "lig": "eng.5",
+      "tarih": "2027-01-05T19:45:00+00:00",
+      "ev_sahibi": "Scunthorpe United",
+      "deplasman": "Forest Green Rovers",
+      "hesaplama_zamani": "2026-12-30T19:59:02.769315+00:00",
+      "kilit_zamani": "2026-12-30T19:59:02.876251+00:00",
+      "motorlar": {
+        "PUSULA X": {
+          "1.5": 85.83,
+          "2.5": 65.35,
+          "3.5": 38.19,
+          "4.5": 19.29,
+          "5.5": 8.66,
+          "6.5": 2.76
+        },
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.8835,
+          "lig_ortalama": 3.1968503937007875,
+          "takim_ortalama": 4.6
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 85.09,
+          "2.5": 65.18,
+          "3.5": 41.53,
+          "4.5": 22.99,
+          "5.5": 11.21,
+          "6.5": 4.62
+        }
+      }
+    },
+    {
+      "id": "ita.1|401875034",
+      "lig": "ita.1",
+      "tarih": "2027-01-05T19:45:00+00:00",
+      "ev_sahibi": "AC Milan",
+      "deplasman": "Fiorentina",
+      "hesaplama_zamani": "2026-12-30T19:59:02.769315+00:00",
+      "kilit_zamani": "2026-12-30T19:59:02.876251+00:00",
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.0777,
+          "lig_ortalama": 3.16,
+          "takim_ortalama": 3.3
+        },
+        "MATRIX X": {
+          "1.5": 83.11,
+          "2.5": 62.23,
+          "3.5": 38.12,
+          "4.5": 21.39,
+          "5.5": 11.3,
+          "6.5": 4.71
+        },
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 83.1,
+          "2.5": 62.22,
+          "3.5": 38.18,
+          "4.5": 21.44,
+          "5.5": 11.32,
+          "6.5": 4.72
+        }
+      }
+    },
+    {
+      "id": "eng.1|401878727",
+      "lig": "eng.1",
+      "tarih": "2027-01-05T20:15:00+00:00",
+      "ev_sahibi": "Sunderland",
+      "deplasman": "Liverpool",
+      "hesaplama_zamani": "2026-12-30T19:59:02.769315+00:00",
+      "kilit_zamani": "2026-12-30T19:59:02.876251+00:00",
+      "motorlar": {
+        "PUSULA X": {
+          "1.5": 79.75,
+          "2.5": 49.08,
+          "3.5": 31.9,
+          "4.5": 15.34,
+          "5.5": 4.91,
+          "6.5": 2.45
+        },
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": -0.1644,
+          "lig_ortalama": 2.773006134969325,
+          "takim_ortalama": 2.5
+        },
+        "MATRIX X": null,
+        "TEMPO X": null,
+        "MERSIN": {
+          "1.5": 76.02,
+          "2.5": 49.29,
+          "3.5": 29.0,
+          "4.5": 13.81,
+          "5.5": 5.2,
+          "6.5": 2.1
         }
       }
     }
