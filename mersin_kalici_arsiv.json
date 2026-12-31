@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V06",
-  "guncelleme": "2026-12-30T19:59:02.106802+00:00",
-  "mac_sayisi": 4652,
+  "guncelleme": "2026-12-31T18:55:26.713088+00:00",
+  "mac_sayisi": 4668,
   "lig_sayisi": 47,
   "maclar": [
     {
@@ -51174,6 +51174,182 @@
       "ev_id": "1929",
       "dep_id": "2250",
       "ev_gol": 3,
+      "dep_gol": 1
+    },
+    {
+      "id": "401892111",
+      "lig": "aus.1",
+      "tarih": "2026-12-30T08:40Z",
+      "ev": "Brisbane Roar FC",
+      "dep": "Perth Glory FC",
+      "ev_id": "5326",
+      "dep_id": "5322",
+      "ev_gol": 1,
+      "dep_gol": 3
+    },
+    {
+      "id": "401878730",
+      "lig": "eng.1",
+      "tarih": "2026-12-30T19:30Z",
+      "ev": "Coventry City",
+      "dep": "Brentford",
+      "ev_id": "388",
+      "dep_id": "337",
+      "ev_gol": 1,
+      "dep_gol": 3
+    },
+    {
+      "id": "401879187",
+      "lig": "eng.1",
+      "tarih": "2026-12-30T19:30Z",
+      "ev": "Newcastle United",
+      "dep": "Nottingham Forest",
+      "ev_id": "361",
+      "dep_id": "393",
+      "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401879188",
+      "lig": "eng.1",
+      "tarih": "2026-12-30T19:30Z",
+      "ev": "Manchester United",
+      "dep": "Sunderland",
+      "ev_id": "360",
+      "dep_id": "366",
+      "ev_gol": 2,
+      "dep_gol": 0
+    },
+    {
+      "id": "401879191",
+      "lig": "eng.1",
+      "tarih": "2026-12-30T19:30Z",
+      "ev": "Fulham",
+      "dep": "Arsenal",
+      "ev_id": "370",
+      "dep_id": "359",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401879193",
+      "lig": "eng.1",
+      "tarih": "2026-12-30T19:30Z",
+      "ev": "Crystal Palace",
+      "dep": "AFC Bournemouth",
+      "ev_id": "384",
+      "dep_id": "349",
+      "ev_gol": 0,
+      "dep_gol": 2
+    },
+    {
+      "id": "401878291",
+      "lig": "sco.1",
+      "tarih": "2026-12-30T19:45Z",
+      "ev": "St Johnstone",
+      "dep": "Heart of Midlothian",
+      "ev_id": "267",
+      "dep_id": "262",
+      "ev_gol": 0,
+      "dep_gol": 0
+    },
+    {
+      "id": "401878292",
+      "lig": "sco.1",
+      "tarih": "2026-12-30T19:45Z",
+      "ev": "Rangers",
+      "dep": "Dundee",
+      "ev_id": "257",
+      "dep_id": "261",
+      "ev_gol": 3,
+      "dep_gol": 0
+    },
+    {
+      "id": "401878293",
+      "lig": "sco.1",
+      "tarih": "2026-12-30T19:45Z",
+      "ev": "Kilmarnock",
+      "dep": "Falkirk",
+      "ev_id": "260",
+      "dep_id": "254",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401878294",
+      "lig": "sco.1",
+      "tarih": "2026-12-30T19:45Z",
+      "ev": "Hibernian",
+      "dep": "St Mirren",
+      "ev_id": "258",
+      "dep_id": "250",
+      "ev_gol": 1,
+      "dep_gol": 0
+    },
+    {
+      "id": "401878295",
+      "lig": "sco.1",
+      "tarih": "2026-12-30T19:45Z",
+      "ev": "Dundee United",
+      "dep": "Celtic",
+      "ev_id": "264",
+      "dep_id": "256",
+      "ev_gol": 1,
+      "dep_gol": 2
+    },
+    {
+      "id": "401878296",
+      "lig": "sco.1",
+      "tarih": "2026-12-30T19:45Z",
+      "ev": "Aberdeen",
+      "dep": "Motherwell",
+      "ev_id": "263",
+      "dep_id": "266",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401879189",
+      "lig": "eng.1",
+      "tarih": "2026-12-30T20:15Z",
+      "ev": "Ipswich Town",
+      "dep": "Chelsea",
+      "ev_id": "373",
+      "dep_id": "363",
+      "ev_gol": 0,
+      "dep_gol": 4
+    },
+    {
+      "id": "401879194",
+      "lig": "eng.1",
+      "tarih": "2026-12-30T20:15Z",
+      "ev": "Aston Villa",
+      "dep": "Liverpool",
+      "ev_id": "362",
+      "dep_id": "364",
+      "ev_gol": 2,
+      "dep_gol": 5
+    },
+    {
+      "id": "401885356",
+      "lig": "por.1",
+      "tarih": "2026-12-30T20:15Z",
+      "ev": "Estoril",
+      "dep": "Alverca",
+      "ev_id": "12216",
+      "dep_id": "21613",
+      "ev_gol": 1,
+      "dep_gol": 1
+    },
+    {
+      "id": "401955589",
+      "lig": "crc.1",
+      "tarih": "2026-12-31T02:00Z",
+      "ev": "Cartaginés",
+      "dep": "Saprissa",
+      "ev_id": "7239",
+      "dep_id": "858",
+      "ev_gol": 1,
       "dep_gol": 1
     }
   ]
