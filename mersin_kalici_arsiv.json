@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V06",
-  "guncelleme": "2026-12-31T18:55:26.713088+00:00",
-  "mac_sayisi": 4668,
+  "guncelleme": "2027-01-01T01:23:36.701735+00:00",
+  "mac_sayisi": 4672,
   "lig_sayisi": 47,
   "maclar": [
     {
@@ -51351,6 +51351,50 @@
       "dep_id": "858",
       "ev_gol": 1,
       "dep_gol": 1
+    },
+    {
+      "id": "401892110",
+      "lig": "aus.1",
+      "tarih": "2026-12-31T08:00Z",
+      "ev": "Central Coast Mariners FC",
+      "dep": "Melbourne City FC",
+      "ev_id": "5325",
+      "dep_id": "11143",
+      "ev_gol": 2,
+      "dep_gol": 5
+    },
+    {
+      "id": "401900844",
+      "lig": "ksa.1",
+      "tarih": "2026-12-31T13:10Z",
+      "ev": "Al Ettifaq",
+      "dep": "Al Fayha",
+      "ev_id": "8363",
+      "dep_id": "21827",
+      "ev_gol": 2,
+      "dep_gol": 1
+    },
+    {
+      "id": "401900842",
+      "lig": "ksa.1",
+      "tarih": "2026-12-31T15:10Z",
+      "ev": "Al Kholood",
+      "dep": "Al Hazem",
+      "ev_id": "22028",
+      "dep_id": "21964",
+      "ev_gol": 1,
+      "dep_gol": 3
+    },
+    {
+      "id": "401900843",
+      "lig": "ksa.1",
+      "tarih": "2026-12-31T17:00Z",
+      "ev": "Al Ittihad",
+      "dep": "Al Taawoun",
+      "ev_id": "2276",
+      "dep_id": "18459",
+      "ev_gol": 2,
+      "dep_gol": 2
     }
   ]
 }
