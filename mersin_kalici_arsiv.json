@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V06",
-  "guncelleme": "2027-01-01T01:23:36.701735+00:00",
-  "mac_sayisi": 4672,
+  "guncelleme": "2027-01-01T18:33:00.908841+00:00",
+  "mac_sayisi": 4673,
   "lig_sayisi": 47,
   "maclar": [
     {
@@ -51394,6 +51394,17 @@
       "ev_id": "2276",
       "dep_id": "18459",
       "ev_gol": 2,
+      "dep_gol": 2
+    },
+    {
+      "id": "401892109",
+      "lig": "aus.1",
+      "tarih": "2027-01-01T04:00Z",
+      "ev": "Auckland FC",
+      "dep": "Adelaide United FC",
+      "ev_id": "22344",
+      "dep_id": "5321",
+      "ev_gol": 1,
       "dep_gol": 2
     }
   ]

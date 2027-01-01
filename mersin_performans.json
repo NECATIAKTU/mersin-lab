@@ -1,7 +1,7 @@
 {
   "sistem": "MERSIN LAB V17",
   "mod": "DENEYSEL PERFORMANS",
-  "guncelleme": "2027-01-01T01:23:37.063177+00:00",
+  "guncelleme": "2027-01-01T18:33:01.259538+00:00",
   "esikler": {
     "1.5": 75,
     "2.5": 65,
@@ -12,98 +12,98 @@
   },
   "modeller": {
     "PUSULA X": {
-      "toplam": 1125,
+      "toplam": 1126,
       "dogru": 695,
       "yanlis": 189,
-      "bekleyen": 87,
+      "bekleyen": 88,
       "pas": 154,
       "degerlendirilen": 884,
       "basari": 78.62,
-      "yetersiz_veri": 213,
+      "yetersiz_veri": 214,
       "gunluk": {
-        "toplam": 0,
+        "toplam": 31,
         "dogru": 0,
         "yanlis": 0,
-        "bekleyen": 0,
+        "bekleyen": 31,
         "pas": 0,
         "degerlendirilen": 0,
         "basari": null
       },
       "haftalik": {
-        "toplam": 116,
+        "toplam": 147,
         "dogru": 95,
         "yanlis": 19,
-        "bekleyen": 2,
+        "bekleyen": 33,
         "pas": 0,
         "degerlendirilen": 114,
         "basari": 83.33
       },
       "aylik": {
-        "toplam": 815,
-        "dogru": 530,
+        "toplam": 845,
+        "dogru": 529,
         "yanlis": 136,
-        "bekleyen": 17,
+        "bekleyen": 48,
         "pas": 132,
-        "degerlendirilen": 666,
-        "basari": 79.58
+        "degerlendirilen": 665,
+        "basari": 79.55
       },
       "cizgiler": {
         "1.5": {
-          "toplam": 1125,
+          "toplam": 1126,
           "dogru": 721,
           "yanlis": 163,
-          "bekleyen": 87,
+          "bekleyen": 88,
           "pas": 154,
           "degerlendirilen": 884,
           "basari": 81.56,
           "brier": 0.157316
         },
         "2.5": {
-          "toplam": 1125,
+          "toplam": 1126,
           "dogru": 117,
           "yanlis": 53,
           "bekleyen": 3,
-          "pas": 952,
+          "pas": 953,
           "degerlendirilen": 170,
           "basari": 68.82,
           "brier": 0.241407
         },
         "3.5": {
-          "toplam": 1125,
+          "toplam": 1126,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 1125,
+          "pas": 1126,
           "degerlendirilen": 0,
           "basari": null,
           "brier": 0.23099
         },
         "4.5": {
-          "toplam": 1125,
+          "toplam": 1126,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 1125,
+          "pas": 1126,
           "degerlendirilen": 0,
           "basari": null,
           "brier": 0.148384
         },
         "5.5": {
-          "toplam": 1125,
+          "toplam": 1126,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 1125,
+          "pas": 1126,
           "degerlendirilen": 0,
           "basari": null,
           "brier": 0.079265
         },
         "6.5": {
-          "toplam": 1125,
+          "toplam": 1126,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 1125,
+          "pas": 1126,
           "degerlendirilen": 0,
           "basari": null,
           "brier": 0.033973
@@ -13610,6 +13610,18 @@
           "secim": "1.5",
           "yuzde": 80.59,
           "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "eng.1|401879170",
+          "lig": "eng.1",
+          "tarih": "2027-01-07T20:00:00+00:00",
+          "ev_sahibi": "Manchester United",
+          "deplasman": "Newcastle United",
+          "kilit_zamani": "2027-01-01T18:33:01.179146+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 80.59,
+          "sonuc": "BEKLIYOR"
         }
       ]
     },
@@ -13621,7 +13633,7 @@
       "pas": 164,
       "degerlendirilen": 594,
       "basari": 77.78,
-      "yetersiz_veri": 556,
+      "yetersiz_veri": 558,
       "gunluk": {
         "toplam": 0,
         "dogru": 0,
@@ -13641,13 +13653,13 @@
         "basari": 100.0
       },
       "aylik": {
-        "toplam": 581,
-        "dogru": 364,
+        "toplam": 580,
+        "dogru": 363,
         "yanlis": 100,
         "bekleyen": 3,
         "pas": 114,
-        "degerlendirilen": 464,
-        "basari": 78.45
+        "degerlendirilen": 463,
+        "basari": 78.4
       },
       "cizgiler": {
         "1.5": {
@@ -23100,38 +23112,38 @@
       ]
     },
     "RADAR X": {
-      "toplam": 1094,
+      "toplam": 1096,
       "dogru": 55,
       "yanlis": 49,
       "bekleyen": 13,
-      "pas": 977,
+      "pas": 979,
       "degerlendirilen": 104,
       "basari": 52.88,
       "yetersiz_veri": 244,
       "gunluk": {
-        "toplam": 0,
+        "toplam": 31,
         "dogru": 0,
         "yanlis": 0,
-        "bekleyen": 0,
-        "pas": 0,
+        "bekleyen": 2,
+        "pas": 29,
         "degerlendirilen": 0,
         "basari": null
       },
       "haftalik": {
-        "toplam": 157,
+        "toplam": 188,
         "dogru": 4,
         "yanlis": 10,
-        "bekleyen": 0,
-        "pas": 143,
+        "bekleyen": 2,
+        "pas": 172,
         "degerlendirilen": 14,
         "basari": 28.57
       },
       "aylik": {
-        "toplam": 776,
+        "toplam": 806,
         "dogru": 43,
         "yanlis": 42,
-        "bekleyen": 0,
-        "pas": 691,
+        "bekleyen": 2,
+        "pas": 719,
         "degerlendirilen": 85,
         "basari": 50.59
       },
@@ -36265,18 +36277,42 @@
           "secim": "NOTR",
           "sapma": 0.0222,
           "sonuc": "PAS"
+        },
+        {
+          "id": "ita.1|401874787",
+          "lig": "ita.1",
+          "tarih": "2027-01-07T19:45:00+00:00",
+          "ev_sahibi": "Napoli",
+          "deplasman": "Cagliari",
+          "kilit_zamani": "2027-01-01T18:33:01.179146+00:00",
+          "skor": null,
+          "secim": "NOTR",
+          "sapma": -0.1997,
+          "sonuc": "PAS"
+        },
+        {
+          "id": "eng.1|401879170",
+          "lig": "eng.1",
+          "tarih": "2027-01-07T20:00:00+00:00",
+          "ev_sahibi": "Manchester United",
+          "deplasman": "Newcastle United",
+          "kilit_zamani": "2027-01-01T18:33:01.179146+00:00",
+          "skor": null,
+          "secim": "NOTR",
+          "sapma": 0.2928,
+          "sonuc": "PAS"
         }
       ]
     },
     "MATRIX X": {
-      "toplam": 987,
+      "toplam": 988,
       "dogru": 622,
       "yanlis": 183,
-      "bekleyen": 38,
+      "bekleyen": 39,
       "pas": 144,
       "degerlendirilen": 805,
       "basari": 77.27,
-      "yetersiz_veri": 351,
+      "yetersiz_veri": 352,
       "gunluk": {
         "toplam": 0,
         "dogru": 0,
@@ -36296,71 +36332,71 @@
         "basari": 63.16
       },
       "aylik": {
-        "toplam": 724,
-        "dogru": 467,
+        "toplam": 723,
+        "dogru": 466,
         "yanlis": 132,
         "bekleyen": 18,
         "pas": 107,
-        "degerlendirilen": 599,
-        "basari": 77.96
+        "degerlendirilen": 598,
+        "basari": 77.93
       },
       "cizgiler": {
         "1.5": {
-          "toplam": 987,
+          "toplam": 988,
           "dogru": 645,
           "yanlis": 160,
-          "bekleyen": 38,
+          "bekleyen": 39,
           "pas": 144,
           "degerlendirilen": 805,
           "basari": 80.12,
           "brier": 0.162476
         },
         "2.5": {
-          "toplam": 987,
+          "toplam": 988,
           "dogru": 108,
           "yanlis": 45,
           "bekleyen": 1,
-          "pas": 833,
+          "pas": 834,
           "degerlendirilen": 153,
           "basari": 70.59,
           "brier": 0.241366
         },
         "3.5": {
-          "toplam": 987,
+          "toplam": 988,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 987,
+          "pas": 988,
           "degerlendirilen": 0,
           "basari": null,
           "brier": 0.229526
         },
         "4.5": {
-          "toplam": 987,
+          "toplam": 988,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 987,
+          "pas": 988,
           "degerlendirilen": 0,
           "basari": null,
           "brier": 0.149613
         },
         "5.5": {
-          "toplam": 987,
+          "toplam": 988,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 987,
+          "pas": 988,
           "degerlendirilen": 0,
           "basari": null,
           "brier": 0.079661
         },
         "6.5": {
-          "toplam": 987,
+          "toplam": 988,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 987,
+          "pas": 988,
           "degerlendirilen": 0,
           "basari": null,
           "brier": 0.032956
@@ -48211,6 +48247,18 @@
           "secim": "1.5",
           "yuzde": 83.44,
           "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ita.1|401874787",
+          "lig": "ita.1",
+          "tarih": "2027-01-07T19:45:00+00:00",
+          "ev_sahibi": "Napoli",
+          "deplasman": "Cagliari",
+          "kilit_zamani": "2027-01-01T18:33:01.179146+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 81.59,
+          "sonuc": "BEKLIYOR"
         }
       ]
     },
@@ -48222,33 +48270,33 @@
       "pas": 183,
       "degerlendirilen": 739,
       "basari": 77.94,
-      "yetersiz_veri": 388,
+      "yetersiz_veri": 390,
       "gunluk": {
-        "toplam": 0,
+        "toplam": 3,
         "dogru": 0,
         "yanlis": 0,
-        "bekleyen": 0,
+        "bekleyen": 3,
         "pas": 0,
         "degerlendirilen": 0,
         "basari": null
       },
       "haftalik": {
-        "toplam": 3,
+        "toplam": 6,
         "dogru": 3,
         "yanlis": 0,
-        "bekleyen": 0,
+        "bekleyen": 3,
         "pas": 0,
         "degerlendirilen": 3,
         "basari": 100.0
       },
       "aylik": {
-        "toplam": 700,
-        "dogru": 435,
+        "toplam": 702,
+        "dogru": 434,
         "yanlis": 114,
-        "bekleyen": 18,
+        "bekleyen": 21,
         "pas": 133,
-        "degerlendirilen": 549,
-        "basari": 79.23
+        "degerlendirilen": 548,
+        "basari": 79.2
       },
       "cizgiler": {
         "1.5": {
@@ -59717,104 +59765,104 @@
       ]
     },
     "MERSIN": {
-      "toplam": 1338,
+      "toplam": 1340,
       "dogru": 757,
       "yanlis": 216,
-      "bekleyen": 156,
+      "bekleyen": 158,
       "pas": 209,
       "degerlendirilen": 973,
       "basari": 77.8,
       "yetersiz_veri": 0,
       "gunluk": {
-        "toplam": 0,
+        "toplam": 36,
         "dogru": 0,
         "yanlis": 0,
-        "bekleyen": 0,
-        "pas": 0,
+        "bekleyen": 30,
+        "pas": 6,
         "degerlendirilen": 0,
         "basari": null
       },
       "haftalik": {
-        "toplam": 167,
+        "toplam": 203,
         "dogru": 111,
         "yanlis": 29,
-        "bekleyen": 2,
-        "pas": 25,
+        "bekleyen": 32,
+        "pas": 31,
         "degerlendirilen": 140,
         "basari": 79.29
       },
       "aylik": {
-        "toplam": 937,
-        "dogru": 603,
+        "toplam": 972,
+        "dogru": 602,
         "yanlis": 165,
-        "bekleyen": 20,
-        "pas": 149,
-        "degerlendirilen": 768,
-        "basari": 78.52
+        "bekleyen": 50,
+        "pas": 155,
+        "degerlendirilen": 767,
+        "basari": 78.49
       },
       "cizgiler": {
         "1.5": {
-          "toplam": 1338,
+          "toplam": 1340,
           "dogru": 780,
           "yanlis": 193,
-          "bekleyen": 156,
+          "bekleyen": 158,
           "pas": 209,
           "degerlendirilen": 973,
           "basari": 80.16,
-          "brier": 0.160997
+          "brier": 0.160943
         },
         "2.5": {
-          "toplam": 1338,
+          "toplam": 1340,
           "dogru": 113,
           "yanlis": 47,
           "bekleyen": 2,
-          "pas": 1176,
+          "pas": 1178,
           "degerlendirilen": 160,
           "basari": 70.62,
           "brier": 0.240245
         },
         "3.5": {
-          "toplam": 1338,
+          "toplam": 1340,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 1338,
+          "pas": 1340,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.229629
+          "brier": 0.229489
         },
         "4.5": {
-          "toplam": 1338,
+          "toplam": 1340,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 1338,
+          "pas": 1340,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.148005
+          "brier": 0.147893
         },
         "5.5": {
-          "toplam": 1338,
+          "toplam": 1340,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 1338,
+          "pas": 1340,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.077664
+          "brier": 0.077599
         },
         "6.5": {
-          "toplam": 1338,
+          "toplam": 1340,
           "dogru": 0,
           "yanlis": 0,
           "bekleyen": 0,
-          "pas": 1338,
+          "pas": 1340,
           "degerlendirilen": 0,
           "basari": null,
-          "brier": 0.033775
+          "brier": 0.033746
         }
       },
-      "brier": 0.148386,
+      "brier": 0.148319,
       "kayitlar": [
         {
           "id": "eng.3|401880728",
@@ -73959,7 +74007,7 @@
           "ev_sahibi": "Auckland FC",
           "deplasman": "Adelaide United FC",
           "kilit_zamani": "2026-12-26T22:48:05.212606+00:00",
-          "skor": null,
+          "skor": "1-2",
           "secim": null,
           "yuzde": null,
           "sonuc": "PAS"
@@ -75870,6 +75918,30 @@
           "skor": null,
           "secim": "1.5",
           "yuzde": 83.4,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "ita.1|401874787",
+          "lig": "ita.1",
+          "tarih": "2027-01-07T19:45:00+00:00",
+          "ev_sahibi": "Napoli",
+          "deplasman": "Cagliari",
+          "kilit_zamani": "2027-01-01T18:33:01.179146+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 81.53,
+          "sonuc": "BEKLIYOR"
+        },
+        {
+          "id": "eng.1|401879170",
+          "lig": "eng.1",
+          "tarih": "2027-01-07T20:00:00+00:00",
+          "ev_sahibi": "Manchester United",
+          "deplasman": "Newcastle United",
+          "kilit_zamani": "2027-01-01T18:33:01.179146+00:00",
+          "skor": null,
+          "secim": "1.5",
+          "yuzde": 79.66,
           "sonuc": "BEKLIYOR"
         }
       ]

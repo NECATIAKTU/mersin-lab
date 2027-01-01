@@ -1,111 +1,20 @@
 {
   "sistem": "MERSIN LAB V15",
   "mod": "DENEYSEL ARASTIRMA",
-  "guncelleme": "2027-01-01T01:23:36.872781+00:00",
-  "gecmis_mac": 4672,
+  "guncelleme": "2027-01-01T18:33:01.107970+00:00",
+  "gecmis_mac": 4673,
   "toplam_lig": 47,
-  "toplam_fikstur": 166,
-  "aktif_mac": 160,
-  "yetersiz_veri": 6,
+  "toplam_fikstur": 131,
+  "aktif_mac": 126,
+  "yetersiz_veri": 5,
   "maclar": [
-    {
-      "id": "aus.1|401892109",
-      "lig": "aus.1",
-      "tarih": "2027-01-01T04:00:00+00:00",
-      "ev_sahibi": "Auckland FC",
-      "deplasman": "Adelaide United FC",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 41,
-      "ev_gecmis_mac": 3,
-      "dep_gecmis_mac": 3,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": null,
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 73.62,
-          "2.5": 56.33,
-          "3.5": 30.51,
-          "4.5": 17.28,
-          "5.5": 9.27,
-          "6.5": 4.48
-        }
-      },
-      "olasiliklar": {
-        "1.5": 73.62,
-        "2.5": 56.33,
-        "3.5": 30.51,
-        "4.5": 17.28,
-        "5.5": 9.27,
-        "6.5": 4.48
-      }
-    },
-    {
-      "id": "aus.1|401892108",
-      "lig": "aus.1",
-      "tarih": "2027-01-01T08:00:00+00:00",
-      "ev_sahibi": "Western Sydney Wanderers FC",
-      "deplasman": "Macarthur FC",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 41,
-      "ev_gecmis_mac": 4,
-      "dep_gecmis_mac": 3,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": null,
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 73.62,
-          "2.5": 56.33,
-          "3.5": 30.51,
-          "4.5": 17.28,
-          "5.5": 9.27,
-          "6.5": 4.48
-        }
-      },
-      "olasiliklar": {
-        "1.5": 73.62,
-        "2.5": 56.33,
-        "3.5": 30.51,
-        "4.5": 17.28,
-        "5.5": 9.27,
-        "6.5": 4.48
-      }
-    },
-    {
-      "id": "aus.w.1|401913209",
-      "lig": "aus.w.1",
-      "tarih": "2027-01-01T06:00:00+00:00",
-      "ev_sahibi": "Newcastle Jets",
-      "deplasman": "Wellington Phoenix",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "YETERSIZ_VERI",
-      "lig_gecmis_mac": 0,
-      "ev_gecmis_mac": 0,
-      "dep_gecmis_mac": 0,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": null,
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": null
-      },
-      "olasiliklar": null
-    },
     {
       "id": "eng.1|401879182",
       "lig": "eng.1",
       "tarih": "2027-01-01T20:00:00+00:00",
       "ev_sahibi": "Leeds United",
       "deplasman": "Everton",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 170,
       "ev_gecmis_mac": 8,
@@ -146,1566 +55,14 @@
       }
     },
     {
-      "id": "eng.2|401879660",
-      "lig": "eng.2",
-      "tarih": "2027-01-01T12:30:00+00:00",
-      "ev_sahibi": "Millwall",
-      "deplasman": "Wolverhampton Wanderers",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 264,
-      "ev_gecmis_mac": 11,
-      "dep_gecmis_mac": 11,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 75.76,
-          "2.5": 53.79,
-          "3.5": 33.71,
-          "4.5": 17.05,
-          "5.5": 6.82,
-          "6.5": 1.89
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.4488,
-          "lig_ortalama": 2.856060606060606,
-          "takim_ortalama": 2.1
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 76.76,
-          "2.5": 53.65,
-          "3.5": 32.11,
-          "4.5": 16.07,
-          "5.5": 6.75,
-          "6.5": 2.32
-        }
-      },
-      "olasiliklar": {
-        "1.5": 76.76,
-        "2.5": 53.65,
-        "3.5": 32.11,
-        "4.5": 16.07,
-        "5.5": 6.75,
-        "6.5": 2.32
-      }
-    },
-    {
-      "id": "eng.2|401879665",
-      "lig": "eng.2",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "Birmingham City",
-      "deplasman": "Portsmouth",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 264,
-      "ev_gecmis_mac": 11,
-      "dep_gecmis_mac": 11,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 75.76,
-          "2.5": 53.79,
-          "3.5": 33.71,
-          "4.5": 17.05,
-          "5.5": 6.82,
-          "6.5": 1.89
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.3822,
-          "lig_ortalama": 2.856060606060606,
-          "takim_ortalama": 3.5
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 77.03,
-          "2.5": 54.03,
-          "3.5": 32.46,
-          "4.5": 16.32,
-          "5.5": 6.89,
-          "6.5": 2.39
-        }
-      },
-      "olasiliklar": {
-        "1.5": 77.03,
-        "2.5": 54.03,
-        "3.5": 32.46,
-        "4.5": 16.32,
-        "5.5": 6.89,
-        "6.5": 2.39
-      }
-    },
-    {
-      "id": "eng.2|401879664",
-      "lig": "eng.2",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "Bristol City",
-      "deplasman": "West Ham United",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 264,
-      "ev_gecmis_mac": 11,
-      "dep_gecmis_mac": 11,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 75.76,
-          "2.5": 53.79,
-          "3.5": 33.71,
-          "4.5": 17.05,
-          "5.5": 6.82,
-          "6.5": 1.89
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.2041,
-          "lig_ortalama": 2.856060606060606,
-          "takim_ortalama": 3.2
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 77.54,
-          "2.5": 54.77,
-          "3.5": 33.17,
-          "4.5": 16.83,
-          "5.5": 7.18,
-          "6.5": 2.53
-        }
-      },
-      "olasiliklar": {
-        "1.5": 77.54,
-        "2.5": 54.77,
-        "3.5": 33.17,
-        "4.5": 16.83,
-        "5.5": 7.18,
-        "6.5": 2.53
-      }
-    },
-    {
-      "id": "eng.2|401879662",
-      "lig": "eng.2",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "Derby County",
-      "deplasman": "Blackburn Rovers",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 264,
-      "ev_gecmis_mac": 11,
-      "dep_gecmis_mac": 11,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 75.76,
-          "2.5": 53.79,
-          "3.5": 33.71,
-          "4.5": 17.05,
-          "5.5": 6.82,
-          "6.5": 1.89
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.0333,
-          "lig_ortalama": 2.856060606060606,
-          "takim_ortalama": 2.8
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 76.62,
-          "2.5": 53.46,
-          "3.5": 31.93,
-          "4.5": 15.95,
-          "5.5": 6.68,
-          "6.5": 2.29
-        }
-      },
-      "olasiliklar": {
-        "1.5": 76.62,
-        "2.5": 53.46,
-        "3.5": 31.93,
-        "4.5": 15.95,
-        "5.5": 6.68,
-        "6.5": 2.29
-      }
-    },
-    {
-      "id": "eng.2|401879661",
-      "lig": "eng.2",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "Middlesbrough",
-      "deplasman": "Preston North End",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 264,
-      "ev_gecmis_mac": 11,
-      "dep_gecmis_mac": 11,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 75.76,
-          "2.5": 53.79,
-          "3.5": 33.71,
-          "4.5": 17.05,
-          "5.5": 6.82,
-          "6.5": 1.89
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.0261,
-          "lig_ortalama": 2.856060606060606,
-          "takim_ortalama": 2.9
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 78.14,
-          "2.5": 55.66,
-          "3.5": 34.06,
-          "4.5": 17.5,
-          "5.5": 7.58,
-          "6.5": 2.73
-        }
-      },
-      "olasiliklar": {
-        "1.5": 78.14,
-        "2.5": 55.66,
-        "3.5": 34.06,
-        "4.5": 17.5,
-        "5.5": 7.58,
-        "6.5": 2.73
-      }
-    },
-    {
-      "id": "eng.2|401879659",
-      "lig": "eng.2",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "Norwich City",
-      "deplasman": "Lincoln City",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 264,
-      "ev_gecmis_mac": 11,
-      "dep_gecmis_mac": 11,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 75.76,
-          "2.5": 53.79,
-          "3.5": 33.71,
-          "4.5": 17.05,
-          "5.5": 6.82,
-          "6.5": 1.89
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.0926,
-          "lig_ortalama": 2.856060606060606,
-          "takim_ortalama": 2.7
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 76.76,
-          "2.5": 53.65,
-          "3.5": 32.11,
-          "4.5": 16.07,
-          "5.5": 6.75,
-          "6.5": 2.32
-        }
-      },
-      "olasiliklar": {
-        "1.5": 76.76,
-        "2.5": 53.65,
-        "3.5": 32.11,
-        "4.5": 16.07,
-        "5.5": 6.75,
-        "6.5": 2.32
-      }
-    },
-    {
-      "id": "eng.2|401879658",
-      "lig": "eng.2",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "Southampton",
-      "deplasman": "Cardiff City",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 264,
-      "ev_gecmis_mac": 11,
-      "dep_gecmis_mac": 11,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 75.76,
-          "2.5": 53.79,
-          "3.5": 33.71,
-          "4.5": 17.05,
-          "5.5": 6.82,
-          "6.5": 1.89
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.3229,
-          "lig_ortalama": 2.856060606060606,
-          "takim_ortalama": 3.4
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 78.14,
-          "2.5": 55.66,
-          "3.5": 34.06,
-          "4.5": 17.5,
-          "5.5": 7.58,
-          "6.5": 2.73
-        }
-      },
-      "olasiliklar": {
-        "1.5": 78.14,
-        "2.5": 55.66,
-        "3.5": 34.06,
-        "4.5": 17.5,
-        "5.5": 7.58,
-        "6.5": 2.73
-      }
-    },
-    {
-      "id": "eng.2|401879657",
-      "lig": "eng.2",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "Swansea City",
-      "deplasman": "Charlton Athletic",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 264,
-      "ev_gecmis_mac": 11,
-      "dep_gecmis_mac": 11,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 75.76,
-          "2.5": 53.79,
-          "3.5": 33.71,
-          "4.5": 17.05,
-          "5.5": 6.82,
-          "6.5": 1.89
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.2113,
-          "lig_ortalama": 2.856060606060606,
-          "takim_ortalama": 2.5
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 76.49,
-          "2.5": 53.27,
-          "3.5": 31.75,
-          "4.5": 15.83,
-          "5.5": 6.61,
-          "6.5": 2.26
-        }
-      },
-      "olasiliklar": {
-        "1.5": 76.49,
-        "2.5": 53.27,
-        "3.5": 31.75,
-        "4.5": 15.83,
-        "5.5": 6.61,
-        "6.5": 2.26
-      }
-    },
-    {
-      "id": "eng.2|401880562",
-      "lig": "eng.2",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "Watford",
-      "deplasman": "Queens Park Rangers",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 264,
-      "ev_gecmis_mac": 11,
-      "dep_gecmis_mac": 11,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 75.76,
-          "2.5": 53.79,
-          "3.5": 33.71,
-          "4.5": 17.05,
-          "5.5": 6.82,
-          "6.5": 1.89
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.5081,
-          "lig_ortalama": 2.856060606060606,
-          "takim_ortalama": 2
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 75.29,
-          "2.5": 51.69,
-          "3.5": 30.37,
-          "4.5": 14.91,
-          "5.5": 6.13,
-          "6.5": 2.04
-        }
-      },
-      "olasiliklar": {
-        "1.5": 75.29,
-        "2.5": 51.69,
-        "3.5": 30.37,
-        "4.5": 14.91,
-        "5.5": 6.13,
-        "6.5": 2.04
-      }
-    },
-    {
-      "id": "eng.2|401880563",
-      "lig": "eng.2",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "West Bromwich Albion",
-      "deplasman": "Stoke City",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 264,
-      "ev_gecmis_mac": 11,
-      "dep_gecmis_mac": 11,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 75.76,
-          "2.5": 53.79,
-          "3.5": 33.71,
-          "4.5": 17.05,
-          "5.5": 6.82,
-          "6.5": 1.89
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.0261,
-          "lig_ortalama": 2.856060606060606,
-          "takim_ortalama": 2.9
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 76.62,
-          "2.5": 53.46,
-          "3.5": 31.93,
-          "4.5": 15.95,
-          "5.5": 6.68,
-          "6.5": 2.29
-        }
-      },
-      "olasiliklar": {
-        "1.5": 76.62,
-        "2.5": 53.46,
-        "3.5": 31.93,
-        "4.5": 15.95,
-        "5.5": 6.68,
-        "6.5": 2.29
-      }
-    },
-    {
-      "id": "eng.2|401880564",
-      "lig": "eng.2",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "Wrexham",
-      "deplasman": "Bolton Wanderers",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 264,
-      "ev_gecmis_mac": 11,
-      "dep_gecmis_mac": 11,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 75.76,
-          "2.5": 53.79,
-          "3.5": 33.71,
-          "4.5": 17.05,
-          "5.5": 6.82,
-          "6.5": 1.89
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.2041,
-          "lig_ortalama": 2.856060606060606,
-          "takim_ortalama": 3.2
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 78.14,
-          "2.5": 55.66,
-          "3.5": 34.06,
-          "4.5": 17.5,
-          "5.5": 7.58,
-          "6.5": 2.73
-        }
-      },
-      "olasiliklar": {
-        "1.5": 78.14,
-        "2.5": 55.66,
-        "3.5": 34.06,
-        "4.5": 17.5,
-        "5.5": 7.58,
-        "6.5": 2.73
-      }
-    },
-    {
-      "id": "eng.2|401879663",
-      "lig": "eng.2",
-      "tarih": "2027-01-01T17:30:00+00:00",
-      "ev_sahibi": "Burnley",
-      "deplasman": "Sheffield United",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 264,
-      "ev_gecmis_mac": 11,
-      "dep_gecmis_mac": 11,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 75.76,
-          "2.5": 53.79,
-          "3.5": 33.71,
-          "4.5": 17.05,
-          "5.5": 6.82,
-          "6.5": 1.89
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.0854,
-          "lig_ortalama": 2.856060606060606,
-          "takim_ortalama": 3
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 77.42,
-          "2.5": 54.58,
-          "3.5": 32.99,
-          "4.5": 16.7,
-          "5.5": 7.11,
-          "6.5": 2.49
-        }
-      },
-      "olasiliklar": {
-        "1.5": 77.42,
-        "2.5": 54.58,
-        "3.5": 32.99,
-        "4.5": 16.7,
-        "5.5": 7.11,
-        "6.5": 2.49
-      }
-    },
-    {
-      "id": "eng.3|401880025",
-      "lig": "eng.3",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "AFC Wimbledon",
-      "deplasman": "Peterborough United",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 232,
-      "ev_gecmis_mac": 9,
-      "dep_gecmis_mac": 10,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 78.88,
-          "2.5": 51.29,
-          "3.5": 29.31,
-          "4.5": 14.66,
-          "5.5": 5.6,
-          "6.5": 3.45
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.3475,
-          "lig_ortalama": 2.7801724137931036,
-          "takim_ortalama": 2.2
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 75.7,
-          "2.5": 50.01,
-          "3.5": 28.13,
-          "4.5": 13.59,
-          "5.5": 5.44,
-          "6.5": 2.43
-        }
-      },
-      "olasiliklar": {
-        "1.5": 75.7,
-        "2.5": 50.01,
-        "3.5": 28.13,
-        "4.5": 13.59,
-        "5.5": 5.44,
-        "6.5": 2.43
-      }
-    },
-    {
-      "id": "eng.3|401880024",
-      "lig": "eng.3",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "Barnsley",
-      "deplasman": "Notts County",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 232,
-      "ev_gecmis_mac": 10,
-      "dep_gecmis_mac": 9,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 78.88,
-          "2.5": 51.29,
-          "3.5": 29.31,
-          "4.5": 14.66,
-          "5.5": 5.6,
-          "6.5": 3.45
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.1916,
-          "lig_ortalama": 2.7801724137931036,
-          "takim_ortalama": 3.1
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 77.57,
-          "2.5": 52.5,
-          "3.5": 30.35,
-          "4.5": 15.08,
-          "5.5": 6.23,
-          "6.5": 2.79
-        }
-      },
-      "olasiliklar": {
-        "1.5": 77.57,
-        "2.5": 52.5,
-        "3.5": 30.35,
-        "4.5": 15.08,
-        "5.5": 6.23,
-        "6.5": 2.79
-      }
-    },
-    {
-      "id": "eng.3|401880023",
-      "lig": "eng.3",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "Blackpool",
-      "deplasman": "Doncaster Rovers",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 232,
-      "ev_gecmis_mac": 10,
-      "dep_gecmis_mac": 10,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 78.88,
-          "2.5": 51.29,
-          "3.5": 29.31,
-          "4.5": 14.66,
-          "5.5": 5.6,
-          "6.5": 3.45
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.048,
-          "lig_ortalama": 2.7801724137931036,
-          "takim_ortalama": 2.7
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 78.19,
-          "2.5": 53.39,
-          "3.5": 31.21,
-          "4.5": 15.69,
-          "5.5": 6.59,
-          "6.5": 2.96
-        }
-      },
-      "olasiliklar": {
-        "1.5": 78.19,
-        "2.5": 53.39,
-        "3.5": 31.21,
-        "4.5": 15.69,
-        "5.5": 6.59,
-        "6.5": 2.96
-      }
-    },
-    {
-      "id": "eng.3|401880022",
-      "lig": "eng.3",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "Bromley",
-      "deplasman": "Stevenage",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 232,
-      "ev_gecmis_mac": 9,
-      "dep_gecmis_mac": 9,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 78.88,
-          "2.5": 51.29,
-          "3.5": 29.31,
-          "4.5": 14.66,
-          "5.5": 5.6,
-          "6.5": 3.45
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.3475,
-          "lig_ortalama": 2.7801724137931036,
-          "takim_ortalama": 2.2
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 76.52,
-          "2.5": 51.06,
-          "3.5": 29.04,
-          "4.5": 14.18,
-          "5.5": 5.74,
-          "6.5": 2.57
-        }
-      },
-      "olasiliklar": {
-        "1.5": 76.52,
-        "2.5": 51.06,
-        "3.5": 29.04,
-        "4.5": 14.18,
-        "5.5": 5.74,
-        "6.5": 2.57
-      }
-    },
-    {
-      "id": "eng.3|401880020",
-      "lig": "eng.3",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "Leyton Orient",
-      "deplasman": "Oxford United",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 232,
-      "ev_gecmis_mac": 10,
-      "dep_gecmis_mac": 10,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 78.88,
-          "2.5": 51.29,
-          "3.5": 29.31,
-          "4.5": 14.66,
-          "5.5": 5.6,
-          "6.5": 3.45
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.1678,
-          "lig_ortalama": 2.7801724137931036,
-          "takim_ortalama": 2.5
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 77.08,
-          "2.5": 51.82,
-          "3.5": 29.72,
-          "4.5": 14.64,
-          "5.5": 5.99,
-          "6.5": 2.68
-        }
-      },
-      "olasiliklar": {
-        "1.5": 77.08,
-        "2.5": 51.82,
-        "3.5": 29.72,
-        "4.5": 14.64,
-        "5.5": 5.99,
-        "6.5": 2.68
-      }
-    },
-    {
-      "id": "eng.3|401880018",
-      "lig": "eng.3",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "Reading",
-      "deplasman": "Milton Keynes Dons",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 232,
-      "ev_gecmis_mac": 10,
-      "dep_gecmis_mac": 10,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 78.88,
-          "2.5": 51.29,
-          "3.5": 29.31,
-          "4.5": 14.66,
-          "5.5": 5.6,
-          "6.5": 3.45
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.2277,
-          "lig_ortalama": 2.7801724137931036,
-          "takim_ortalama": 2.4
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 76.63,
-          "2.5": 51.21,
-          "3.5": 29.17,
-          "4.5": 14.27,
-          "5.5": 5.79,
-          "6.5": 2.59
-        }
-      },
-      "olasiliklar": {
-        "1.5": 76.63,
-        "2.5": 51.21,
-        "3.5": 29.17,
-        "4.5": 14.27,
-        "5.5": 5.79,
-        "6.5": 2.59
-      }
-    },
-    {
-      "id": "eng.3|401880017",
-      "lig": "eng.3",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "Sheffield Wednesday",
-      "deplasman": "Huddersfield Town",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 232,
-      "ev_gecmis_mac": 10,
-      "dep_gecmis_mac": 9,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 78.88,
-          "2.5": 51.29,
-          "3.5": 29.31,
-          "4.5": 14.66,
-          "5.5": 5.6,
-          "6.5": 3.45
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.4911,
-          "lig_ortalama": 2.7801724137931036,
-          "takim_ortalama": 3.6
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 78.57,
-          "2.5": 53.95,
-          "3.5": 31.76,
-          "4.5": 16.11,
-          "5.5": 6.84,
-          "6.5": 3.08
-        }
-      },
-      "olasiliklar": {
-        "1.5": 78.57,
-        "2.5": 53.95,
-        "3.5": 31.76,
-        "4.5": 16.11,
-        "5.5": 6.84,
-        "6.5": 3.08
-      }
-    },
-    {
-      "id": "eng.3|401880015",
-      "lig": "eng.3",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "Wigan Athletic",
-      "deplasman": "Bradford City",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 232,
-      "ev_gecmis_mac": 10,
-      "dep_gecmis_mac": 9,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 78.88,
-          "2.5": 51.29,
-          "3.5": 29.31,
-          "4.5": 14.66,
-          "5.5": 5.6,
-          "6.5": 3.45
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.647,
-          "lig_ortalama": 2.7801724137931036,
-          "takim_ortalama": 1.7
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 74.81,
-          "2.5": 48.92,
-          "3.5": 27.24,
-          "4.5": 13.04,
-          "5.5": 5.17,
-          "6.5": 2.32
-        }
-      },
-      "olasiliklar": {
-        "1.5": 74.81,
-        "2.5": 48.92,
-        "3.5": 27.24,
-        "4.5": 13.04,
-        "5.5": 5.17,
-        "6.5": 2.32
-      }
-    },
-    {
-      "id": "eng.3|401880014",
-      "lig": "eng.3",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "Wycombe Wanderers",
-      "deplasman": "Leicester City",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 232,
-      "ev_gecmis_mac": 9,
-      "dep_gecmis_mac": 10,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 78.88,
-          "2.5": 51.29,
-          "3.5": 29.31,
-          "4.5": 14.66,
-          "5.5": 5.6,
-          "6.5": 3.45
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.2277,
-          "lig_ortalama": 2.7801724137931036,
-          "takim_ortalama": 2.4
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 78.07,
-          "2.5": 53.22,
-          "3.5": 31.04,
-          "4.5": 15.57,
-          "5.5": 6.52,
-          "6.5": 2.93
-        }
-      },
-      "olasiliklar": {
-        "1.5": 78.07,
-        "2.5": 53.22,
-        "3.5": 31.04,
-        "4.5": 15.57,
-        "5.5": 6.52,
-        "6.5": 2.93
-      }
-    },
-    {
-      "id": "eng.4|401880676",
-      "lig": "eng.4",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "Accrington Stanley",
-      "deplasman": "Shrewsbury Town",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 238,
-      "ev_gecmis_mac": 10,
-      "dep_gecmis_mac": 10,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 76.47,
-          "2.5": 49.16,
-          "3.5": 31.09,
-          "4.5": 15.55,
-          "5.5": 5.88,
-          "6.5": 0.42
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.4871,
-          "lig_ortalama": 2.7142857142857144,
-          "takim_ortalama": 3.5
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 77.23,
-          "2.5": 52.48,
-          "3.5": 31.63,
-          "4.5": 15.88,
-          "5.5": 6.63,
-          "6.5": 1.93
-        }
-      },
-      "olasiliklar": {
-        "1.5": 77.23,
-        "2.5": 52.48,
-        "3.5": 31.63,
-        "4.5": 15.88,
-        "5.5": 6.63,
-        "6.5": 1.93
-      }
-    },
-    {
-      "id": "eng.4|401880675",
-      "lig": "eng.4",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "Colchester United",
-      "deplasman": "Rotherham United",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 238,
-      "ev_gecmis_mac": 10,
-      "dep_gecmis_mac": 10,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 76.47,
-          "2.5": 49.16,
-          "3.5": 31.09,
-          "4.5": 15.55,
-          "5.5": 5.88,
-          "6.5": 0.42
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.0531,
-          "lig_ortalama": 2.7142857142857144,
-          "takim_ortalama": 2.8
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 74.43,
-          "2.5": 48.65,
-          "3.5": 28.13,
-          "4.5": 13.48,
-          "5.5": 5.31,
-          "6.5": 1.32
-        }
-      },
-      "olasiliklar": {
-        "1.5": 74.43,
-        "2.5": 48.65,
-        "3.5": 28.13,
-        "4.5": 13.48,
-        "5.5": 5.31,
-        "6.5": 1.32
-      }
-    },
-    {
-      "id": "eng.4|401880674",
-      "lig": "eng.4",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "Crewe Alexandra",
-      "deplasman": "Oldham Athletic",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 238,
-      "ev_gecmis_mac": 10,
-      "dep_gecmis_mac": 10,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 76.47,
-          "2.5": 49.16,
-          "3.5": 31.09,
-          "4.5": 15.55,
-          "5.5": 5.88,
-          "6.5": 0.42
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.0709,
-          "lig_ortalama": 2.7142857142857144,
-          "takim_ortalama": 2.6
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 75.71,
-          "2.5": 50.32,
-          "3.5": 29.58,
-          "4.5": 14.43,
-          "5.5": 5.8,
-          "6.5": 1.54
-        }
-      },
-      "olasiliklar": {
-        "1.5": 75.71,
-        "2.5": 50.32,
-        "3.5": 29.58,
-        "4.5": 14.43,
-        "5.5": 5.8,
-        "6.5": 1.54
-      }
-    },
-    {
-      "id": "eng.4|401880672",
-      "lig": "eng.4",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "Grimsby Town",
-      "deplasman": "Tranmere Rovers",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 238,
-      "ev_gecmis_mac": 10,
-      "dep_gecmis_mac": 10,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 76.47,
-          "2.5": 49.16,
-          "3.5": 31.09,
-          "4.5": 15.55,
-          "5.5": 5.88,
-          "6.5": 0.42
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.1329,
-          "lig_ortalama": 2.7142857142857144,
-          "takim_ortalama": 2.5
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 75.25,
-          "2.5": 49.7,
-          "3.5": 29.03,
-          "4.5": 14.06,
-          "5.5": 5.6,
-          "6.5": 1.45
-        }
-      },
-      "olasiliklar": {
-        "1.5": 75.25,
-        "2.5": 49.7,
-        "3.5": 29.03,
-        "4.5": 14.06,
-        "5.5": 5.6,
-        "6.5": 1.45
-      }
-    },
-    {
-      "id": "eng.4|401880671",
-      "lig": "eng.4",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "Newport County",
-      "deplasman": "Barnet",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 238,
-      "ev_gecmis_mac": 10,
-      "dep_gecmis_mac": 9,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 76.47,
-          "2.5": 49.16,
-          "3.5": 31.09,
-          "4.5": 15.55,
-          "5.5": 5.88,
-          "6.5": 0.42
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.3189,
-          "lig_ortalama": 2.7142857142857144,
-          "takim_ortalama": 2.2
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 75.37,
-          "2.5": 49.87,
-          "3.5": 29.18,
-          "4.5": 14.16,
-          "5.5": 5.66,
-          "6.5": 1.47
-        }
-      },
-      "olasiliklar": {
-        "1.5": 75.37,
-        "2.5": 49.87,
-        "3.5": 29.18,
-        "4.5": 14.16,
-        "5.5": 5.66,
-        "6.5": 1.47
-      }
-    },
-    {
-      "id": "eng.4|401880669",
-      "lig": "eng.4",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "Port Vale",
-      "deplasman": "Fleetwood Town",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 238,
-      "ev_gecmis_mac": 10,
-      "dep_gecmis_mac": 10,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 76.47,
-          "2.5": 49.16,
-          "3.5": 31.09,
-          "4.5": 15.55,
-          "5.5": 5.88,
-          "6.5": 0.42
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.1771,
-          "lig_ortalama": 2.7142857142857144,
-          "takim_ortalama": 3
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 76.0,
-          "2.5": 50.72,
-          "3.5": 29.95,
-          "4.5": 14.68,
-          "5.5": 5.94,
-          "6.5": 1.6
-        }
-      },
-      "olasiliklar": {
-        "1.5": 76.0,
-        "2.5": 50.72,
-        "3.5": 29.95,
-        "4.5": 14.68,
-        "5.5": 5.94,
-        "6.5": 1.6
-      }
-    },
-    {
-      "id": "eng.4|401880668",
-      "lig": "eng.4",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "Rochdale",
-      "deplasman": "Chesterfield",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 238,
-      "ev_gecmis_mac": 10,
-      "dep_gecmis_mac": 10,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 76.47,
-          "2.5": 49.16,
-          "3.5": 31.09,
-          "4.5": 15.55,
-          "5.5": 5.88,
-          "6.5": 0.42
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.0709,
-          "lig_ortalama": 2.7142857142857144,
-          "takim_ortalama": 2.6
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 75.86,
-          "2.5": 50.52,
-          "3.5": 29.77,
-          "4.5": 14.55,
-          "5.5": 5.87,
-          "6.5": 1.57
-        }
-      },
-      "olasiliklar": {
-        "1.5": 75.86,
-        "2.5": 50.52,
-        "3.5": 29.77,
-        "4.5": 14.55,
-        "5.5": 5.87,
-        "6.5": 1.57
-      }
-    },
-    {
-      "id": "eng.4|401880667",
-      "lig": "eng.4",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "Swindon Town",
-      "deplasman": "Crawley Town",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 238,
-      "ev_gecmis_mac": 10,
-      "dep_gecmis_mac": 9,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 76.47,
-          "2.5": 49.16,
-          "3.5": 31.09,
-          "4.5": 15.55,
-          "5.5": 5.88,
-          "6.5": 0.42
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": -0.1949,
-          "lig_ortalama": 2.7142857142857144,
-          "takim_ortalama": 2.4
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 75.35,
-          "2.5": 49.83,
-          "3.5": 29.15,
-          "4.5": 14.14,
-          "5.5": 5.65,
-          "6.5": 1.47
-        }
-      },
-      "olasiliklar": {
-        "1.5": 75.35,
-        "2.5": 49.83,
-        "3.5": 29.15,
-        "4.5": 14.14,
-        "5.5": 5.65,
-        "6.5": 1.47
-      }
-    },
-    {
-      "id": "eng.4|401880666",
-      "lig": "eng.4",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "Walsall",
-      "deplasman": "Cheltenham Town",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 238,
-      "ev_gecmis_mac": 9,
-      "dep_gecmis_mac": 10,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 76.47,
-          "2.5": 49.16,
-          "3.5": 31.09,
-          "4.5": 15.55,
-          "5.5": 5.88,
-          "6.5": 0.42
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.0531,
-          "lig_ortalama": 2.7142857142857144,
-          "takim_ortalama": 2.8
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 76.27,
-          "2.5": 51.09,
-          "3.5": 30.29,
-          "4.5": 14.92,
-          "5.5": 6.07,
-          "6.5": 1.66
-        }
-      },
-      "olasiliklar": {
-        "1.5": 76.27,
-        "2.5": 51.09,
-        "3.5": 30.29,
-        "4.5": 14.92,
-        "5.5": 6.07,
-        "6.5": 1.66
-      }
-    },
-    {
-      "id": "eng.4|401880665",
-      "lig": "eng.4",
-      "tarih": "2027-01-01T15:00:00+00:00",
-      "ev_sahibi": "York City",
-      "deplasman": "Salford City",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 238,
-      "ev_gecmis_mac": 10,
-      "dep_gecmis_mac": 10,
-      "motorlar": {
-        "PUSULA X": {
-          "1.5": 76.47,
-          "2.5": 49.16,
-          "3.5": 31.09,
-          "4.5": 15.55,
-          "5.5": 5.88,
-          "6.5": 0.42
-        },
-        "ATLAS X": null,
-        "RADAR X": {
-          "sapma": 0.1151,
-          "lig_ortalama": 2.7142857142857144,
-          "takim_ortalama": 2.9
-        },
-        "TEMPO X": null,
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 76.57,
-          "2.5": 51.52,
-          "3.5": 30.69,
-          "4.5": 15.2,
-          "5.5": 6.23,
-          "6.5": 1.74
-        }
-      },
-      "olasiliklar": {
-        "1.5": 76.57,
-        "2.5": 51.52,
-        "3.5": 30.69,
-        "4.5": 15.2,
-        "5.5": 6.23,
-        "6.5": 1.74
-      }
-    },
-    {
-      "id": "ksa.1|401900845",
-      "lig": "ksa.1",
-      "tarih": "2027-01-01T12:50:00+00:00",
-      "ev_sahibi": "Abha",
-      "deplasman": "Al Fateh",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 46,
-      "ev_gecmis_mac": 3,
-      "dep_gecmis_mac": 3,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": null,
-        "TEMPO X": {
-          "1.5": 81.48,
-          "2.5": 60.97,
-          "3.5": 39.85,
-          "4.5": 22.99,
-          "5.5": 11.86,
-          "6.5": 5.54
-        },
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 80.96,
-          "2.5": 62.01,
-          "3.5": 41.66,
-          "4.5": 19.1,
-          "5.5": 12.45,
-          "6.5": 6.03
-        }
-      },
-      "olasiliklar": {
-        "1.5": 80.96,
-        "2.5": 62.01,
-        "3.5": 41.66,
-        "4.5": 19.1,
-        "5.5": 12.45,
-        "6.5": 6.03
-      }
-    },
-    {
-      "id": "ksa.1|401900838",
-      "lig": "ksa.1",
-      "tarih": "2027-01-01T14:00:00+00:00",
-      "ev_sahibi": "Neom SC",
-      "deplasman": "Al Ahli",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 46,
-      "ev_gecmis_mac": 2,
-      "dep_gecmis_mac": 1,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": null,
-        "TEMPO X": {
-          "1.5": 81.48,
-          "2.5": 60.97,
-          "3.5": 39.85,
-          "4.5": 22.99,
-          "5.5": 11.86,
-          "6.5": 5.54
-        },
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 80.96,
-          "2.5": 62.01,
-          "3.5": 41.66,
-          "4.5": 19.1,
-          "5.5": 12.45,
-          "6.5": 6.03
-        }
-      },
-      "olasiliklar": {
-        "1.5": 80.96,
-        "2.5": 62.01,
-        "3.5": 41.66,
-        "4.5": 19.1,
-        "5.5": 12.45,
-        "6.5": 6.03
-      }
-    },
-    {
-      "id": "ksa.1|401900840",
-      "lig": "ksa.1",
-      "tarih": "2027-01-01T16:30:00+00:00",
-      "ev_sahibi": "Al Nassr",
-      "deplasman": "Al Hilal",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
-      "durum": "DENEYSEL",
-      "lig_gecmis_mac": 46,
-      "ev_gecmis_mac": 2,
-      "dep_gecmis_mac": 3,
-      "motorlar": {
-        "PUSULA X": null,
-        "ATLAS X": null,
-        "RADAR X": null,
-        "TEMPO X": {
-          "1.5": 81.48,
-          "2.5": 60.97,
-          "3.5": 39.85,
-          "4.5": 22.99,
-          "5.5": 11.86,
-          "6.5": 5.54
-        },
-        "MATRIX X": null,
-        "MERSIN": {
-          "1.5": 80.96,
-          "2.5": 62.01,
-          "3.5": 41.66,
-          "4.5": 19.1,
-          "5.5": 12.45,
-          "6.5": 6.03
-        }
-      },
-      "olasiliklar": {
-        "1.5": 80.96,
-        "2.5": 62.01,
-        "3.5": 41.66,
-        "4.5": 19.1,
-        "5.5": 12.45,
-        "6.5": 6.03
-      }
-    },
-    {
       "id": "aus.1|401892107",
       "lig": "aus.1",
       "tarih": "2027-01-02T04:00:00+00:00",
       "ev_sahibi": "Wellington Phoenix",
       "deplasman": "Newcastle Jets",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 41,
+      "lig_gecmis_mac": 42,
       "ev_gecmis_mac": 3,
       "dep_gecmis_mac": 4,
       "motorlar": {
@@ -1715,21 +72,21 @@
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 73.62,
-          "2.5": 56.33,
-          "3.5": 30.51,
-          "4.5": 17.28,
-          "5.5": 9.27,
-          "6.5": 4.48
+          "1.5": 74.18,
+          "2.5": 56.97,
+          "3.5": 30.19,
+          "4.5": 17.01,
+          "5.5": 9.05,
+          "6.5": 4.33
         }
       },
       "olasiliklar": {
-        "1.5": 73.62,
-        "2.5": 56.33,
-        "3.5": 30.51,
-        "4.5": 17.28,
-        "5.5": 9.27,
-        "6.5": 4.48
+        "1.5": 74.18,
+        "2.5": 56.97,
+        "3.5": 30.19,
+        "4.5": 17.01,
+        "5.5": 9.05,
+        "6.5": 4.33
       }
     },
     {
@@ -1738,9 +95,9 @@
       "tarih": "2027-01-02T08:40:00+00:00",
       "ev_sahibi": "Sydney FC",
       "deplasman": "Brisbane Roar FC",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 41,
+      "lig_gecmis_mac": 42,
       "ev_gecmis_mac": 4,
       "dep_gecmis_mac": 3,
       "motorlar": {
@@ -1750,21 +107,21 @@
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 73.62,
-          "2.5": 56.33,
-          "3.5": 30.51,
-          "4.5": 17.28,
-          "5.5": 9.27,
-          "6.5": 4.48
+          "1.5": 74.18,
+          "2.5": 56.97,
+          "3.5": 30.19,
+          "4.5": 17.01,
+          "5.5": 9.05,
+          "6.5": 4.33
         }
       },
       "olasiliklar": {
-        "1.5": 73.62,
-        "2.5": 56.33,
-        "3.5": 30.51,
-        "4.5": 17.28,
-        "5.5": 9.27,
-        "6.5": 4.48
+        "1.5": 74.18,
+        "2.5": 56.97,
+        "3.5": 30.19,
+        "4.5": 17.01,
+        "5.5": 9.05,
+        "6.5": 4.33
       }
     },
     {
@@ -1773,7 +130,7 @@
       "tarih": "2027-01-02T05:50:00+00:00",
       "ev_sahibi": "Sydney FC",
       "deplasman": "Brisbane Roar",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "YETERSIZ_VERI",
       "lig_gecmis_mac": 0,
       "ev_gecmis_mac": 0,
@@ -1794,7 +151,7 @@
       "tarih": "2027-01-02T06:00:00+00:00",
       "ev_sahibi": "Canberra United",
       "deplasman": "Melbourne Victory",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "YETERSIZ_VERI",
       "lig_gecmis_mac": 0,
       "ev_gecmis_mac": 0,
@@ -1815,7 +172,7 @@
       "tarih": "2027-01-02T07:00:00+00:00",
       "ev_sahibi": "Western Sydney",
       "deplasman": "Adelaide United",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "YETERSIZ_VERI",
       "lig_gecmis_mac": 0,
       "ev_gecmis_mac": 0,
@@ -1836,7 +193,7 @@
       "tarih": "2027-01-02T12:30:00+00:00",
       "ev_sahibi": "Brighton & Hove Albion",
       "deplasman": "Manchester United",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 170,
       "ev_gecmis_mac": 7,
@@ -1882,7 +239,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Arsenal",
       "deplasman": "Ipswich Town",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 170,
       "ev_gecmis_mac": 7,
@@ -1928,7 +285,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Brentford",
       "deplasman": "Crystal Palace",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 170,
       "ev_gecmis_mac": 8,
@@ -1974,7 +331,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Liverpool",
       "deplasman": "Coventry City",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 170,
       "ev_gecmis_mac": 9,
@@ -2020,7 +377,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Nottingham Forest",
       "deplasman": "Fulham",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 170,
       "ev_gecmis_mac": 7,
@@ -2066,7 +423,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Sunderland",
       "deplasman": "Hull City",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 170,
       "ev_gecmis_mac": 8,
@@ -2112,7 +469,7 @@
       "tarih": "2027-01-02T17:30:00+00:00",
       "ev_sahibi": "AFC Bournemouth",
       "deplasman": "Aston Villa",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 170,
       "ev_gecmis_mac": 9,
@@ -2158,7 +515,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Cambridge United",
       "deplasman": "Mansfield Town",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 232,
       "ev_gecmis_mac": 10,
@@ -2204,7 +561,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Plymouth Argyle",
       "deplasman": "Luton Town",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 232,
       "ev_gecmis_mac": 10,
@@ -2250,7 +607,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Stockport County",
       "deplasman": "Burton Albion",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 232,
       "ev_gecmis_mac": 10,
@@ -2296,7 +653,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Gillingham",
       "deplasman": "Exeter City",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 238,
       "ev_gecmis_mac": 10,
@@ -2342,7 +699,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Northampton Town",
       "deplasman": "Bristol Rovers",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 238,
       "ev_gecmis_mac": 10,
@@ -2388,7 +745,7 @@
       "tarih": "2027-01-02T13:00:00+00:00",
       "ev_sahibi": "Wealdstone",
       "deplasman": "Aldershot Town",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 254,
       "ev_gecmis_mac": 11,
@@ -2434,7 +791,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "AFC Fylde",
       "deplasman": "Boreham Wood",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 254,
       "ev_gecmis_mac": 11,
@@ -2480,7 +837,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "AFC Hornchurch",
       "deplasman": "Hartlepool United",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 254,
       "ev_gecmis_mac": 11,
@@ -2526,7 +883,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Altrincham",
       "deplasman": "Yeovil Town",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 254,
       "ev_gecmis_mac": 11,
@@ -2572,7 +929,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Boston United",
       "deplasman": "Eastleigh",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 254,
       "ev_gecmis_mac": 11,
@@ -2618,7 +975,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Carlisle United",
       "deplasman": "Solihull Moors",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 254,
       "ev_gecmis_mac": 11,
@@ -2664,7 +1021,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "FC Halifax Town",
       "deplasman": "Southend United",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 254,
       "ev_gecmis_mac": 10,
@@ -2710,7 +1067,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Forest Green Rovers",
       "deplasman": "Barrow",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 254,
       "ev_gecmis_mac": 11,
@@ -2756,7 +1113,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Sutton United",
       "deplasman": "Harrogate Town",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 254,
       "ev_gecmis_mac": 10,
@@ -2802,7 +1159,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Tamworth",
       "deplasman": "Gateshead",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 254,
       "ev_gecmis_mac": 11,
@@ -2848,7 +1205,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Woking",
       "deplasman": "Scunthorpe United",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 254,
       "ev_gecmis_mac": 10,
@@ -2894,7 +1251,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Worthing",
       "deplasman": "Kidderminster Harriers",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 254,
       "ev_gecmis_mac": 11,
@@ -2940,7 +1297,7 @@
       "tarih": "2027-01-02T13:00:00+00:00",
       "ev_sahibi": "Rayo Vallecano",
       "deplasman": "Atlético Madrid",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 154,
       "ev_gecmis_mac": 8,
@@ -2986,7 +1343,7 @@
       "tarih": "2027-01-02T15:15:00+00:00",
       "ev_sahibi": "Levante",
       "deplasman": "Valencia",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 154,
       "ev_gecmis_mac": 8,
@@ -3032,7 +1389,7 @@
       "tarih": "2027-01-02T17:30:00+00:00",
       "ev_sahibi": "Real Sociedad",
       "deplasman": "Osasuna",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 154,
       "ev_gecmis_mac": 9,
@@ -3078,7 +1435,7 @@
       "tarih": "2027-01-02T20:00:00+00:00",
       "ev_sahibi": "Espanyol",
       "deplasman": "Barcelona",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 154,
       "ev_gecmis_mac": 6,
@@ -3124,7 +1481,7 @@
       "tarih": "2027-01-02T13:00:00+00:00",
       "ev_sahibi": "Eibar",
       "deplasman": "Real Sociedad II",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 187,
       "ev_gecmis_mac": 7,
@@ -3170,7 +1527,7 @@
       "tarih": "2027-01-02T15:15:00+00:00",
       "ev_sahibi": "Girona",
       "deplasman": "CD Sabadell",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 187,
       "ev_gecmis_mac": 9,
@@ -3216,7 +1573,7 @@
       "tarih": "2027-01-02T17:30:00+00:00",
       "ev_sahibi": "Real Valladolid",
       "deplasman": "Burgos",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 187,
       "ev_gecmis_mac": 9,
@@ -3262,7 +1619,7 @@
       "tarih": "2027-01-02T20:00:00+00:00",
       "ev_sahibi": "Granada",
       "deplasman": "Almería",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 187,
       "ev_gecmis_mac": 8,
@@ -3308,7 +1665,7 @@
       "tarih": "2027-01-02T16:00:00+00:00",
       "ev_sahibi": "Brest",
       "deplasman": "Marseille",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 117,
       "ev_gecmis_mac": 7,
@@ -3347,7 +1704,7 @@
       "tarih": "2027-01-02T20:00:00+00:00",
       "ev_sahibi": "AS Monaco",
       "deplasman": "Nice",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 117,
       "ev_gecmis_mac": 6,
@@ -3386,7 +1743,7 @@
       "tarih": "2027-01-02T20:00:00+00:00",
       "ev_sahibi": "Lorient",
       "deplasman": "AJ Auxerre",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 117,
       "ev_gecmis_mac": 7,
@@ -3425,7 +1782,7 @@
       "tarih": "2027-01-02T20:00:00+00:00",
       "ev_sahibi": "Toulouse",
       "deplasman": "Angers",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 117,
       "ev_gecmis_mac": 6,
@@ -3464,7 +1821,7 @@
       "tarih": "2027-01-02T20:00:00+00:00",
       "ev_sahibi": "Troyes",
       "deplasman": "Stade Rennais",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 117,
       "ev_gecmis_mac": 6,
@@ -3503,7 +1860,7 @@
       "tarih": "2027-01-02T18:00:00+00:00",
       "ev_sahibi": "Clermont Foot",
       "deplasman": "Pau",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 108,
       "ev_gecmis_mac": 6,
@@ -3542,7 +1899,7 @@
       "tarih": "2027-01-02T18:00:00+00:00",
       "ev_sahibi": "Dijon FCO",
       "deplasman": "Nantes",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 108,
       "ev_gecmis_mac": 6,
@@ -3581,7 +1938,7 @@
       "tarih": "2027-01-02T18:00:00+00:00",
       "ev_sahibi": "Dunkerque",
       "deplasman": "Boulogne",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 108,
       "ev_gecmis_mac": 6,
@@ -3620,7 +1977,7 @@
       "tarih": "2027-01-02T18:00:00+00:00",
       "ev_sahibi": "Grenoble",
       "deplasman": "Sochaux",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 108,
       "ev_gecmis_mac": 6,
@@ -3659,7 +2016,7 @@
       "tarih": "2027-01-02T18:00:00+00:00",
       "ev_sahibi": "Montpellier",
       "deplasman": "Guingamp",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 108,
       "ev_gecmis_mac": 6,
@@ -3698,7 +2055,7 @@
       "tarih": "2027-01-02T18:00:00+00:00",
       "ev_sahibi": "Rodez Aveyron",
       "deplasman": "Red Star FC 93",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 108,
       "ev_gecmis_mac": 6,
@@ -3737,7 +2094,7 @@
       "tarih": "2027-01-02T11:30:00+00:00",
       "ev_sahibi": "Cagliari",
       "deplasman": "Genoa",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 150,
       "ev_gecmis_mac": 7,
@@ -3783,7 +2140,7 @@
       "tarih": "2027-01-02T14:00:00+00:00",
       "ev_sahibi": "Fiorentina",
       "deplasman": "Lazio",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 150,
       "ev_gecmis_mac": 8,
@@ -3829,7 +2186,7 @@
       "tarih": "2027-01-02T14:00:00+00:00",
       "ev_sahibi": "Torino",
       "deplasman": "Venezia",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 150,
       "ev_gecmis_mac": 7,
@@ -3875,7 +2232,7 @@
       "tarih": "2027-01-02T17:00:00+00:00",
       "ev_sahibi": "AS Roma",
       "deplasman": "Frosinone",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 150,
       "ev_gecmis_mac": 7,
@@ -3921,7 +2278,7 @@
       "tarih": "2027-01-02T19:45:00+00:00",
       "ev_sahibi": "Monza",
       "deplasman": "AC Milan",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 150,
       "ev_gecmis_mac": 7,
@@ -3967,7 +2324,7 @@
       "tarih": "2027-01-02T13:30:00+00:00",
       "ev_sahibi": "Al Faisaly",
       "deplasman": "Al Riyadh",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 46,
       "ev_gecmis_mac": 2,
@@ -4009,7 +2366,7 @@
       "tarih": "2027-01-02T14:55:00+00:00",
       "ev_sahibi": "Al Diriyah",
       "deplasman": "Al Shabab",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 46,
       "ev_gecmis_mac": 1,
@@ -4051,7 +2408,7 @@
       "tarih": "2027-01-02T16:30:00+00:00",
       "ev_sahibi": "Al Qadsiah",
       "deplasman": "Al Khaleej",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 46,
       "ev_gecmis_mac": 2,
@@ -4093,7 +2450,7 @@
       "tarih": "2027-01-02T20:30:00+00:00",
       "ev_sahibi": "Sporting CP",
       "deplasman": "Santa Clara",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 117,
       "ev_gecmis_mac": 6,
@@ -4139,7 +2496,7 @@
       "tarih": "2027-01-02T12:30:00+00:00",
       "ev_sahibi": "Dundee",
       "deplasman": "Dundee United",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 110,
       "ev_gecmis_mac": 9,
@@ -4178,7 +2535,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Falkirk",
       "deplasman": "Hibernian",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 110,
       "ev_gecmis_mac": 9,
@@ -4217,7 +2574,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Heart of Midlothian",
       "deplasman": "Kilmarnock",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 110,
       "ev_gecmis_mac": 9,
@@ -4256,7 +2613,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Motherwell",
       "deplasman": "St Johnstone",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 110,
       "ev_gecmis_mac": 9,
@@ -4295,7 +2652,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Greenock Morton",
       "deplasman": "Livingston",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 84,
       "ev_gecmis_mac": 7,
@@ -4334,7 +2691,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Inverness Caledonian Thistle",
       "deplasman": "Dunfermline Athletic",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 84,
       "ev_gecmis_mac": 7,
@@ -4373,7 +2730,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Queen's Park",
       "deplasman": "Ayr United",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 84,
       "ev_gecmis_mac": 8,
@@ -4412,7 +2769,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Raith Rovers",
       "deplasman": "Arbroath",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 84,
       "ev_gecmis_mac": 7,
@@ -4451,7 +2808,7 @@
       "tarih": "2027-01-02T15:00:00+00:00",
       "ev_sahibi": "Stenhousemuir",
       "deplasman": "Partick Thistle",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 84,
       "ev_gecmis_mac": 9,
@@ -4490,9 +2847,9 @@
       "tarih": "2027-01-03T06:00:00+00:00",
       "ev_sahibi": "Melbourne Victory",
       "deplasman": "Perth Glory FC",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
-      "lig_gecmis_mac": 41,
+      "lig_gecmis_mac": 42,
       "ev_gecmis_mac": 3,
       "dep_gecmis_mac": 4,
       "motorlar": {
@@ -4502,21 +2859,21 @@
         "TEMPO X": null,
         "MATRIX X": null,
         "MERSIN": {
-          "1.5": 73.62,
-          "2.5": 56.33,
-          "3.5": 30.51,
-          "4.5": 17.28,
-          "5.5": 9.27,
-          "6.5": 4.48
+          "1.5": 74.18,
+          "2.5": 56.97,
+          "3.5": 30.19,
+          "4.5": 17.01,
+          "5.5": 9.05,
+          "6.5": 4.33
         }
       },
       "olasiliklar": {
-        "1.5": 73.62,
-        "2.5": 56.33,
-        "3.5": 30.51,
-        "4.5": 17.28,
-        "5.5": 9.27,
-        "6.5": 4.48
+        "1.5": 74.18,
+        "2.5": 56.97,
+        "3.5": 30.19,
+        "4.5": 17.01,
+        "5.5": 9.05,
+        "6.5": 4.33
       }
     },
     {
@@ -4525,7 +2882,7 @@
       "tarih": "2027-01-03T14:00:00+00:00",
       "ev_sahibi": "Chelsea",
       "deplasman": "Newcastle United",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 170,
       "ev_gecmis_mac": 9,
@@ -4571,7 +2928,7 @@
       "tarih": "2027-01-03T16:30:00+00:00",
       "ev_sahibi": "Manchester City",
       "deplasman": "Tottenham Hotspur",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 170,
       "ev_gecmis_mac": 8,
@@ -4617,7 +2974,7 @@
       "tarih": "2027-01-03T13:00:00+00:00",
       "ev_sahibi": "Villarreal",
       "deplasman": "Sevilla",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 154,
       "ev_gecmis_mac": 8,
@@ -4663,7 +3020,7 @@
       "tarih": "2027-01-03T15:15:00+00:00",
       "ev_sahibi": "Real Madrid",
       "deplasman": "Getafe",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 154,
       "ev_gecmis_mac": 7,
@@ -4709,7 +3066,7 @@
       "tarih": "2027-01-03T13:00:00+00:00",
       "ev_sahibi": "Córdoba",
       "deplasman": "FC Andorra",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 187,
       "ev_gecmis_mac": 8,
@@ -4755,7 +3112,7 @@
       "tarih": "2027-01-03T15:15:00+00:00",
       "ev_sahibi": "Cádiz",
       "deplasman": "Albacete",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 187,
       "ev_gecmis_mac": 9,
@@ -4801,7 +3158,7 @@
       "tarih": "2027-01-03T14:00:00+00:00",
       "ev_sahibi": "Le Mans",
       "deplasman": "Lyon",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 117,
       "ev_gecmis_mac": 5,
@@ -4840,7 +3197,7 @@
       "tarih": "2027-01-03T16:15:00+00:00",
       "ev_sahibi": "Lille",
       "deplasman": "Strasbourg",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 117,
       "ev_gecmis_mac": 7,
@@ -4879,7 +3236,7 @@
       "tarih": "2027-01-03T16:15:00+00:00",
       "ev_sahibi": "Paris FC",
       "deplasman": "Le Havre AC",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 117,
       "ev_gecmis_mac": 7,
@@ -4918,7 +3275,7 @@
       "tarih": "2027-01-03T11:30:00+00:00",
       "ev_sahibi": "East Bengal FC",
       "deplasman": "Odisha FC",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 43,
       "ev_gecmis_mac": 3,
@@ -4960,7 +3317,7 @@
       "tarih": "2027-01-03T14:00:00+00:00",
       "ev_sahibi": "Bengaluru FC",
       "deplasman": "Kerala Blasters FC",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 43,
       "ev_gecmis_mac": 3,
@@ -5002,7 +3359,7 @@
       "tarih": "2027-01-03T11:30:00+00:00",
       "ev_sahibi": "Internazionale",
       "deplasman": "Sassuolo",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 150,
       "ev_gecmis_mac": 7,
@@ -5048,7 +3405,7 @@
       "tarih": "2027-01-03T14:00:00+00:00",
       "ev_sahibi": "Como",
       "deplasman": "Lecce",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 150,
       "ev_gecmis_mac": 7,
@@ -5094,7 +3451,7 @@
       "tarih": "2027-01-03T14:00:00+00:00",
       "ev_sahibi": "Udinese",
       "deplasman": "Atalanta",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 150,
       "ev_gecmis_mac": 7,
@@ -5140,7 +3497,7 @@
       "tarih": "2027-01-03T17:00:00+00:00",
       "ev_sahibi": "Parma",
       "deplasman": "Napoli",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 150,
       "ev_gecmis_mac": 7,
@@ -5186,7 +3543,7 @@
       "tarih": "2027-01-03T15:30:00+00:00",
       "ev_sahibi": "Moreirense",
       "deplasman": "Académico de Viseu",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 117,
       "ev_gecmis_mac": 6,
@@ -5232,7 +3589,7 @@
       "tarih": "2027-01-03T12:00:00+00:00",
       "ev_sahibi": "Rangers",
       "deplasman": "Celtic",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 110,
       "ev_gecmis_mac": 9,
@@ -5271,7 +3628,7 @@
       "tarih": "2027-01-03T14:30:00+00:00",
       "ev_sahibi": "St Mirren",
       "deplasman": "Aberdeen",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 110,
       "ev_gecmis_mac": 9,
@@ -5310,7 +3667,7 @@
       "tarih": "2027-01-03T17:30:00+00:00",
       "ev_sahibi": "Málaga",
       "deplasman": "Elche",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 154,
       "ev_gecmis_mac": 7,
@@ -5356,7 +3713,7 @@
       "tarih": "2027-01-03T17:30:00+00:00",
       "ev_sahibi": "Racing Santander",
       "deplasman": "Athletic Club",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 154,
       "ev_gecmis_mac": 7,
@@ -5402,7 +3759,7 @@
       "tarih": "2027-01-03T20:00:00+00:00",
       "ev_sahibi": "Celta Vigo",
       "deplasman": "Deportivo",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 154,
       "ev_gecmis_mac": 9,
@@ -5448,7 +3805,7 @@
       "tarih": "2027-01-03T17:30:00+00:00",
       "ev_sahibi": "Las Palmas",
       "deplasman": "Tenerife",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 187,
       "ev_gecmis_mac": 8,
@@ -5494,7 +3851,7 @@
       "tarih": "2027-01-03T17:30:00+00:00",
       "ev_sahibi": "Real Oviedo",
       "deplasman": "Castellón",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 187,
       "ev_gecmis_mac": 7,
@@ -5540,7 +3897,7 @@
       "tarih": "2027-01-03T20:00:00+00:00",
       "ev_sahibi": "Mallorca",
       "deplasman": "Sporting Gijón",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 187,
       "ev_gecmis_mac": 8,
@@ -5586,7 +3943,7 @@
       "tarih": "2027-01-03T19:45:00+00:00",
       "ev_sahibi": "Lens",
       "deplasman": "Paris Saint-Germain",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 117,
       "ev_gecmis_mac": 6,
@@ -5625,7 +3982,7 @@
       "tarih": "2027-01-03T19:45:00+00:00",
       "ev_sahibi": "Bologna",
       "deplasman": "Juventus",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 150,
       "ev_gecmis_mac": 6,
@@ -5671,7 +4028,7 @@
       "tarih": "2027-01-03T20:30:00+00:00",
       "ev_sahibi": "Vitória de Guimaraes",
       "deplasman": "Rio Ave",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 117,
       "ev_gecmis_mac": 6,
@@ -5717,7 +4074,7 @@
       "tarih": "2027-01-03T22:00:00+00:00",
       "ev_sahibi": "Saprissa",
       "deplasman": "Cartaginés",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "YETERSIZ_VERI",
       "lig_gecmis_mac": 18,
       "ev_gecmis_mac": 2,
@@ -5738,7 +4095,7 @@
       "tarih": "2027-01-04T20:00:00+00:00",
       "ev_sahibi": "Real Betis",
       "deplasman": "Alavés",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 154,
       "ev_gecmis_mac": 7,
@@ -5784,7 +4141,7 @@
       "tarih": "2027-01-04T18:00:00+00:00",
       "ev_sahibi": "Leganés",
       "deplasman": "RC Celta Fortuna",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 187,
       "ev_gecmis_mac": 9,
@@ -5830,7 +4187,7 @@
       "tarih": "2027-01-04T20:00:00+00:00",
       "ev_sahibi": "Eldense",
       "deplasman": "Ceuta",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 187,
       "ev_gecmis_mac": 8,
@@ -5876,7 +4233,7 @@
       "tarih": "2027-01-04T19:45:00+00:00",
       "ev_sahibi": "Annecy",
       "deplasman": "Saint-Étienne",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 108,
       "ev_gecmis_mac": 6,
@@ -5915,7 +4272,7 @@
       "tarih": "2027-01-04T19:45:00+00:00",
       "ev_sahibi": "Metz",
       "deplasman": "AS Nancy Lorraine",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 108,
       "ev_gecmis_mac": 6,
@@ -5954,7 +4311,7 @@
       "tarih": "2027-01-04T19:45:00+00:00",
       "ev_sahibi": "Stade de Reims",
       "deplasman": "Stade Laval",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 108,
       "ev_gecmis_mac": 5,
@@ -5993,7 +4350,7 @@
       "tarih": "2027-01-04T20:15:00+00:00",
       "ev_sahibi": "Estoril",
       "deplasman": "Maritimo",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 117,
       "ev_gecmis_mac": 6,
@@ -6039,7 +4396,7 @@
       "tarih": "2027-01-05T19:30:00+00:00",
       "ev_sahibi": "Arsenal",
       "deplasman": "Brentford",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 170,
       "ev_gecmis_mac": 7,
@@ -6085,7 +4442,7 @@
       "tarih": "2027-01-05T19:30:00+00:00",
       "ev_sahibi": "Brighton & Hove Albion",
       "deplasman": "AFC Bournemouth",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 170,
       "ev_gecmis_mac": 7,
@@ -6131,7 +4488,7 @@
       "tarih": "2027-01-05T19:30:00+00:00",
       "ev_sahibi": "Everton",
       "deplasman": "Aston Villa",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 170,
       "ev_gecmis_mac": 8,
@@ -6177,7 +4534,7 @@
       "tarih": "2027-01-05T19:30:00+00:00",
       "ev_sahibi": "Nottingham Forest",
       "deplasman": "Hull City",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 170,
       "ev_gecmis_mac": 7,
@@ -6223,7 +4580,7 @@
       "tarih": "2027-01-05T20:15:00+00:00",
       "ev_sahibi": "Sunderland",
       "deplasman": "Liverpool",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 170,
       "ev_gecmis_mac": 8,
@@ -6269,7 +4626,7 @@
       "tarih": "2027-01-05T19:45:00+00:00",
       "ev_sahibi": "FC Halifax Town",
       "deplasman": "Carlisle United",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 254,
       "ev_gecmis_mac": 10,
@@ -6315,7 +4672,7 @@
       "tarih": "2027-01-05T19:45:00+00:00",
       "ev_sahibi": "Scunthorpe United",
       "deplasman": "Forest Green Rovers",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 254,
       "ev_gecmis_mac": 10,
@@ -6361,7 +4718,7 @@
       "tarih": "2027-01-05T17:30:00+00:00",
       "ev_sahibi": "Genoa",
       "deplasman": "Monza",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 150,
       "ev_gecmis_mac": 8,
@@ -6407,7 +4764,7 @@
       "tarih": "2027-01-05T17:30:00+00:00",
       "ev_sahibi": "Venezia",
       "deplasman": "AS Roma",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 150,
       "ev_gecmis_mac": 8,
@@ -6453,7 +4810,7 @@
       "tarih": "2027-01-05T19:45:00+00:00",
       "ev_sahibi": "AC Milan",
       "deplasman": "Fiorentina",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 150,
       "ev_gecmis_mac": 8,
@@ -6499,7 +4856,7 @@
       "tarih": "2027-01-05T17:30:00+00:00",
       "ev_sahibi": "Mamelodi Sundowns",
       "deplasman": "Orlando Pirates",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 34,
       "ev_gecmis_mac": 2,
@@ -6534,7 +4891,7 @@
       "tarih": "2027-01-06T06:30:00+00:00",
       "ev_sahibi": "Melbourne City",
       "deplasman": "Western Sydney",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "YETERSIZ_VERI",
       "lig_gecmis_mac": 0,
       "ev_gecmis_mac": 0,
@@ -6555,7 +4912,7 @@
       "tarih": "2027-01-06T19:30:00+00:00",
       "ev_sahibi": "Crystal Palace",
       "deplasman": "Chelsea",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 170,
       "ev_gecmis_mac": 9,
@@ -6601,7 +4958,7 @@
       "tarih": "2027-01-06T19:30:00+00:00",
       "ev_sahibi": "Fulham",
       "deplasman": "Tottenham Hotspur",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 170,
       "ev_gecmis_mac": 8,
@@ -6647,7 +5004,7 @@
       "tarih": "2027-01-06T19:30:00+00:00",
       "ev_sahibi": "Ipswich Town",
       "deplasman": "Coventry City",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 170,
       "ev_gecmis_mac": 8,
@@ -6693,7 +5050,7 @@
       "tarih": "2027-01-06T11:30:00+00:00",
       "ev_sahibi": "Juventus",
       "deplasman": "Torino",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 150,
       "ev_gecmis_mac": 8,
@@ -6739,7 +5096,7 @@
       "tarih": "2027-01-06T14:00:00+00:00",
       "ev_sahibi": "Frosinone",
       "deplasman": "Bologna",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 150,
       "ev_gecmis_mac": 8,
@@ -6785,7 +5142,7 @@
       "tarih": "2027-01-06T14:00:00+00:00",
       "ev_sahibi": "Lecce",
       "deplasman": "Parma",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 150,
       "ev_gecmis_mac": 8,
@@ -6831,7 +5188,7 @@
       "tarih": "2027-01-06T17:00:00+00:00",
       "ev_sahibi": "Atalanta",
       "deplasman": "Como",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 150,
       "ev_gecmis_mac": 8,
@@ -6877,7 +5234,7 @@
       "tarih": "2027-01-06T19:45:00+00:00",
       "ev_sahibi": "Lazio",
       "deplasman": "Internazionale",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 150,
       "ev_gecmis_mac": 8,
@@ -6923,7 +5280,7 @@
       "tarih": "2027-01-06T20:15:00+00:00",
       "ev_sahibi": "Leeds United",
       "deplasman": "Manchester City",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 170,
       "ev_gecmis_mac": 8,
@@ -6969,7 +5326,7 @@
       "tarih": "2027-01-07T14:00:00+00:00",
       "ev_sahibi": "Punjab FC",
       "deplasman": "Inter Kashi",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 43,
       "ev_gecmis_mac": 0,
@@ -7011,7 +5368,7 @@
       "tarih": "2027-01-07T17:30:00+00:00",
       "ev_sahibi": "Sassuolo",
       "deplasman": "Udinese",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 150,
       "ev_gecmis_mac": 8,
@@ -7057,7 +5414,7 @@
       "tarih": "2027-01-07T13:35:00+00:00",
       "ev_sahibi": "Al Fayha",
       "deplasman": "Neom SC",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 46,
       "ev_gecmis_mac": 3,
@@ -7099,7 +5456,7 @@
       "tarih": "2027-01-07T15:10:00+00:00",
       "ev_sahibi": "Al Kholood",
       "deplasman": "Al Ittihad",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 46,
       "ev_gecmis_mac": 3,
@@ -7141,7 +5498,7 @@
       "tarih": "2027-01-07T16:30:00+00:00",
       "ev_sahibi": "Al Fateh",
       "deplasman": "Al Nassr",
-      "hesaplama_zamani": "2027-01-01T01:23:36.872781+00:00",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
       "durum": "DENEYSEL",
       "lig_gecmis_mac": 46,
       "ev_gecmis_mac": 2,
@@ -7175,6 +5532,98 @@
         "4.5": 19.1,
         "5.5": 12.45,
         "6.5": 6.03
+      }
+    },
+    {
+      "id": "eng.1|401879170",
+      "lig": "eng.1",
+      "tarih": "2027-01-07T20:00:00+00:00",
+      "ev_sahibi": "Manchester United",
+      "deplasman": "Newcastle United",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
+      "durum": "DENEYSEL",
+      "lig_gecmis_mac": 170,
+      "ev_gecmis_mac": 9,
+      "dep_gecmis_mac": 8,
+      "motorlar": {
+        "PUSULA X": {
+          "1.5": 80.59,
+          "2.5": 50.0,
+          "3.5": 32.94,
+          "4.5": 15.29,
+          "5.5": 5.29,
+          "6.5": 2.94
+        },
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": 0.2928,
+          "lig_ortalama": 2.8117647058823527,
+          "takim_ortalama": 3.3
+        },
+        "TEMPO X": null,
+        "MATRIX X": null,
+        "MERSIN": {
+          "1.5": 79.66,
+          "2.5": 54.29,
+          "3.5": 33.72,
+          "4.5": 16.87,
+          "5.5": 7.06,
+          "6.5": 3.07
+        }
+      },
+      "olasiliklar": {
+        "1.5": 79.66,
+        "2.5": 54.29,
+        "3.5": 33.72,
+        "4.5": 16.87,
+        "5.5": 7.06,
+        "6.5": 3.07
+      }
+    },
+    {
+      "id": "ita.1|401874787",
+      "lig": "ita.1",
+      "tarih": "2027-01-07T19:45:00+00:00",
+      "ev_sahibi": "Napoli",
+      "deplasman": "Cagliari",
+      "hesaplama_zamani": "2027-01-01T18:33:01.107970+00:00",
+      "durum": "DENEYSEL",
+      "lig_gecmis_mac": 150,
+      "ev_gecmis_mac": 8,
+      "dep_gecmis_mac": 8,
+      "motorlar": {
+        "PUSULA X": null,
+        "ATLAS X": null,
+        "RADAR X": {
+          "sapma": -0.1997,
+          "lig_ortalama": 3.16,
+          "takim_ortalama": 2.8
+        },
+        "TEMPO X": null,
+        "MATRIX X": {
+          "1.5": 81.59,
+          "2.5": 59.81,
+          "3.5": 35.62,
+          "4.5": 19.42,
+          "5.5": 9.96,
+          "6.5": 4.01
+        },
+        "MERSIN": {
+          "1.5": 81.53,
+          "2.5": 59.79,
+          "3.5": 35.65,
+          "4.5": 19.47,
+          "5.5": 10.09,
+          "6.5": 4.08
+        }
+      },
+      "olasiliklar": {
+        "1.5": 81.53,
+        "2.5": 59.79,
+        "3.5": 35.65,
+        "4.5": 19.47,
+        "5.5": 10.09,
+        "6.5": 4.08
       }
     }
   ]
